@@ -1,0 +1,107 @@
+{
+  "question_id": "llama-01",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "119",
+      "label": "irrelevant",
+      "reason": "Hugging Face download command-line options."
+    },
+    {
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Command-line binary prompt file handling."
+    },
+    {
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative decoding model presets."
+    },
+    {
+      "id": "639",
+      "label": "irrelevant",
+      "reason": "Context state-reading structure, not GGUF model loading."
+    },
+    {
+      "id": "675",
+      "label": "irrelevant",
+      "reason": "Context state-reading structure, not GGUF model loading."
+    },
+    {
+      "id": "1547",
+      "label": "irrelevant",
+      "reason": "Sampler backend probe structure."
+    },
+    {
+      "id": "1214",
+      "label": "related",
+      "reason": "Reads and logs GGUF metadata after loading."
+    },
+    {
+      "id": "1242",
+      "label": "related",
+      "reason": "Uses GGUF tensor metadata when constructing a tensor, after loading."
+    },
+    {
+      "id": "177",
+      "label": "irrelevant",
+      "reason": "Model preset options."
+    },
+    {
+      "id": "1207",
+      "label": "related",
+      "reason": "Indexes tensors from a secondary split rather than the main file."
+    },
+    {
+      "id": "1208",
+      "label": "related",
+      "reason": "Validates split tensors and opens an alternative GGUF file-pointer input."
+    },
+    {
+      "id": "1204",
+      "label": "direct",
+      "reason": "Reads architecture metadata and indexes main-file tensor weights."
+    },
+    {
+      "id": "1199",
+      "label": "direct",
+      "reason": "Initializes GGUF parameters and opens the main model file."
+    },
+    {
+      "id": "1211",
+      "label": "related",
+      "reason": "Indexes tensors from a main GGUF opened by file pointer, a related loading path."
+    },
+    {
+      "id": "391",
+      "label": "related",
+      "reason": "Opens and enumerates a GGUF control vector, a different kind of file."
+    },
+    {
+      "id": "1215",
+      "label": "related",
+      "reason": "Logs metadata and tensor-type counts after model loading."
+    },
+    {
+      "id": "1321",
+      "label": "related",
+      "reason": "Reads tensor-specific precision metadata from an initialized model loader."
+    },
+    {
+      "id": "1205",
+      "label": "related",
+      "reason": "Discovers and opens split model shards."
+    },
+    {
+      "id": "1325",
+      "label": "related",
+      "reason": "Reads model metadata into hyperparameters after the GGUF is loaded."
+    },
+    {
+      "id": "396",
+      "label": "irrelevant",
+      "reason": "Frees a GGUF control-vector context."
+    }
+  ]
+}

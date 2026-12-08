@@ -1,0 +1,14 @@
+{
+  "jina": {
+    "chunks": 417,
+    "nonzero_depth": 207,
+    "max_depth": 4,
+    "chunk_metadata_sha256": "0f062e734652562d6f7ca7bf04964d400af1df68d60079172cab6b9f66854028"
+  },
+  "bge": {
+    "chunks": 417,
+    "nonzero_depth": 198,
+    "max_depth": 4,
+    "chunk_metadata_sha256": "0f062e734652562d6f7ca7bf04964d400af1df68d60079172cab6b9f66854028"
+  }
+}

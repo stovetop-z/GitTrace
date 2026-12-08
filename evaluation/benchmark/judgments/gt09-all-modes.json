@@ -1,0 +1,107 @@
+{
+  "question_id": "gt-09",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "347",
+      "label": "related",
+      "reason": "Shows reranker invocation in the historical interactive prompt, but not its fallback."
+    },
+    {
+      "id": "343",
+      "label": "related",
+      "reason": "Documents disabling Laya and displaying vector results."
+    },
+    {
+      "id": "315",
+      "label": "related",
+      "reason": "Shows reranker invocation in the prompt, but not the failure branch."
+    },
+    {
+      "id": "332",
+      "label": "related",
+      "reason": "Dispatches queries to the handler that performs reranking."
+    },
+    {
+      "id": "338",
+      "label": "irrelevant",
+      "reason": "Parses retrieval and query options; no failure behavior shown."
+    },
+    {
+      "id": "325",
+      "label": "irrelevant",
+      "reason": "General CLI usage examples."
+    },
+    {
+      "id": "371",
+      "label": "related",
+      "reason": "Contains an example warning that vector results are shown without reranking."
+    },
+    {
+      "id": "361",
+      "label": "related",
+      "reason": "Shows the reranker invocation before the fallback branch."
+    },
+    {
+      "id": "337",
+      "label": "related",
+      "reason": "Parses the option to disable the reranker."
+    },
+    {
+      "id": "115",
+      "label": "irrelevant",
+      "reason": "Declares lexical scoring functions."
+    },
+    {
+      "id": "303",
+      "label": "related",
+      "reason": "Service reports a reranking error as HTTP 502; does not show CLI fallback."
+    },
+    {
+      "id": "310",
+      "label": "irrelevant",
+      "reason": "Formats successful reranker decisions."
+    },
+    {
+      "id": "309",
+      "label": "related",
+      "reason": "Historical service handles inference failures; CLI fallback is not shown."
+    },
+    {
+      "id": "362",
+      "label": "direct",
+      "reason": "Warns when reranking fails and prints original vector matches."
+    },
+    {
+      "id": "297",
+      "label": "irrelevant",
+      "reason": "Defines service request fields."
+    },
+    {
+      "id": "306",
+      "label": "irrelevant",
+      "reason": "Defines service request fields."
+    },
+    {
+      "id": "348",
+      "label": "direct",
+      "reason": "Warns when Laya is unreachable and displays vector results."
+    },
+    {
+      "id": "379",
+      "label": "irrelevant",
+      "reason": "Tests historical blob occurrence content."
+    },
+    {
+      "id": "316",
+      "label": "direct",
+      "reason": "Warns on reranker failure and prints vector matches."
+    },
+    {
+      "id": "311",
+      "label": "related",
+      "reason": "Documents disabling Laya and showing vector results."
+    }
+  ]
+}

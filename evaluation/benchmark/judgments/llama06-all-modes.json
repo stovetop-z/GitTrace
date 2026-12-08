@@ -1,0 +1,127 @@
+{
+  "question_id": "llama-06",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2384",
+      "label": "related",
+      "reason": "Vocabulary tokenizer forwards both special-token flags to its implementation."
+    },
+    {
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts server prompt tokens without showing option forwarding."
+    },
+    {
+      "id": "124",
+      "label": "related",
+      "reason": "CLI options control BOS addition and special-token parsing."
+    },
+    {
+      "id": "2259",
+      "label": "irrelevant",
+      "reason": "Selects tokenizer pre-processing types."
+    },
+    {
+      "id": "2313",
+      "label": "related",
+      "reason": "Shows special EOS insertion and token fragment processing."
+    },
+    {
+      "id": "2308",
+      "label": "related",
+      "reason": "Internal tokenizer accepts both flags and uses them for special-token processing."
+    },
+    {
+      "id": "377",
+      "label": "related",
+      "reason": "A context-based convenience wrapper forwards both special-token flags."
+    },
+    {
+      "id": "2246",
+      "label": "related",
+      "reason": "Declares tokenizer overloads that accept add_special and parse_special."
+    },
+    {
+      "id": "2257",
+      "label": "irrelevant",
+      "reason": "Selects tokenizer pre-processing types."
+    },
+    {
+      "id": "2330",
+      "label": "irrelevant",
+      "reason": "Returns the tokenizer pre-processing name."
+    },
+    {
+      "id": "2248",
+      "label": "related",
+      "reason": "Loads vocabulary and default special token IDs from model metadata."
+    },
+    {
+      "id": "2241",
+      "label": "related",
+      "reason": "Defines the special-token cache and tokenizer state."
+    },
+    {
+      "id": "2269",
+      "label": "related",
+      "reason": "Reads special token IDs from GGUF metadata."
+    },
+    {
+      "id": "2270",
+      "label": "related",
+      "reason": "Loads add-BOS and add-EOS settings from tokenizer metadata."
+    },
+    {
+      "id": "2255",
+      "label": "related",
+      "reason": "Initializes default special token IDs."
+    },
+    {
+      "id": "2250",
+      "label": "related",
+      "reason": "Sets tokenizer-specific special token IDs."
+    },
+    {
+      "id": "2321",
+      "label": "irrelevant",
+      "reason": "Detokenizes with separate remove/unparse options."
+    },
+    {
+      "id": "2299",
+      "label": "related",
+      "reason": "Uses parse_special when partitioning special tokens."
+    },
+    {
+      "id": "2281",
+      "label": "irrelevant",
+      "reason": "Checks end-of-generation token IDs."
+    },
+    {
+      "id": "2312",
+      "label": "related",
+      "reason": "Uses add_special while inserting BOS tokens."
+    },
+    {
+      "id": "2309",
+      "label": "related",
+      "reason": "Uses add_special to append EOS during tokenization."
+    },
+    {
+      "id": "2260",
+      "label": "irrelevant",
+      "reason": "Selects pre-tokenizer types."
+    },
+    {
+      "id": "2311",
+      "label": "related",
+      "reason": "Uses add_special when appending BOS and EOS tokens."
+    },
+    {
+      "id": "2240",
+      "label": "related",
+      "reason": "Defines special token IDs and tokenizer flags."
+    }
+  ]
+}

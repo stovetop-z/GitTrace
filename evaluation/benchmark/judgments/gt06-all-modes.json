@@ -1,0 +1,107 @@
+{
+  "question_id": "gt-06",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "373",
+      "label": "related",
+      "reason": "Tests saving and loading an index but does not show the replacement mechanism."
+    },
+    {
+      "id": "325",
+      "label": "irrelevant",
+      "reason": "General CLI usage examples."
+    },
+    {
+      "id": "97",
+      "label": "irrelevant",
+      "reason": "Inspects index compatibility, not how index files are replaced."
+    },
+    {
+      "id": "337",
+      "label": "related",
+      "reason": "Includes the rebuild-index option but not the file replacement."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling."
+    },
+    {
+      "id": "153",
+      "label": "related",
+      "reason": "Calls index save after chunking but does not show the atomic swap."
+    },
+    {
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Chunk and search declarations."
+    },
+    {
+      "id": "353",
+      "label": "irrelevant",
+      "reason": "Embedding smoke test."
+    },
+    {
+      "id": "332",
+      "label": "irrelevant",
+      "reason": "Dispatches search queries."
+    },
+    {
+      "id": "406",
+      "label": "irrelevant",
+      "reason": "Tests missing-index status."
+    },
+    {
+      "id": "324",
+      "label": "related",
+      "reason": "Documents rebuilding and replacing the local index without implementation details."
+    },
+    {
+      "id": "88",
+      "label": "irrelevant",
+      "reason": "SQLite parameter binding helper."
+    },
+    {
+      "id": "374",
+      "label": "related",
+      "reason": "Tests that atomic index replacement recovers a corrupt database."
+    },
+    {
+      "id": "311",
+      "label": "irrelevant",
+      "reason": "General CLI usage."
+    },
+    {
+      "id": "343",
+      "label": "irrelevant",
+      "reason": "General CLI usage."
+    },
+    {
+      "id": "357",
+      "label": "irrelevant",
+      "reason": "General CLI usage."
+    },
+    {
+      "id": "93",
+      "label": "related",
+      "reason": "Loads and validates an index; provides adjacent persistence context."
+    },
+    {
+      "id": "92",
+      "label": "related",
+      "reason": "Acquires the index writer lock, related to concurrent index writes."
+    },
+    {
+      "id": "341",
+      "label": "related",
+      "reason": "Reports index cache and update behavior but not the atomic swap."
+    },
+    {
+      "id": "372",
+      "label": "related",
+      "reason": "Tests writer-lock behavior for the SQLite index."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "question_id": "gt-07",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling, not BM25 scoring."
+    },
+    {
+      "id": "110",
+      "label": "related",
+      "reason": "Constructs weighted query terms used by the lexical scorer."
+    },
+    {
+      "id": "115",
+      "label": "related",
+      "reason": "Declares the BM25 scoring function but does not implement it."
+    },
+    {
+      "id": "315",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling."
+    },
+    {
+      "id": "371",
+      "label": "related",
+      "reason": "Tests BM25 ranking and query expansion but omits the score formula."
+    },
+    {
+      "id": "361",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling."
+    },
+    {
+      "id": "47",
+      "label": "related",
+      "reason": "Calls BM25 over chunk text and paths, without the formula."
+    },
+    {
+      "id": "332",
+      "label": "irrelevant",
+      "reason": "Dispatches queries without implementing BM25."
+    },
+    {
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Declares chunk search without BM25 details."
+    },
+    {
+      "id": "342",
+      "label": "irrelevant",
+      "reason": "Finishes CLI startup and profiling."
+    },
+    {
+      "id": "113",
+      "label": "direct",
+      "reason": "Computes term and document frequencies and document lengths used in BM25."
+    },
+    {
+      "id": "369",
+      "label": "related",
+      "reason": "Defines lexical-search test fixtures rather than the scoring formula."
+    },
+    {
+      "id": "48",
+      "label": "related",
+      "reason": "Applies and ranks lexical scores but does not compute BM25."
+    },
+    {
+      "id": "154",
+      "label": "irrelevant",
+      "reason": "Delegates search to ChunkDB without lexical scoring details."
+    },
+    {
+      "id": "114",
+      "label": "direct",
+      "reason": "Computes BM25 inverse document frequency and normalized term contribution."
+    },
+    {
+      "id": "109",
+      "label": "related",
+      "reason": "Normalizes terms before lexical scoring."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+367764:load_tensors: offloaded 13/13 layers to GPU
+367870:ggml_metal_init: error: failed to create command queue
+368468:load_tensors: offloaded 0/13 layers to GPU
+368705:Loaded embedding model with CPU backend.
+369657:load_tensors: offloaded 29/29 layers to GPU
+369875:ggml_metal_init: error: failed to create command queue
+370809:load_tensors: offloaded 0/29 layers to GPU
+372087:Loaded embedding model with CPU backend.

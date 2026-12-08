@@ -44,7 +44,8 @@ git -C "$snapshot_root" init -q
 git -C "$snapshot_root" config user.name "GitTrace Benchmark"
 git -C "$snapshot_root" config user.email "benchmark@example.invalid"
 git -C "$snapshot_root" add -A
-git -C "$snapshot_root" commit -q -m "Benchmark snapshot of llama.cpp source"
+GIT_AUTHOR_DATE="2026-01-01T00:00:00Z" GIT_COMMITTER_DATE="2026-01-01T00:00:00Z" \
+    git -C "$snapshot_root" -c core.hooksPath=/dev/null commit -q -m "Benchmark snapshot of llama.cpp source"
 
 printf 'Snapshot: %s\n' "$snapshot_root"
 printf 'Upstream revision: %s\n' "$source_revision"

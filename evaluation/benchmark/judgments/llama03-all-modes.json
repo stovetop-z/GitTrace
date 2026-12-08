@@ -1,0 +1,117 @@
+{
+  "question_id": "llama-03",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank input."
+    },
+    {
+      "id": "140",
+      "label": "irrelevant",
+      "reason": "Configures chat reasoning format."
+    },
+    {
+      "id": "521",
+      "label": "direct",
+      "reason": "Reports that quantized V cache requires flash attention."
+    },
+    {
+      "id": "144",
+      "label": "irrelevant",
+      "reason": "Chat parsing and prefill options."
+    },
+    {
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative model presets."
+    },
+    {
+      "id": "178",
+      "label": "irrelevant",
+      "reason": "Speculative decoding options."
+    },
+    {
+      "id": "174",
+      "label": "irrelevant",
+      "reason": "Model presets."
+    },
+    {
+      "id": "340",
+      "label": "irrelevant",
+      "reason": "Returns a context pointer."
+    },
+    {
+      "id": "70",
+      "label": "related",
+      "reason": "Defines context-size and KV pool CLI parameters, without flash-attention compatibility checks."
+    },
+    {
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples draft tokens."
+    },
+    {
+      "id": "1385",
+      "label": "related",
+      "reason": "Constructs KV caches with flash-attention and cache settings."
+    },
+    {
+      "id": "513",
+      "label": "related",
+      "reason": "Sets flash-attention mode from context parameters, without conflict validation."
+    },
+    {
+      "id": "1386",
+      "label": "related",
+      "reason": "Constructs a KV cache using flash-attention settings."
+    },
+    {
+      "id": "717",
+      "label": "direct",
+      "reason": "Adjusts or rejects quantized-cache and flash-attention configurations."
+    },
+    {
+      "id": "1383",
+      "label": "related",
+      "reason": "Constructs an attention cache with the selected flash-attention mode."
+    },
+    {
+      "id": "714",
+      "label": "related",
+      "reason": "Defines default flash-attention and context parameters."
+    },
+    {
+      "id": "74",
+      "label": "related",
+      "reason": "Parses the flash-attention CLI mode."
+    },
+    {
+      "id": "1387",
+      "label": "related",
+      "reason": "Constructs a KV cache with flash-attention settings."
+    },
+    {
+      "id": "699",
+      "label": "related",
+      "reason": "Disables flash attention for optimization because backward pass support is absent."
+    },
+    {
+      "id": "119",
+      "label": "irrelevant",
+      "reason": "Hugging Face model-download options."
+    },
+    {
+      "id": "2704",
+      "label": "irrelevant",
+      "reason": "Server context-size and prompt-cache handling."
+    },
+    {
+      "id": "2575",
+      "label": "irrelevant",
+      "reason": "Server checkpoint and model-alias configuration."
+    }
+  ]
+}

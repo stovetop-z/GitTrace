@@ -1,0 +1,102 @@
+{
+  "question_id": "gt-05",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "153",
+      "label": "related",
+      "reason": "Shows index saving after rebuilding, not loading an existing compatible index."
+    },
+    {
+      "id": "406",
+      "label": "related",
+      "reason": "Tests index status for a missing index, not the compatible startup path."
+    },
+    {
+      "id": "97",
+      "label": "related",
+      "reason": "Checks index compatibility and counts chunks but does not perform startup reuse."
+    },
+    {
+      "id": "325",
+      "label": "irrelevant",
+      "reason": "CLI help text, without compatible-index behavior."
+    },
+    {
+      "id": "373",
+      "label": "related",
+      "reason": "Tests SQLite index compatibility and loading, but does not show startup control flow."
+    },
+    {
+      "id": "337",
+      "label": "related",
+      "reason": "Parses index options including rebuild and status."
+    },
+    {
+      "id": "353",
+      "label": "irrelevant",
+      "reason": "Embedding smoke test, without SQLite index reuse."
+    },
+    {
+      "id": "332",
+      "label": "irrelevant",
+      "reason": "Executes search queries after startup."
+    },
+    {
+      "id": "155",
+      "label": "related",
+      "reason": "Reports the compatibility status of a local SQLite index."
+    },
+    {
+      "id": "87",
+      "label": "related",
+      "reason": "Validates index schema during load, but does not show startup reuse."
+    },
+    {
+      "id": "322",
+      "label": "irrelevant",
+      "reason": "Redirects startup output to the log."
+    },
+    {
+      "id": "355",
+      "label": "irrelevant",
+      "reason": "Redirects startup output to the log."
+    },
+    {
+      "id": "93",
+      "label": "related",
+      "reason": "Reads the index manifest and checks compatibility during load."
+    },
+    {
+      "id": "374",
+      "label": "related",
+      "reason": "Tests compatibility behavior of the index loader."
+    },
+    {
+      "id": "107",
+      "label": "related",
+      "reason": "Defines index status fields including compatibility."
+    },
+    {
+      "id": "88",
+      "label": "irrelevant",
+      "reason": "Generic SQLite text binding helper."
+    },
+    {
+      "id": "323",
+      "label": "irrelevant",
+      "reason": "Restores console output."
+    },
+    {
+      "id": "372",
+      "label": "related",
+      "reason": "Begins a SQLite index round-trip and writer-lock test."
+    },
+    {
+      "id": "407",
+      "label": "related",
+      "reason": "Tests status when no index exists; related to the index-status feature."
+    }
+  ]
+}

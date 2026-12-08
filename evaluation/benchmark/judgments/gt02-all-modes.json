@@ -1,0 +1,112 @@
+{
+  "question_id": "gt-02",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses the captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "351",
+      "label": "irrelevant",
+      "reason": "Starts history scanning without loading ignore rules."
+    },
+    {
+      "id": "366",
+      "label": "related",
+      "reason": "Calls repository initialization before scanning; omits its ignore-rule implementation."
+    },
+    {
+      "id": "350",
+      "label": "related",
+      "reason": "Calls repository initialization; does not show the ignore-file loading."
+    },
+    {
+      "id": "129",
+      "label": "related",
+      "reason": "Reads the root .gittraceignore for the cache fingerprint, not rule registration."
+    },
+    {
+      "id": "393",
+      "label": "irrelevant",
+      "reason": "Tests scanning a custom repository, without ignore-file loading."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Handles the search prompt and reranker, not initialization."
+    },
+    {
+      "id": "319",
+      "label": "irrelevant",
+      "reason": "Starts history scanning without loading ignore rules."
+    },
+    {
+      "id": "341",
+      "label": "irrelevant",
+      "reason": "Starts indexing and reports its outcome, without ignore-file loading."
+    },
+    {
+      "id": "349",
+      "label": "irrelevant",
+      "reason": "Parses CLI arguments without loading repository ignore rules."
+    },
+    {
+      "id": "163",
+      "label": "irrelevant",
+      "reason": "Sets up a Git history walk without loading .gittraceignore."
+    },
+    {
+      "id": "140",
+      "label": "direct",
+      "reason": "Reads .gittraceignore from the repository root and registers its rules."
+    },
+    {
+      "id": "170",
+      "label": "direct",
+      "reason": "Historical initialization reads and registers root .gittraceignore rules."
+    },
+    {
+      "id": "413",
+      "label": "irrelevant",
+      "reason": "CLI test for scanning and logging, not ignore-file loading."
+    },
+    {
+      "id": "391",
+      "label": "irrelevant",
+      "reason": "CLI test for scanning a custom repository, not ignore-file loading."
+    },
+    {
+      "id": "399",
+      "label": "irrelevant",
+      "reason": "CLI help and argument checks; no ignore-file loading."
+    },
+    {
+      "id": "392",
+      "label": "irrelevant",
+      "reason": "Tests invalid top-k arguments."
+    },
+    {
+      "id": "400",
+      "label": "irrelevant",
+      "reason": "Tests invalid top-k arguments."
+    },
+    {
+      "id": "414",
+      "label": "irrelevant",
+      "reason": "Tests invalid top-k arguments."
+    },
+    {
+      "id": "401",
+      "label": "irrelevant",
+      "reason": "Tests invalid retrieval mode."
+    },
+    {
+      "id": "130",
+      "label": "related",
+      "reason": "Reads Git global and repository exclusion sources for a fingerprint; not .gittraceignore registration."
+    },
+    {
+      "id": "415",
+      "label": "irrelevant",
+      "reason": "CLI test for scanning and logging, not ignore-file loading."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "question_id": "gt-04",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "351",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without distinguishing file states."
+    },
+    {
+      "id": "341",
+      "label": "related",
+      "reason": "Reports unique states and reuse, but not the identity construction."
+    },
+    {
+      "id": "366",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without showing file-state identity."
+    },
+    {
+      "id": "384",
+      "label": "related",
+      "reason": "Test keys expected file states by path and contents; not the reuse algorithm."
+    },
+    {
+      "id": "319",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without showing the identity."
+    },
+    {
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Declares chunk and search interfaces without state reuse details."
+    },
+    {
+      "id": "150",
+      "label": "related",
+      "reason": "Looks up and reuses blob_identity, but does not show its construction."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Handles the query prompt and reranking."
+    },
+    {
+      "id": "350",
+      "label": "irrelevant",
+      "reason": "Parses arguments and initializes the repository."
+    },
+    {
+      "id": "163",
+      "label": "related",
+      "reason": "Shows history-walk state and a seen-blob collection, but not the current identity rule."
+    },
+    {
+      "id": "302",
+      "label": "irrelevant",
+      "reason": "Reranker backend selection and inference."
+    },
+    {
+      "id": "309",
+      "label": "irrelevant",
+      "reason": "Reranker batch processing."
+    },
+    {
+      "id": "143",
+      "label": "direct",
+      "reason": "Combines blob object ID and filepath to count distinct cached file states."
+    },
+    {
+      "id": "131",
+      "label": "irrelevant",
+      "reason": "Serializes ignore configuration for a cache fingerprint."
+    },
+    {
+      "id": "368",
+      "label": "irrelevant",
+      "reason": "Test file-writing helper."
+    },
+    {
+      "id": "382",
+      "label": "irrelevant",
+      "reason": "Test file-writing helper."
+    },
+    {
+      "id": "379",
+      "label": "related",
+      "reason": "Tests whether occurrences resolve to the stored path and content."
+    },
+    {
+      "id": "174",
+      "label": "related",
+      "reason": "Shows an older blob-only deduplication implementation, not the path-aware rule."
+    },
+    {
+      "id": "151",
+      "label": "related",
+      "reason": "Stores processed blob identity after collecting a blob, without constructing it."
+    },
+    {
+      "id": "385",
+      "label": "irrelevant",
+      "reason": "Checks returned blob metadata and prints test results."
+    },
+    {
+      "id": "149",
+      "label": "related",
+      "reason": "Looks up cached chunks by blob_identity, without showing how the identity is built."
+    }
+  ]
+}

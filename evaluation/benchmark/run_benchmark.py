@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import re
 import subprocess
@@ -13,7 +14,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DATASET = Path(__file__).with_name("questions.jsonl")
+DATASET = Path(__file__).with_name("frozen-v1") / "questions.jsonl"
 MODES = ("vector", "keyword", "hybrid")
 TOP_K = 5
 RESULT_RE = re.compile(
@@ -61,7 +62,24 @@ def query_sections(stdout: str) -> dict[str, str]:
     return sections
 
 
-def score_question(question: dict, candidates: list[dict], snapshot: str) -> dict:
+def reranker_failed(section: str) -> bool:
+    # Runtime warnings can be redirected to dev.log; successful assessments
+    # always print an accepted-count line, even when the count is zero.
+    assessing = re.search(r"^Reranker assessing \d+ candidates\.\.\.$", section, re.MULTILINE)
+    accepted = re.search(r"^Reranker accepted \d+/\d+ candidates as relevant\.$", section, re.MULTILINE)
+    return bool(assessing and not accepted) or bool(re.search(
+        r"^Warning: could not reach the reranker at ", section, re.MULTILINE))
+
+
+@functools.lru_cache(maxsize=None)
+def file_blob(repository: str, commit: str, path: str) -> str | None:
+    result = subprocess.run(['git', '-C', repository, 'rev-parse', '--verify',
+                             f'{commit}:{path}'], capture_output=True, text=True)
+    return result.stdout.strip() if result.returncode == 0 else None
+
+
+def score_question(question: dict, candidates: list[dict], snapshot: str,
+                   repository: Path | None = None) -> dict:
     top = candidates[:TOP_K]
     covered: set[int] = set()
     first_rank = None
@@ -69,7 +87,11 @@ def score_question(question: dict, candidates: list[dict], snapshot: str) -> dic
         matching = [
             i for i, qrel in enumerate(question["qrels"])
             if qrel["relevance"] > 0
-            and result["commit"] == snapshot
+            and (result["commit"] == snapshot or (
+                repository is not None
+                and file_blob(str(repository), snapshot, result["path"]) is not None
+                and file_blob(str(repository), snapshot, result["path"]) ==
+                    file_blob(str(repository), result["commit"], result["path"])))
             and result["path"] == qrel["path"]
             and result["start_line"] <= qrel["end_line"]
             and result["end_line"] >= qrel["start_line"]
@@ -130,7 +152,7 @@ def make_report(path: Path, data: dict, questions: list[dict]) -> None:
         f"GitTrace revision: `{data['metadata']['gittrace_sha']}`",
         f"llama.cpp upstream revision: `{data['metadata']['llama_upstream_sha']}`",
         f"llama.cpp source snapshot revision: `{data['metadata']['llama_snapshot_sha']}`", "",
-        (f"Reranker: Gemini `{data['metadata']['reranker_model']}` at `{data['metadata']['reranker_url']}`; calls are paced for the configured free-tier rate limit."
+        (f"Reranker: `{data['metadata']['reranker_model']}` at `{data['metadata']['reranker_url']}`."
          if data["metadata"].get("reranking_run") else "Reranking was not run; only local retrieval results are included."), "",
         "The relevance labels are source-backed evidence spans authored for this benchmark, not independently adjudicated judgments. Reranking uses a ten-candidate pool and displays up to five accepted results. No-reranking displays the top five directly. Query expansion is off.", "",
         "## Overall metrics", "",
@@ -198,7 +220,8 @@ def main() -> int:
                 profile = output / f"{repo_name}-{mode}-{state}-profile.json"
                 command = [str(args.binary.resolve()), "--repo", str(repo_path),
                            "--retrieval-mode", mode, "--query-format", "instructed",
-                           "--top-k", str(TOP_K), "--no-interactive", "--profile", str(profile)]
+                           "--top-k", str(TOP_K if rerank else TOP_K * 2),
+                           "--no-interactive", "--profile", str(profile)]
                 if rerank:
                     command.extend(["--laya-url", args.laya_url])
                 else:
@@ -211,7 +234,7 @@ def main() -> int:
                 if rerank:
                     sections = query_sections(stdout)
                     failed = [q for q in repo_questions
-                              if "Warning: could not reach the reranker" in sections.get(q["question"], "")]
+                              if reranker_failed(sections.get(q["question"], ""))]
                     for question in failed:
                         recovered = False
                         for attempt in range(1, 4):
@@ -225,13 +248,13 @@ def main() -> int:
                             retry_stdout = run_cli(retry_command, retry_log, retry_label)
                             retry_logs.append(retry_log.name)
                             retry_section = query_sections(retry_stdout).get(question["question"], "")
-                            if "Warning: could not reach the reranker" not in retry_section:
+                            if not reranker_failed(retry_section):
                                 parsed[question["id"]] = parse_outputs(retry_stdout, [question])[question["id"]]
                                 recovered = True
                                 break
                         if not recovered:
                             raise RuntimeError(f"Reranker failed after three retries for {label}/{question['id']}")
-                scores = [score_question(q, parsed[q["id"]], shas[repo_name]) for q in repo_questions]
+                scores = [score_question(q, parsed[q["id"]], shas[repo_name], repo_path) for q in repo_questions]
                 runs[label] = {
                     "repo": repo_name, "mode": mode, "reranking": rerank,
                     "snapshot_sha": shas[repo_name], "output_log": log.name,

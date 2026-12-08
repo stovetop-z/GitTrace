@@ -1,0 +1,17 @@
+{
+  "question_id": "gt-01",
+  "scope": "Ten candidates from the first vector query captured in the Laya main run and Gemini pilot, judged from the captured text for direct/related usefulness, regardless of displayed commit. This is a small Codex-authored manual review, not an independent human annotation or a complete judgment set.",
+  "criterion": "Positive means direct or related under the service rubric; negative means irrelevant. The labels judge useful context, not the frozen snapshot-span retrieval metric.",
+  "candidates": [
+    {"id":"77","label":"related","reason":"Declares lineage depth and the search interface, but does not show the adjustment."},
+    {"id":"47","label":"related","reason":"Shows vector ranking by match similarity, but omits the decay calculation."},
+    {"id":"353","label":"irrelevant","reason":"An embedding smoke test with no lineage-depth adjustment."},
+    {"id":"81","label":"irrelevant","reason":"Generic historical search declarations without lineage-depth details."},
+    {"id":"110","label":"irrelevant","reason":"Keyword expansion rules do not explain the vector lineage adjustment."},
+    {"id":"115","label":"irrelevant","reason":"BM25 declarations do not explain lineage-adjusted cosine."},
+    {"id":"347","label":"irrelevant","reason":"The interactive prompt and reranker plumbing do not explain the scoring adjustment."},
+    {"id":"57","label":"related","reason":"Lineage inference is context for lineage depth, but this excerpt does not show the search decay."},
+    {"id":"310","label":"irrelevant","reason":"Reranker response processing does not calculate lineage decay."},
+    {"id":"371","label":"irrelevant","reason":"A keyword-retrieval test fixture does not explain lineage-adjusted cosine."}
+  ]
+}

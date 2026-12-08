@@ -1,0 +1,703 @@
+comparison,metric,question_id,repo,baseline,treatment,delta
+keyword: expansion on - off,precision_at_5,gt-01,gittrace,0.2,0.2,0.0
+keyword: expansion on - off,precision_at_5,gt-02,gittrace,0.2,0.2,0.0
+keyword: expansion on - off,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,gt-04,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,gt-07,gittrace,0.2,0.2,0.0
+keyword: expansion on - off,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+keyword: expansion on - off,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,llama-01,llama_cpp,0.4,0.4,0.0
+keyword: expansion on - off,precision_at_5,llama-02,llama_cpp,0.4,0.4,0.0
+keyword: expansion on - off,precision_at_5,llama-03,llama_cpp,0.2,0.2,0.0
+keyword: expansion on - off,precision_at_5,llama-04,llama_cpp,0.4,0.4,0.0
+keyword: expansion on - off,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,llama-07,llama_cpp,0.2,0.2,0.0
+keyword: expansion on - off,precision_at_5,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,precision_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,gt-01,gittrace,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,gt-02,gittrace,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,gt-04,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,gt-07,gittrace,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,llama-01,llama_cpp,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,llama-02,llama_cpp,0.5,0.5,0.0
+keyword: expansion on - off,recall_at_5,llama-03,llama_cpp,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+keyword: expansion on - off,recall_at_5,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,recall_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,gt-01,gittrace,0.5,0.5,0.0
+keyword: expansion on - off,reciprocal_rank,gt-02,gittrace,1.0,1.0,0.0
+keyword: expansion on - off,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,gt-04,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,gt-07,gittrace,0.3333333333333333,0.3333333333333333,0.0
+keyword: expansion on - off,reciprocal_rank,gt-08,gittrace,0.25,0.25,0.0
+keyword: expansion on - off,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,llama-01,llama_cpp,0.5,0.5,0.0
+keyword: expansion on - off,reciprocal_rank,llama-02,llama_cpp,0.5,0.5,0.0
+keyword: expansion on - off,reciprocal_rank,llama-03,llama_cpp,0.2,0.2,0.0
+keyword: expansion on - off,reciprocal_rank,llama-04,llama_cpp,0.5,0.5,0.0
+keyword: expansion on - off,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,llama-07,llama_cpp,1.0,1.0,0.0
+keyword: expansion on - off,reciprocal_rank,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: expansion on - off,reciprocal_rank,llama-09,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,gt-01,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,gt-02,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,gt-03,gittrace,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,gt-04,gittrace,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,gt-07,gittrace,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,llama-02,llama_cpp,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,llama-04,llama_cpp,0.4,0.4,0.0
+hybrid: expansion on - off,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,precision_at_5,llama-07,llama_cpp,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+hybrid: expansion on - off,precision_at_5,llama-09,llama_cpp,0.2,0.2,0.0
+hybrid: expansion on - off,recall_at_5,gt-01,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-02,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-03,gittrace,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-04,gittrace,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-07,gittrace,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid: expansion on - off,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+hybrid: expansion on - off,recall_at_5,llama-09,llama_cpp,1.0,1.0,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-01,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-02,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-03,gittrace,0.2,0.2,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-04,gittrace,0.5,0.5,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-07,gittrace,0.2,0.2,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-08,gittrace,0.5,0.5,0.0
+hybrid: expansion on - off,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-08,llama_cpp,0.3333333333333333,0.3333333333333333,0.0
+hybrid: expansion on - off,reciprocal_rank,llama-09,llama_cpp,0.3333333333333333,0.3333333333333333,0.0
+vector: zero depth - normal depth,precision_at_5,gt-01,gittrace,0.0,0.2,0.2
+vector: zero depth - normal depth,precision_at_5,gt-02,gittrace,0.0,0.2,0.2
+vector: zero depth - normal depth,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,gt-04,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,gt-07,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+vector: zero depth - normal depth,precision_at_5,gt-09,gittrace,0.0,0.2,0.2
+vector: zero depth - normal depth,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,llama-02,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,llama-04,llama_cpp,0.2,0.2,0.0
+vector: zero depth - normal depth,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,llama-07,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+vector: zero depth - normal depth,precision_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-01,gittrace,0.0,1.0,1.0
+vector: zero depth - normal depth,recall_at_5,gt-02,gittrace,0.0,1.0,1.0
+vector: zero depth - normal depth,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-04,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-07,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+vector: zero depth - normal depth,recall_at_5,gt-09,gittrace,0.0,1.0,1.0
+vector: zero depth - normal depth,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-02,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-07,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+vector: zero depth - normal depth,recall_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,gt-01,gittrace,0.0,1.0,1.0
+vector: zero depth - normal depth,reciprocal_rank,gt-02,gittrace,0.0,0.25,0.25
+vector: zero depth - normal depth,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,gt-04,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,gt-07,gittrace,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,gt-08,gittrace,1.0,0.2,-0.8
+vector: zero depth - normal depth,reciprocal_rank,gt-09,gittrace,0.0,0.2,0.2
+vector: zero depth - normal depth,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-02,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-04,llama_cpp,0.25,0.25,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-07,llama_cpp,0.0,0.0,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-08,llama_cpp,0.25,0.25,0.0
+vector: zero depth - normal depth,reciprocal_rank,llama-09,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,gt-01,gittrace,0.0,0.2,0.2
+hybrid: zero depth - normal depth,precision_at_5,gt-02,gittrace,0.0,0.2,0.2
+hybrid: zero depth - normal depth,precision_at_5,gt-03,gittrace,0.2,0.0,-0.2
+hybrid: zero depth - normal depth,precision_at_5,gt-04,gittrace,0.2,0.2,0.0
+hybrid: zero depth - normal depth,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,gt-07,gittrace,0.2,0.0,-0.2
+hybrid: zero depth - normal depth,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+hybrid: zero depth - normal depth,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-02,llama_cpp,0.2,0.2,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-04,llama_cpp,0.4,0.4,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-07,llama_cpp,0.2,0.2,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+hybrid: zero depth - normal depth,precision_at_5,llama-09,llama_cpp,0.2,0.2,0.0
+hybrid: zero depth - normal depth,recall_at_5,gt-01,gittrace,0.0,1.0,1.0
+hybrid: zero depth - normal depth,recall_at_5,gt-02,gittrace,0.0,1.0,1.0
+hybrid: zero depth - normal depth,recall_at_5,gt-03,gittrace,1.0,0.0,-1.0
+hybrid: zero depth - normal depth,recall_at_5,gt-04,gittrace,1.0,1.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,gt-07,gittrace,1.0,0.0,-1.0
+hybrid: zero depth - normal depth,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+hybrid: zero depth - normal depth,recall_at_5,llama-09,llama_cpp,1.0,1.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,gt-01,gittrace,0.0,1.0,1.0
+hybrid: zero depth - normal depth,reciprocal_rank,gt-02,gittrace,0.0,1.0,1.0
+hybrid: zero depth - normal depth,reciprocal_rank,gt-03,gittrace,0.2,0.0,-0.2
+hybrid: zero depth - normal depth,reciprocal_rank,gt-04,gittrace,0.5,0.5,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,gt-07,gittrace,0.2,0.0,-0.2
+hybrid: zero depth - normal depth,reciprocal_rank,gt-08,gittrace,0.5,0.2,-0.3
+hybrid: zero depth - normal depth,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-08,llama_cpp,0.3333333333333333,0.3333333333333333,0.0
+hybrid: zero depth - normal depth,reciprocal_rank,llama-09,llama_cpp,0.3333333333333333,0.3333333333333333,0.0
+vector: raw query - instructed query,precision_at_5,gt-01,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,gt-02,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,gt-04,gittrace,0.0,0.4,0.4
+vector: raw query - instructed query,precision_at_5,gt-05,gittrace,0.0,0.2,0.2
+vector: raw query - instructed query,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,gt-07,gittrace,0.0,0.4,0.4
+vector: raw query - instructed query,precision_at_5,gt-08,gittrace,0.2,0.4,0.2
+vector: raw query - instructed query,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,llama-02,llama_cpp,0.0,0.4,0.4
+vector: raw query - instructed query,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,llama-04,llama_cpp,0.2,0.4,0.2
+vector: raw query - instructed query,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,precision_at_5,llama-07,llama_cpp,0.0,0.4,0.4
+vector: raw query - instructed query,precision_at_5,llama-08,llama_cpp,0.2,0.0,-0.2
+vector: raw query - instructed query,precision_at_5,llama-09,llama_cpp,0.0,0.2,0.2
+vector: raw query - instructed query,recall_at_5,gt-01,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,gt-02,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,gt-04,gittrace,0.0,1.0,1.0
+vector: raw query - instructed query,recall_at_5,gt-05,gittrace,0.0,1.0,1.0
+vector: raw query - instructed query,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,gt-07,gittrace,0.0,1.0,1.0
+vector: raw query - instructed query,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+vector: raw query - instructed query,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,llama-02,llama_cpp,0.0,0.5,0.5
+vector: raw query - instructed query,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+vector: raw query - instructed query,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,recall_at_5,llama-07,llama_cpp,0.0,1.0,1.0
+vector: raw query - instructed query,recall_at_5,llama-08,llama_cpp,1.0,0.0,-1.0
+vector: raw query - instructed query,recall_at_5,llama-09,llama_cpp,0.0,1.0,1.0
+vector: raw query - instructed query,reciprocal_rank,gt-01,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,gt-02,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,gt-04,gittrace,0.0,0.5,0.5
+vector: raw query - instructed query,reciprocal_rank,gt-05,gittrace,0.0,0.2,0.2
+vector: raw query - instructed query,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,gt-07,gittrace,0.0,1.0,1.0
+vector: raw query - instructed query,reciprocal_rank,gt-08,gittrace,1.0,1.0,0.0
+vector: raw query - instructed query,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,llama-02,llama_cpp,0.0,1.0,1.0
+vector: raw query - instructed query,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,llama-04,llama_cpp,0.25,1.0,0.75
+vector: raw query - instructed query,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+vector: raw query - instructed query,reciprocal_rank,llama-07,llama_cpp,0.0,0.5,0.5
+vector: raw query - instructed query,reciprocal_rank,llama-08,llama_cpp,0.25,0.0,-0.25
+vector: raw query - instructed query,reciprocal_rank,llama-09,llama_cpp,0.0,0.25,0.25
+keyword - vector,precision_at_5,gt-01,gittrace,0.0,0.2,0.2
+keyword - vector,precision_at_5,gt-02,gittrace,0.0,0.2,0.2
+keyword - vector,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+keyword - vector,precision_at_5,gt-04,gittrace,0.0,0.0,0.0
+keyword - vector,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword - vector,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword - vector,precision_at_5,gt-07,gittrace,0.0,0.2,0.2
+keyword - vector,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+keyword - vector,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword - vector,precision_at_5,llama-01,llama_cpp,0.0,0.4,0.4
+keyword - vector,precision_at_5,llama-02,llama_cpp,0.0,0.4,0.4
+keyword - vector,precision_at_5,llama-03,llama_cpp,0.0,0.2,0.2
+keyword - vector,precision_at_5,llama-04,llama_cpp,0.2,0.4,0.2
+keyword - vector,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword - vector,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword - vector,precision_at_5,llama-07,llama_cpp,0.0,0.2,0.2
+keyword - vector,precision_at_5,llama-08,llama_cpp,0.2,0.0,-0.2
+keyword - vector,precision_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword - vector,recall_at_5,gt-01,gittrace,0.0,1.0,1.0
+keyword - vector,recall_at_5,gt-02,gittrace,0.0,1.0,1.0
+keyword - vector,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+keyword - vector,recall_at_5,gt-04,gittrace,0.0,0.0,0.0
+keyword - vector,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword - vector,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword - vector,recall_at_5,gt-07,gittrace,0.0,1.0,1.0
+keyword - vector,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+keyword - vector,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword - vector,recall_at_5,llama-01,llama_cpp,0.0,1.0,1.0
+keyword - vector,recall_at_5,llama-02,llama_cpp,0.0,0.5,0.5
+keyword - vector,recall_at_5,llama-03,llama_cpp,0.0,1.0,1.0
+keyword - vector,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+keyword - vector,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword - vector,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword - vector,recall_at_5,llama-07,llama_cpp,0.0,1.0,1.0
+keyword - vector,recall_at_5,llama-08,llama_cpp,1.0,0.0,-1.0
+keyword - vector,recall_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,gt-01,gittrace,0.0,0.5,0.5
+keyword - vector,reciprocal_rank,gt-02,gittrace,0.0,1.0,1.0
+keyword - vector,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,gt-04,gittrace,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,gt-07,gittrace,0.0,0.3333333333333333,0.3333333333333333
+keyword - vector,reciprocal_rank,gt-08,gittrace,1.0,0.25,-0.75
+keyword - vector,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,llama-01,llama_cpp,0.0,0.5,0.5
+keyword - vector,reciprocal_rank,llama-02,llama_cpp,0.0,0.5,0.5
+keyword - vector,reciprocal_rank,llama-03,llama_cpp,0.0,0.2,0.2
+keyword - vector,reciprocal_rank,llama-04,llama_cpp,0.25,0.5,0.25
+keyword - vector,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+keyword - vector,reciprocal_rank,llama-07,llama_cpp,0.0,1.0,1.0
+keyword - vector,reciprocal_rank,llama-08,llama_cpp,0.25,0.0,-0.25
+keyword - vector,reciprocal_rank,llama-09,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,precision_at_5,gt-01,gittrace,0.2,0.0,-0.2
+hybrid - keyword,precision_at_5,gt-02,gittrace,0.2,0.0,-0.2
+hybrid - keyword,precision_at_5,gt-03,gittrace,0.0,0.2,0.2
+hybrid - keyword,precision_at_5,gt-04,gittrace,0.0,0.2,0.2
+hybrid - keyword,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid - keyword,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid - keyword,precision_at_5,gt-07,gittrace,0.2,0.2,0.0
+hybrid - keyword,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+hybrid - keyword,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid - keyword,precision_at_5,llama-01,llama_cpp,0.4,0.0,-0.4
+hybrid - keyword,precision_at_5,llama-02,llama_cpp,0.4,0.2,-0.2
+hybrid - keyword,precision_at_5,llama-03,llama_cpp,0.2,0.0,-0.2
+hybrid - keyword,precision_at_5,llama-04,llama_cpp,0.4,0.4,0.0
+hybrid - keyword,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,precision_at_5,llama-07,llama_cpp,0.2,0.2,0.0
+hybrid - keyword,precision_at_5,llama-08,llama_cpp,0.0,0.2,0.2
+hybrid - keyword,precision_at_5,llama-09,llama_cpp,0.0,0.2,0.2
+hybrid - keyword,recall_at_5,gt-01,gittrace,1.0,0.0,-1.0
+hybrid - keyword,recall_at_5,gt-02,gittrace,1.0,0.0,-1.0
+hybrid - keyword,recall_at_5,gt-03,gittrace,0.0,1.0,1.0
+hybrid - keyword,recall_at_5,gt-04,gittrace,0.0,1.0,1.0
+hybrid - keyword,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid - keyword,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid - keyword,recall_at_5,gt-07,gittrace,1.0,1.0,0.0
+hybrid - keyword,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+hybrid - keyword,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid - keyword,recall_at_5,llama-01,llama_cpp,1.0,0.0,-1.0
+hybrid - keyword,recall_at_5,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid - keyword,recall_at_5,llama-03,llama_cpp,1.0,0.0,-1.0
+hybrid - keyword,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid - keyword,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid - keyword,recall_at_5,llama-08,llama_cpp,0.0,1.0,1.0
+hybrid - keyword,recall_at_5,llama-09,llama_cpp,0.0,1.0,1.0
+hybrid - keyword,reciprocal_rank,gt-01,gittrace,0.5,0.0,-0.5
+hybrid - keyword,reciprocal_rank,gt-02,gittrace,1.0,0.0,-1.0
+hybrid - keyword,reciprocal_rank,gt-03,gittrace,0.0,0.2,0.2
+hybrid - keyword,reciprocal_rank,gt-04,gittrace,0.0,0.5,0.5
+hybrid - keyword,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+hybrid - keyword,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+hybrid - keyword,reciprocal_rank,gt-07,gittrace,0.3333333333333333,0.2,-0.1333333333333333
+hybrid - keyword,reciprocal_rank,gt-08,gittrace,0.25,0.5,0.25
+hybrid - keyword,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+hybrid - keyword,reciprocal_rank,llama-01,llama_cpp,0.5,0.0,-0.5
+hybrid - keyword,reciprocal_rank,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid - keyword,reciprocal_rank,llama-03,llama_cpp,0.2,0.0,-0.2
+hybrid - keyword,reciprocal_rank,llama-04,llama_cpp,0.5,1.0,0.5
+hybrid - keyword,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid - keyword,reciprocal_rank,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid - keyword,reciprocal_rank,llama-08,llama_cpp,0.0,0.3333333333333333,0.3333333333333333
+hybrid - keyword,reciprocal_rank,llama-09,llama_cpp,0.0,0.3333333333333333,0.3333333333333333
+vector: Laya - no reranker,precision_at_5,gt-01,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,gt-02,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,gt-04,gittrace,0.0,0.2,0.2
+vector: Laya - no reranker,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,gt-07,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,gt-08,gittrace,0.2,0.0,-0.2
+vector: Laya - no reranker,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-02,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-04,llama_cpp,0.2,0.2,0.0
+vector: Laya - no reranker,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-07,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+vector: Laya - no reranker,precision_at_5,llama-09,llama_cpp,0.0,0.2,0.2
+vector: Laya - no reranker,recall_at_5,gt-01,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,gt-02,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,gt-04,gittrace,0.0,1.0,1.0
+vector: Laya - no reranker,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,gt-07,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,gt-08,gittrace,1.0,0.0,-1.0
+vector: Laya - no reranker,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-02,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-07,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+vector: Laya - no reranker,recall_at_5,llama-09,llama_cpp,0.0,1.0,1.0
+vector: Laya - no reranker,reciprocal_rank,gt-01,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,gt-02,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,gt-04,gittrace,0.0,0.2,0.2
+vector: Laya - no reranker,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,gt-07,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,gt-08,gittrace,1.0,0.0,-1.0
+vector: Laya - no reranker,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-02,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-04,llama_cpp,0.25,0.2,-0.04999999999999999
+vector: Laya - no reranker,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-07,llama_cpp,0.0,0.0,0.0
+vector: Laya - no reranker,reciprocal_rank,llama-08,llama_cpp,0.3333333333333333,0.5,0.16666666666666669
+vector: Laya - no reranker,reciprocal_rank,llama-09,llama_cpp,0.0,1.0,1.0
+vector: Gemini - no reranker,precision_at_5,gt-01,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,gt-02,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,gt-04,gittrace,0.0,0.2,0.2
+vector: Gemini - no reranker,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,gt-07,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,gt-08,gittrace,0.2,0.2,0.0
+vector: Gemini - no reranker,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,llama-02,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,llama-04,llama_cpp,0.2,0.2,0.0
+vector: Gemini - no reranker,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,precision_at_5,llama-07,llama_cpp,0.0,0.2,0.2
+vector: Gemini - no reranker,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+vector: Gemini - no reranker,precision_at_5,llama-09,llama_cpp,0.0,0.2,0.2
+vector: Gemini - no reranker,recall_at_5,gt-01,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-02,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-04,gittrace,0.0,1.0,1.0
+vector: Gemini - no reranker,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-07,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+vector: Gemini - no reranker,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-02,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-07,llama_cpp,0.0,1.0,1.0
+vector: Gemini - no reranker,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+vector: Gemini - no reranker,recall_at_5,llama-09,llama_cpp,0.0,1.0,1.0
+vector: Gemini - no reranker,reciprocal_rank,gt-01,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-02,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-04,gittrace,0.0,1.0,1.0
+vector: Gemini - no reranker,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-07,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-08,gittrace,1.0,1.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,llama-02,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,llama-04,llama_cpp,0.25,1.0,0.75
+vector: Gemini - no reranker,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+vector: Gemini - no reranker,reciprocal_rank,llama-07,llama_cpp,0.0,1.0,1.0
+vector: Gemini - no reranker,reciprocal_rank,llama-08,llama_cpp,0.3333333333333333,1.0,0.6666666666666667
+vector: Gemini - no reranker,reciprocal_rank,llama-09,llama_cpp,0.0,1.0,1.0
+keyword: Laya - no reranker,precision_at_5,gt-01,gittrace,0.2,0.0,-0.2
+keyword: Laya - no reranker,precision_at_5,gt-02,gittrace,0.2,0.2,0.0
+keyword: Laya - no reranker,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,gt-04,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,gt-07,gittrace,0.2,0.2,0.0
+keyword: Laya - no reranker,precision_at_5,gt-08,gittrace,0.2,0.0,-0.2
+keyword: Laya - no reranker,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,llama-01,llama_cpp,0.4,0.0,-0.4
+keyword: Laya - no reranker,precision_at_5,llama-02,llama_cpp,0.4,0.0,-0.4
+keyword: Laya - no reranker,precision_at_5,llama-03,llama_cpp,0.2,0.2,0.0
+keyword: Laya - no reranker,precision_at_5,llama-04,llama_cpp,0.4,0.2,-0.2
+keyword: Laya - no reranker,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,llama-07,llama_cpp,0.2,0.2,0.0
+keyword: Laya - no reranker,precision_at_5,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,precision_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-01,gittrace,1.0,0.0,-1.0
+keyword: Laya - no reranker,recall_at_5,gt-02,gittrace,1.0,1.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-04,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-07,gittrace,1.0,1.0,0.0
+keyword: Laya - no reranker,recall_at_5,gt-08,gittrace,1.0,0.0,-1.0
+keyword: Laya - no reranker,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-01,llama_cpp,1.0,0.0,-1.0
+keyword: Laya - no reranker,recall_at_5,llama-02,llama_cpp,0.5,0.0,-0.5
+keyword: Laya - no reranker,recall_at_5,llama-03,llama_cpp,1.0,1.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,recall_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,gt-01,gittrace,0.5,0.0,-0.5
+keyword: Laya - no reranker,reciprocal_rank,gt-02,gittrace,1.0,0.5,-0.5
+keyword: Laya - no reranker,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,gt-04,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,gt-07,gittrace,0.3333333333333333,0.5,0.16666666666666669
+keyword: Laya - no reranker,reciprocal_rank,gt-08,gittrace,0.25,0.0,-0.25
+keyword: Laya - no reranker,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,llama-01,llama_cpp,0.5,0.0,-0.5
+keyword: Laya - no reranker,reciprocal_rank,llama-02,llama_cpp,0.5,0.0,-0.5
+keyword: Laya - no reranker,reciprocal_rank,llama-03,llama_cpp,0.2,0.3333333333333333,0.1333333333333333
+keyword: Laya - no reranker,reciprocal_rank,llama-04,llama_cpp,0.5,1.0,0.5
+keyword: Laya - no reranker,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,llama-07,llama_cpp,1.0,0.25,-0.75
+keyword: Laya - no reranker,reciprocal_rank,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: Laya - no reranker,reciprocal_rank,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,gt-01,gittrace,0.2,0.2,0.0
+keyword: Gemini - no reranker,precision_at_5,gt-02,gittrace,0.2,0.2,0.0
+keyword: Gemini - no reranker,precision_at_5,gt-03,gittrace,0.0,0.2,0.2
+keyword: Gemini - no reranker,precision_at_5,gt-04,gittrace,0.0,0.2,0.2
+keyword: Gemini - no reranker,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,gt-07,gittrace,0.2,0.4,0.2
+keyword: Gemini - no reranker,precision_at_5,gt-08,gittrace,0.2,0.4,0.2
+keyword: Gemini - no reranker,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-01,llama_cpp,0.4,0.4,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-02,llama_cpp,0.4,0.6,0.19999999999999996
+keyword: Gemini - no reranker,precision_at_5,llama-03,llama_cpp,0.2,0.2,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-04,llama_cpp,0.4,0.4,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-07,llama_cpp,0.2,0.2,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,precision_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-01,gittrace,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-02,gittrace,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-03,gittrace,0.0,1.0,1.0
+keyword: Gemini - no reranker,recall_at_5,gt-04,gittrace,0.0,1.0,1.0
+keyword: Gemini - no reranker,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-07,gittrace,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-01,llama_cpp,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-02,llama_cpp,0.5,1.0,0.5
+keyword: Gemini - no reranker,recall_at_5,llama-03,llama_cpp,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,recall_at_5,llama-09,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,gt-01,gittrace,0.5,1.0,0.5
+keyword: Gemini - no reranker,reciprocal_rank,gt-02,gittrace,1.0,1.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,gt-03,gittrace,0.0,0.5,0.5
+keyword: Gemini - no reranker,reciprocal_rank,gt-04,gittrace,0.0,0.5,0.5
+keyword: Gemini - no reranker,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,gt-07,gittrace,0.3333333333333333,1.0,0.6666666666666667
+keyword: Gemini - no reranker,reciprocal_rank,gt-08,gittrace,0.25,1.0,0.75
+keyword: Gemini - no reranker,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,llama-01,llama_cpp,0.5,1.0,0.5
+keyword: Gemini - no reranker,reciprocal_rank,llama-02,llama_cpp,0.5,0.5,0.0
+keyword: Gemini - no reranker,reciprocal_rank,llama-03,llama_cpp,0.2,1.0,0.8
+keyword: Gemini - no reranker,reciprocal_rank,llama-04,llama_cpp,0.5,1.0,0.5
+keyword: Gemini - no reranker,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,llama-07,llama_cpp,1.0,1.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,llama-08,llama_cpp,0.0,0.0,0.0
+keyword: Gemini - no reranker,reciprocal_rank,llama-09,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,gt-01,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,gt-02,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,gt-03,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,gt-04,gittrace,0.2,0.4,0.2
+hybrid: Laya - no reranker,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,gt-07,gittrace,0.2,0.0,-0.2
+hybrid: Laya - no reranker,precision_at_5,gt-08,gittrace,0.2,0.0,-0.2
+hybrid: Laya - no reranker,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-02,llama_cpp,0.2,0.2,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-04,llama_cpp,0.4,0.2,-0.2
+hybrid: Laya - no reranker,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-07,llama_cpp,0.4,0.2,-0.2
+hybrid: Laya - no reranker,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+hybrid: Laya - no reranker,precision_at_5,llama-09,llama_cpp,0.2,0.2,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-01,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-02,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-03,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-04,gittrace,1.0,1.0,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,gt-07,gittrace,1.0,0.0,-1.0
+hybrid: Laya - no reranker,recall_at_5,gt-08,gittrace,1.0,0.0,-1.0
+hybrid: Laya - no reranker,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+hybrid: Laya - no reranker,recall_at_5,llama-09,llama_cpp,1.0,1.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-01,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-02,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-03,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-04,gittrace,0.5,0.5,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,gt-07,gittrace,0.2,0.0,-0.2
+hybrid: Laya - no reranker,reciprocal_rank,gt-08,gittrace,0.5,0.0,-0.5
+hybrid: Laya - no reranker,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,llama-01,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,llama-02,llama_cpp,0.5,0.3333333333333333,-0.16666666666666669
+hybrid: Laya - no reranker,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: Laya - no reranker,reciprocal_rank,llama-07,llama_cpp,1.0,0.25,-0.75
+hybrid: Laya - no reranker,reciprocal_rank,llama-08,llama_cpp,0.3333333333333333,0.2,-0.1333333333333333
+hybrid: Laya - no reranker,reciprocal_rank,llama-09,llama_cpp,0.3333333333333333,0.5,0.16666666666666669
+hybrid: Gemini - no reranker,precision_at_5,gt-01,gittrace,0.0,0.2,0.2
+hybrid: Gemini - no reranker,precision_at_5,gt-02,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,gt-03,gittrace,0.0,0.2,0.2
+hybrid: Gemini - no reranker,precision_at_5,gt-04,gittrace,0.2,0.4,0.2
+hybrid: Gemini - no reranker,precision_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,gt-07,gittrace,0.2,0.2,0.0
+hybrid: Gemini - no reranker,precision_at_5,gt-08,gittrace,0.2,0.4,0.2
+hybrid: Gemini - no reranker,precision_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-01,llama_cpp,0.0,0.2,0.2
+hybrid: Gemini - no reranker,precision_at_5,llama-02,llama_cpp,0.2,0.4,0.2
+hybrid: Gemini - no reranker,precision_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-04,llama_cpp,0.4,0.4,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-07,llama_cpp,0.4,0.4,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-08,llama_cpp,0.2,0.2,0.0
+hybrid: Gemini - no reranker,precision_at_5,llama-09,llama_cpp,0.2,0.2,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-01,gittrace,0.0,1.0,1.0
+hybrid: Gemini - no reranker,recall_at_5,gt-02,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-03,gittrace,0.0,1.0,1.0
+hybrid: Gemini - no reranker,recall_at_5,gt-04,gittrace,1.0,1.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-05,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-06,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-07,gittrace,1.0,1.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-08,gittrace,1.0,1.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,gt-09,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-01,llama_cpp,0.0,1.0,1.0
+hybrid: Gemini - no reranker,recall_at_5,llama-02,llama_cpp,0.5,0.5,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-08,llama_cpp,1.0,1.0,0.0
+hybrid: Gemini - no reranker,recall_at_5,llama-09,llama_cpp,1.0,1.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,gt-01,gittrace,0.0,1.0,1.0
+hybrid: Gemini - no reranker,reciprocal_rank,gt-02,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,gt-03,gittrace,0.0,1.0,1.0
+hybrid: Gemini - no reranker,reciprocal_rank,gt-04,gittrace,0.5,1.0,0.5
+hybrid: Gemini - no reranker,reciprocal_rank,gt-05,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,gt-06,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,gt-07,gittrace,0.2,1.0,0.8
+hybrid: Gemini - no reranker,reciprocal_rank,gt-08,gittrace,0.5,1.0,0.5
+hybrid: Gemini - no reranker,reciprocal_rank,gt-09,gittrace,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-01,llama_cpp,0.0,1.0,1.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-02,llama_cpp,0.5,1.0,0.5
+hybrid: Gemini - no reranker,reciprocal_rank,llama-03,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-04,llama_cpp,1.0,1.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-05,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-06,llama_cpp,0.0,0.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-07,llama_cpp,1.0,1.0,0.0
+hybrid: Gemini - no reranker,reciprocal_rank,llama-08,llama_cpp,0.3333333333333333,1.0,0.6666666666666667
+hybrid: Gemini - no reranker,reciprocal_rank,llama-09,llama_cpp,0.3333333333333333,1.0,0.6666666666666667

@@ -1,0 +1,137 @@
+{
+  "question_id": "llama-05",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank input."
+    },
+    {
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples speculative tokens."
+    },
+    {
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Handles server tasks, not KV cache cell allocation."
+    },
+    {
+      "id": "174",
+      "label": "irrelevant",
+      "reason": "Model preset values."
+    },
+    {
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative model preset values."
+    },
+    {
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts input tokens."
+    },
+    {
+      "id": "176",
+      "label": "irrelevant",
+      "reason": "Model preset values."
+    },
+    {
+      "id": "926",
+      "label": "related",
+      "reason": "Shows diagnostic state at the start of find_slot, but not the search algorithm."
+    },
+    {
+      "id": "2729",
+      "label": "related",
+      "reason": "Handles prompt tokens already in the KV cache, not microbatch slot search."
+    },
+    {
+      "id": "70",
+      "label": "related",
+      "reason": "Configures context and unified KV pool size."
+    },
+    {
+      "id": "909",
+      "label": "related",
+      "reason": "Moves the search head when KV cache cells are freed."
+    },
+    {
+      "id": "988",
+      "label": "related",
+      "reason": "Restores KV-cache slot metadata and data, not the slot search itself."
+    },
+    {
+      "id": "994",
+      "label": "related",
+      "reason": "Restores mirrored cache slot layouts instead of searching."
+    },
+    {
+      "id": "912",
+      "label": "related",
+      "reason": "Moves the search head after freeing KV cells."
+    },
+    {
+      "id": "913",
+      "label": "related",
+      "reason": "Updates the cache head after sequence positions shift or cells are freed."
+    },
+    {
+      "id": "1009",
+      "label": "related",
+      "reason": "Stores KV cache slot information and microbatches in a context."
+    },
+    {
+      "id": "1386",
+      "label": "related",
+      "reason": "Constructs a KV cache with model and context settings."
+    },
+    {
+      "id": "2578",
+      "label": "irrelevant",
+      "reason": "Configures server idle-slot prompt caching, not KV microbatch allocation."
+    },
+    {
+      "id": "2577",
+      "label": "irrelevant",
+      "reason": "Initializes server queues and idle-slot prompt caching."
+    },
+    {
+      "id": "996",
+      "label": "related",
+      "reason": "Checks allocated cells while restoring KV-cache state."
+    },
+    {
+      "id": "2706",
+      "label": "irrelevant",
+      "reason": "Handles server prompt-cache reuse and shifting."
+    },
+    {
+      "id": "2705",
+      "label": "irrelevant",
+      "reason": "Handles server prompt-cache reuse and shifting."
+    },
+    {
+      "id": "2707",
+      "label": "irrelevant",
+      "reason": "Matches cached prompt chunks for server reuse."
+    },
+    {
+      "id": "73",
+      "label": "related",
+      "reason": "Configures unified KV buffer and cache options."
+    },
+    {
+      "id": "2728",
+      "label": "irrelevant",
+      "reason": "Handles a multimodal prompt chunk already cached."
+    },
+    {
+      "id": "155",
+      "label": "related",
+      "reason": "Configures draft-model KV cache types, but not slot search."
+    }
+  ]
+}

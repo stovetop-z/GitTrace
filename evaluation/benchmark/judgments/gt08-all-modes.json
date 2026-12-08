@@ -1,0 +1,92 @@
+{
+  "question_id": "gt-08",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "47",
+      "label": "direct",
+      "reason": "Names reciprocal rank fusion and constructs vector and BM25 inputs."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Older query prompt and reranker handling without hybrid retrieval."
+    },
+    {
+      "id": "310",
+      "label": "irrelevant",
+      "reason": "Sorts reranker classifications, not hybrid retrieval."
+    },
+    {
+      "id": "338",
+      "label": "related",
+      "reason": "Selects the hybrid retrieval mode through CLI options."
+    },
+    {
+      "id": "81",
+      "label": "irrelevant",
+      "reason": "Older generic search declarations without hybrid mode."
+    },
+    {
+      "id": "342",
+      "label": "irrelevant",
+      "reason": "Completes CLI execution and profiling."
+    },
+    {
+      "id": "371",
+      "label": "related",
+      "reason": "Tests lexical retrieval, one component of hybrid search."
+    },
+    {
+      "id": "115",
+      "label": "related",
+      "reason": "Declares BM25 scoring used for the keyword lane."
+    },
+    {
+      "id": "315",
+      "label": "irrelevant",
+      "reason": "Query prompt and reranker handling without hybrid details."
+    },
+    {
+      "id": "332",
+      "label": "related",
+      "reason": "Dispatches queries using the selected retrieval mode."
+    },
+    {
+      "id": "401",
+      "label": "related",
+      "reason": "Tests validation of the retrieval-mode option."
+    },
+    {
+      "id": "329",
+      "label": "related",
+      "reason": "Passes the selected retrieval mode to search."
+    },
+    {
+      "id": "48",
+      "label": "direct",
+      "reason": "Adds reciprocal vector and lexical rank contributions with the RRF constant."
+    },
+    {
+      "id": "331",
+      "label": "related",
+      "reason": "Passes the chosen retrieval mode to the query handler."
+    },
+    {
+      "id": "46",
+      "label": "related",
+      "reason": "Computes vector similarity for search before hybrid fusion."
+    },
+    {
+      "id": "324",
+      "label": "related",
+      "reason": "Documents the vector, keyword, and hybrid mode option."
+    },
+    {
+      "id": "77",
+      "label": "related",
+      "reason": "Declares search with a hybrid retrieval mode."
+    }
+  ]
+}

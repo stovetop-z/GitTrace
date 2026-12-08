@@ -1,0 +1,2628 @@
+{
+  "version": 1,
+  "reviewer": "Codex (AI reviewer; not human)",
+  "inputs": {
+    "questions_sha256": "23eab664b8990cbbeec35a8671e7a23c45b018ad17f09f2c488c89136309b8a6",
+    "candidate_capture_sha256": "e8d48182c9013fc3f1d70521086ea53eb932f5acb95ed001010d0870c7194d6f"
+  },
+  "judgments": {
+    "gt-01:77": {
+      "question_id": "gt-01",
+      "id": "77",
+      "label": "related",
+      "reason": "Declares lineage depth and the search interface, but does not show the adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:47": {
+      "question_id": "gt-01",
+      "id": "47",
+      "label": "related",
+      "reason": "Shows vector ranking by match similarity, but omits the decay calculation.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:353": {
+      "question_id": "gt-01",
+      "id": "353",
+      "label": "irrelevant",
+      "reason": "An embedding smoke test with no lineage-depth adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:81": {
+      "question_id": "gt-01",
+      "id": "81",
+      "label": "irrelevant",
+      "reason": "Generic historical search declarations without lineage-depth details.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:110": {
+      "question_id": "gt-01",
+      "id": "110",
+      "label": "irrelevant",
+      "reason": "Keyword expansion rules do not explain the vector lineage adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:115": {
+      "question_id": "gt-01",
+      "id": "115",
+      "label": "irrelevant",
+      "reason": "BM25 declarations do not explain lineage-adjusted cosine.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:347": {
+      "question_id": "gt-01",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "The interactive prompt and reranker plumbing do not explain the scoring adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:57": {
+      "question_id": "gt-01",
+      "id": "57",
+      "label": "related",
+      "reason": "Lineage inference is context for lineage depth, but this excerpt does not show the search decay.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:310": {
+      "question_id": "gt-01",
+      "id": "310",
+      "label": "irrelevant",
+      "reason": "Reranker response processing does not calculate lineage decay.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:371": {
+      "question_id": "gt-01",
+      "id": "371",
+      "label": "irrelevant",
+      "reason": "A keyword-retrieval test fixture does not explain lineage-adjusted cosine.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:328": {
+      "question_id": "gt-01",
+      "id": "328",
+      "label": "related",
+      "reason": "Shows raw and lineage-adjusted similarity in output, without the formula.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:46": {
+      "question_id": "gt-01",
+      "id": "46",
+      "label": "direct",
+      "reason": "Computes exponential lineage-depth decay and multiplies it into cosine.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:14": {
+      "question_id": "gt-01",
+      "id": "14",
+      "label": "direct",
+      "reason": "Comments that similarity is cosine multiplied by the lineage-depth adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:80": {
+      "question_id": "gt-01",
+      "id": "80",
+      "label": "related",
+      "reason": "Declares lineage depth, lineage inference, and cosine similarity, without the adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:63": {
+      "question_id": "gt-01",
+      "id": "63",
+      "label": "direct",
+      "reason": "Historical search multiplies cosine similarity by exponential lineage-depth decay.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:59": {
+      "question_id": "gt-01",
+      "id": "59",
+      "label": "related",
+      "reason": "Invokes historical lineage inference, but does not show the score.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:369": {
+      "question_id": "gt-01",
+      "id": "369",
+      "label": "related",
+      "reason": "A lexical test fixture states the decay relationship but is not the search implementation.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:15": {
+      "question_id": "gt-01",
+      "id": "15",
+      "label": "related",
+      "reason": "Defines the stored lineage depth used by the adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:346": {
+      "question_id": "gt-01",
+      "id": "346",
+      "label": "irrelevant",
+      "reason": "Prints similarity without explaining lineage depth or adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-01:30": {
+      "question_id": "gt-01",
+      "id": "30",
+      "label": "irrelevant",
+      "reason": "Historical search uses cosine without a lineage-depth adjustment.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:351": {
+      "question_id": "gt-02",
+      "id": "351",
+      "label": "irrelevant",
+      "reason": "Starts history scanning without loading ignore rules.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:366": {
+      "question_id": "gt-02",
+      "id": "366",
+      "label": "related",
+      "reason": "Calls repository initialization before scanning; omits its ignore-rule implementation.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:350": {
+      "question_id": "gt-02",
+      "id": "350",
+      "label": "related",
+      "reason": "Calls repository initialization; does not show the ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:129": {
+      "question_id": "gt-02",
+      "id": "129",
+      "label": "related",
+      "reason": "Reads the root .gittraceignore for the cache fingerprint, not rule registration.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:393": {
+      "question_id": "gt-02",
+      "id": "393",
+      "label": "irrelevant",
+      "reason": "Tests scanning a custom repository, without ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:347": {
+      "question_id": "gt-02",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Handles the search prompt and reranker, not initialization.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:319": {
+      "question_id": "gt-02",
+      "id": "319",
+      "label": "irrelevant",
+      "reason": "Starts history scanning without loading ignore rules.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:341": {
+      "question_id": "gt-02",
+      "id": "341",
+      "label": "irrelevant",
+      "reason": "Starts indexing and reports its outcome, without ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:349": {
+      "question_id": "gt-02",
+      "id": "349",
+      "label": "irrelevant",
+      "reason": "Parses CLI arguments without loading repository ignore rules.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:163": {
+      "question_id": "gt-02",
+      "id": "163",
+      "label": "irrelevant",
+      "reason": "Sets up a Git history walk without loading .gittraceignore.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:140": {
+      "question_id": "gt-02",
+      "id": "140",
+      "label": "direct",
+      "reason": "Reads .gittraceignore from the repository root and registers its rules.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:170": {
+      "question_id": "gt-02",
+      "id": "170",
+      "label": "direct",
+      "reason": "Historical initialization reads and registers root .gittraceignore rules.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:413": {
+      "question_id": "gt-02",
+      "id": "413",
+      "label": "irrelevant",
+      "reason": "CLI test for scanning and logging, not ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:391": {
+      "question_id": "gt-02",
+      "id": "391",
+      "label": "irrelevant",
+      "reason": "CLI test for scanning a custom repository, not ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:399": {
+      "question_id": "gt-02",
+      "id": "399",
+      "label": "irrelevant",
+      "reason": "CLI help and argument checks; no ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:392": {
+      "question_id": "gt-02",
+      "id": "392",
+      "label": "irrelevant",
+      "reason": "Tests invalid top-k arguments.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:400": {
+      "question_id": "gt-02",
+      "id": "400",
+      "label": "irrelevant",
+      "reason": "Tests invalid top-k arguments.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:414": {
+      "question_id": "gt-02",
+      "id": "414",
+      "label": "irrelevant",
+      "reason": "Tests invalid top-k arguments.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:401": {
+      "question_id": "gt-02",
+      "id": "401",
+      "label": "irrelevant",
+      "reason": "Tests invalid retrieval mode.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:130": {
+      "question_id": "gt-02",
+      "id": "130",
+      "label": "related",
+      "reason": "Reads Git global and repository exclusion sources for a fingerprint; not .gittraceignore registration.",
+      "reviewed_at_utc": null
+    },
+    "gt-02:415": {
+      "question_id": "gt-02",
+      "id": "415",
+      "label": "irrelevant",
+      "reason": "CLI test for scanning and logging, not ignore-file loading.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:129": {
+      "question_id": "gt-03",
+      "id": "129",
+      "label": "related",
+      "reason": "Checks ignored directories during filesystem traversal for the fingerprint, not the history walk.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:351": {
+      "question_id": "gt-03",
+      "id": "351",
+      "label": "irrelevant",
+      "reason": "Calls history scanning but does not show ignore checks.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:350": {
+      "question_id": "gt-03",
+      "id": "350",
+      "label": "irrelevant",
+      "reason": "Initializes the repository without showing the history ignore check.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:347": {
+      "question_id": "gt-03",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Interactive search and reranking, not the history walk.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:130": {
+      "question_id": "gt-03",
+      "id": "130",
+      "label": "related",
+      "reason": "Documents exclusion-rule configuration used by ignore handling.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:393": {
+      "question_id": "gt-03",
+      "id": "393",
+      "label": "irrelevant",
+      "reason": "Tests scanning a repository, without an ignore check.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:369": {
+      "question_id": "gt-03",
+      "id": "369",
+      "label": "related",
+      "reason": "A test fixture describes calling the ignore check and skipping paths, but is not the implementation.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:144": {
+      "question_id": "gt-03",
+      "id": "144",
+      "label": "irrelevant",
+      "reason": "Loads cache and evaluates incremental ancestry, not ignored-path skipping.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:366": {
+      "question_id": "gt-03",
+      "id": "366",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without showing ignore checks.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:349": {
+      "question_id": "gt-03",
+      "id": "349",
+      "label": "irrelevant",
+      "reason": "Parses command-line options.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:140": {
+      "question_id": "gt-03",
+      "id": "140",
+      "label": "related",
+      "reason": "Registers repository ignore rules used by later checks, without the tree-walk check.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:170": {
+      "question_id": "gt-03",
+      "id": "170",
+      "label": "related",
+      "reason": "Historical initialization registers ignore rules, without the tree-walk check.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:110": {
+      "question_id": "gt-03",
+      "id": "110",
+      "label": "irrelevant",
+      "reason": "Lexical synonym expansion does not filter Git paths.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:131": {
+      "question_id": "gt-03",
+      "id": "131",
+      "label": "irrelevant",
+      "reason": "Serializes the ignore fingerprint, not history-walk filtering.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:174": {
+      "question_id": "gt-03",
+      "id": "174",
+      "label": "direct",
+      "reason": "Historical tree callback checks git_ignore_path_is_ignored and returns before blob processing.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:151": {
+      "question_id": "gt-03",
+      "id": "151",
+      "label": "related",
+      "reason": "Invokes the history tree-walk callback, but the skip check is outside this excerpt.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:149": {
+      "question_id": "gt-03",
+      "id": "149",
+      "label": "direct",
+      "reason": "Checks the path with git_ignore_path_is_ignored and returns when ignored.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:376": {
+      "question_id": "gt-03",
+      "id": "376",
+      "label": "related",
+      "reason": "Creates ignored paths for a history test, but does not show the skip implementation.",
+      "reviewed_at_utc": null
+    },
+    "gt-03:406": {
+      "question_id": "gt-03",
+      "id": "406",
+      "label": "irrelevant",
+      "reason": "Tests index status and profiling rather than ignored paths.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:351": {
+      "question_id": "gt-04",
+      "id": "351",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without distinguishing file states.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:341": {
+      "question_id": "gt-04",
+      "id": "341",
+      "label": "related",
+      "reason": "Reports unique states and reuse, but not the identity construction.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:366": {
+      "question_id": "gt-04",
+      "id": "366",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without showing file-state identity.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:384": {
+      "question_id": "gt-04",
+      "id": "384",
+      "label": "related",
+      "reason": "Test keys expected file states by path and contents; not the reuse algorithm.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:319": {
+      "question_id": "gt-04",
+      "id": "319",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without showing the identity.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:77": {
+      "question_id": "gt-04",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Declares chunk and search interfaces without state reuse details.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:150": {
+      "question_id": "gt-04",
+      "id": "150",
+      "label": "related",
+      "reason": "Looks up and reuses blob_identity, but does not show its construction.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:347": {
+      "question_id": "gt-04",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Handles the query prompt and reranking.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:350": {
+      "question_id": "gt-04",
+      "id": "350",
+      "label": "irrelevant",
+      "reason": "Parses arguments and initializes the repository.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:163": {
+      "question_id": "gt-04",
+      "id": "163",
+      "label": "related",
+      "reason": "Shows history-walk state and a seen-blob collection, but not the current identity rule.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:302": {
+      "question_id": "gt-04",
+      "id": "302",
+      "label": "irrelevant",
+      "reason": "Reranker backend selection and inference.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:309": {
+      "question_id": "gt-04",
+      "id": "309",
+      "label": "irrelevant",
+      "reason": "Reranker batch processing.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:143": {
+      "question_id": "gt-04",
+      "id": "143",
+      "label": "direct",
+      "reason": "Combines blob object ID and filepath to count distinct cached file states.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:131": {
+      "question_id": "gt-04",
+      "id": "131",
+      "label": "irrelevant",
+      "reason": "Serializes ignore configuration for a cache fingerprint.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:368": {
+      "question_id": "gt-04",
+      "id": "368",
+      "label": "irrelevant",
+      "reason": "Test file-writing helper.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:382": {
+      "question_id": "gt-04",
+      "id": "382",
+      "label": "irrelevant",
+      "reason": "Test file-writing helper.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:379": {
+      "question_id": "gt-04",
+      "id": "379",
+      "label": "related",
+      "reason": "Tests whether occurrences resolve to the stored path and content.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:174": {
+      "question_id": "gt-04",
+      "id": "174",
+      "label": "related",
+      "reason": "Shows an older blob-only deduplication implementation, not the path-aware rule.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:151": {
+      "question_id": "gt-04",
+      "id": "151",
+      "label": "related",
+      "reason": "Stores processed blob identity after collecting a blob, without constructing it.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:385": {
+      "question_id": "gt-04",
+      "id": "385",
+      "label": "irrelevant",
+      "reason": "Checks returned blob metadata and prints test results.",
+      "reviewed_at_utc": null
+    },
+    "gt-04:149": {
+      "question_id": "gt-04",
+      "id": "149",
+      "label": "related",
+      "reason": "Looks up cached chunks by blob_identity, without showing how the identity is built.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:153": {
+      "question_id": "gt-05",
+      "id": "153",
+      "label": "related",
+      "reason": "Shows index saving after rebuilding, not loading an existing compatible index.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:406": {
+      "question_id": "gt-05",
+      "id": "406",
+      "label": "related",
+      "reason": "Tests index status for a missing index, not the compatible startup path.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:97": {
+      "question_id": "gt-05",
+      "id": "97",
+      "label": "related",
+      "reason": "Checks index compatibility and counts chunks but does not perform startup reuse.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:325": {
+      "question_id": "gt-05",
+      "id": "325",
+      "label": "irrelevant",
+      "reason": "CLI help text, without compatible-index behavior.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:373": {
+      "question_id": "gt-05",
+      "id": "373",
+      "label": "related",
+      "reason": "Tests SQLite index compatibility and loading, but does not show startup control flow.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:337": {
+      "question_id": "gt-05",
+      "id": "337",
+      "label": "related",
+      "reason": "Parses index options including rebuild and status.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:353": {
+      "question_id": "gt-05",
+      "id": "353",
+      "label": "irrelevant",
+      "reason": "Embedding smoke test, without SQLite index reuse.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:332": {
+      "question_id": "gt-05",
+      "id": "332",
+      "label": "irrelevant",
+      "reason": "Executes search queries after startup.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:155": {
+      "question_id": "gt-05",
+      "id": "155",
+      "label": "related",
+      "reason": "Reports the compatibility status of a local SQLite index.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:87": {
+      "question_id": "gt-05",
+      "id": "87",
+      "label": "related",
+      "reason": "Validates index schema during load, but does not show startup reuse.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:322": {
+      "question_id": "gt-05",
+      "id": "322",
+      "label": "irrelevant",
+      "reason": "Redirects startup output to the log.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:355": {
+      "question_id": "gt-05",
+      "id": "355",
+      "label": "irrelevant",
+      "reason": "Redirects startup output to the log.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:93": {
+      "question_id": "gt-05",
+      "id": "93",
+      "label": "related",
+      "reason": "Reads the index manifest and checks compatibility during load.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:374": {
+      "question_id": "gt-05",
+      "id": "374",
+      "label": "related",
+      "reason": "Tests compatibility behavior of the index loader.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:107": {
+      "question_id": "gt-05",
+      "id": "107",
+      "label": "related",
+      "reason": "Defines index status fields including compatibility.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:88": {
+      "question_id": "gt-05",
+      "id": "88",
+      "label": "irrelevant",
+      "reason": "Generic SQLite text binding helper.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:323": {
+      "question_id": "gt-05",
+      "id": "323",
+      "label": "irrelevant",
+      "reason": "Restores console output.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:372": {
+      "question_id": "gt-05",
+      "id": "372",
+      "label": "related",
+      "reason": "Begins a SQLite index round-trip and writer-lock test.",
+      "reviewed_at_utc": null
+    },
+    "gt-05:407": {
+      "question_id": "gt-05",
+      "id": "407",
+      "label": "related",
+      "reason": "Tests status when no index exists; related to the index-status feature.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:373": {
+      "question_id": "gt-06",
+      "id": "373",
+      "label": "related",
+      "reason": "Tests saving and loading an index but does not show the replacement mechanism.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:325": {
+      "question_id": "gt-06",
+      "id": "325",
+      "label": "irrelevant",
+      "reason": "General CLI usage examples.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:97": {
+      "question_id": "gt-06",
+      "id": "97",
+      "label": "irrelevant",
+      "reason": "Inspects index compatibility, not how index files are replaced.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:337": {
+      "question_id": "gt-06",
+      "id": "337",
+      "label": "related",
+      "reason": "Includes the rebuild-index option but not the file replacement.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:347": {
+      "question_id": "gt-06",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:153": {
+      "question_id": "gt-06",
+      "id": "153",
+      "label": "related",
+      "reason": "Calls index save after chunking but does not show the atomic swap.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:77": {
+      "question_id": "gt-06",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Chunk and search declarations.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:353": {
+      "question_id": "gt-06",
+      "id": "353",
+      "label": "irrelevant",
+      "reason": "Embedding smoke test.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:332": {
+      "question_id": "gt-06",
+      "id": "332",
+      "label": "irrelevant",
+      "reason": "Dispatches search queries.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:406": {
+      "question_id": "gt-06",
+      "id": "406",
+      "label": "irrelevant",
+      "reason": "Tests missing-index status.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:324": {
+      "question_id": "gt-06",
+      "id": "324",
+      "label": "related",
+      "reason": "Documents rebuilding and replacing the local index without implementation details.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:88": {
+      "question_id": "gt-06",
+      "id": "88",
+      "label": "irrelevant",
+      "reason": "SQLite parameter binding helper.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:374": {
+      "question_id": "gt-06",
+      "id": "374",
+      "label": "related",
+      "reason": "Tests that atomic index replacement recovers a corrupt database.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:311": {
+      "question_id": "gt-06",
+      "id": "311",
+      "label": "irrelevant",
+      "reason": "General CLI usage.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:343": {
+      "question_id": "gt-06",
+      "id": "343",
+      "label": "irrelevant",
+      "reason": "General CLI usage.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:357": {
+      "question_id": "gt-06",
+      "id": "357",
+      "label": "irrelevant",
+      "reason": "General CLI usage.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:93": {
+      "question_id": "gt-06",
+      "id": "93",
+      "label": "related",
+      "reason": "Loads and validates an index; provides adjacent persistence context.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:92": {
+      "question_id": "gt-06",
+      "id": "92",
+      "label": "related",
+      "reason": "Acquires the index writer lock, related to concurrent index writes.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:341": {
+      "question_id": "gt-06",
+      "id": "341",
+      "label": "related",
+      "reason": "Reports index cache and update behavior but not the atomic swap.",
+      "reviewed_at_utc": null
+    },
+    "gt-06:372": {
+      "question_id": "gt-06",
+      "id": "372",
+      "label": "related",
+      "reason": "Tests writer-lock behavior for the SQLite index.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:347": {
+      "question_id": "gt-07",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling, not BM25 scoring.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:110": {
+      "question_id": "gt-07",
+      "id": "110",
+      "label": "related",
+      "reason": "Constructs weighted query terms used by the lexical scorer.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:115": {
+      "question_id": "gt-07",
+      "id": "115",
+      "label": "related",
+      "reason": "Declares the BM25 scoring function but does not implement it.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:315": {
+      "question_id": "gt-07",
+      "id": "315",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:371": {
+      "question_id": "gt-07",
+      "id": "371",
+      "label": "related",
+      "reason": "Tests BM25 ranking and query expansion but omits the score formula.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:361": {
+      "question_id": "gt-07",
+      "id": "361",
+      "label": "irrelevant",
+      "reason": "Interactive query and reranker handling.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:47": {
+      "question_id": "gt-07",
+      "id": "47",
+      "label": "related",
+      "reason": "Calls BM25 over chunk text and paths, without the formula.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:332": {
+      "question_id": "gt-07",
+      "id": "332",
+      "label": "irrelevant",
+      "reason": "Dispatches queries without implementing BM25.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:77": {
+      "question_id": "gt-07",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Declares chunk search without BM25 details.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:342": {
+      "question_id": "gt-07",
+      "id": "342",
+      "label": "irrelevant",
+      "reason": "Finishes CLI startup and profiling.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:113": {
+      "question_id": "gt-07",
+      "id": "113",
+      "label": "direct",
+      "reason": "Computes term and document frequencies and document lengths used in BM25.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:369": {
+      "question_id": "gt-07",
+      "id": "369",
+      "label": "related",
+      "reason": "Defines lexical-search test fixtures rather than the scoring formula.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:48": {
+      "question_id": "gt-07",
+      "id": "48",
+      "label": "related",
+      "reason": "Applies and ranks lexical scores but does not compute BM25.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:154": {
+      "question_id": "gt-07",
+      "id": "154",
+      "label": "irrelevant",
+      "reason": "Delegates search to ChunkDB without lexical scoring details.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:114": {
+      "question_id": "gt-07",
+      "id": "114",
+      "label": "direct",
+      "reason": "Computes BM25 inverse document frequency and normalized term contribution.",
+      "reviewed_at_utc": null
+    },
+    "gt-07:109": {
+      "question_id": "gt-07",
+      "id": "109",
+      "label": "related",
+      "reason": "Normalizes terms before lexical scoring.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:47": {
+      "question_id": "gt-08",
+      "id": "47",
+      "label": "direct",
+      "reason": "Names reciprocal rank fusion and constructs vector and BM25 inputs.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:347": {
+      "question_id": "gt-08",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Older query prompt and reranker handling without hybrid retrieval.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:310": {
+      "question_id": "gt-08",
+      "id": "310",
+      "label": "irrelevant",
+      "reason": "Sorts reranker classifications, not hybrid retrieval.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:338": {
+      "question_id": "gt-08",
+      "id": "338",
+      "label": "related",
+      "reason": "Selects the hybrid retrieval mode through CLI options.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:81": {
+      "question_id": "gt-08",
+      "id": "81",
+      "label": "irrelevant",
+      "reason": "Older generic search declarations without hybrid mode.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:342": {
+      "question_id": "gt-08",
+      "id": "342",
+      "label": "irrelevant",
+      "reason": "Completes CLI execution and profiling.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:371": {
+      "question_id": "gt-08",
+      "id": "371",
+      "label": "related",
+      "reason": "Tests lexical retrieval, one component of hybrid search.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:115": {
+      "question_id": "gt-08",
+      "id": "115",
+      "label": "related",
+      "reason": "Declares BM25 scoring used for the keyword lane.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:315": {
+      "question_id": "gt-08",
+      "id": "315",
+      "label": "irrelevant",
+      "reason": "Query prompt and reranker handling without hybrid details.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:332": {
+      "question_id": "gt-08",
+      "id": "332",
+      "label": "related",
+      "reason": "Dispatches queries using the selected retrieval mode.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:401": {
+      "question_id": "gt-08",
+      "id": "401",
+      "label": "related",
+      "reason": "Tests validation of the retrieval-mode option.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:329": {
+      "question_id": "gt-08",
+      "id": "329",
+      "label": "related",
+      "reason": "Passes the selected retrieval mode to search.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:48": {
+      "question_id": "gt-08",
+      "id": "48",
+      "label": "direct",
+      "reason": "Adds reciprocal vector and lexical rank contributions with the RRF constant.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:331": {
+      "question_id": "gt-08",
+      "id": "331",
+      "label": "related",
+      "reason": "Passes the chosen retrieval mode to the query handler.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:46": {
+      "question_id": "gt-08",
+      "id": "46",
+      "label": "related",
+      "reason": "Computes vector similarity for search before hybrid fusion.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:324": {
+      "question_id": "gt-08",
+      "id": "324",
+      "label": "related",
+      "reason": "Documents the vector, keyword, and hybrid mode option.",
+      "reviewed_at_utc": null
+    },
+    "gt-08:77": {
+      "question_id": "gt-08",
+      "id": "77",
+      "label": "related",
+      "reason": "Declares search with a hybrid retrieval mode.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:347": {
+      "question_id": "gt-09",
+      "id": "347",
+      "label": "related",
+      "reason": "Shows reranker invocation in the historical interactive prompt, but not its fallback.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:343": {
+      "question_id": "gt-09",
+      "id": "343",
+      "label": "related",
+      "reason": "Documents disabling Laya and displaying vector results.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:315": {
+      "question_id": "gt-09",
+      "id": "315",
+      "label": "related",
+      "reason": "Shows reranker invocation in the prompt, but not the failure branch.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:332": {
+      "question_id": "gt-09",
+      "id": "332",
+      "label": "related",
+      "reason": "Dispatches queries to the handler that performs reranking.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:338": {
+      "question_id": "gt-09",
+      "id": "338",
+      "label": "irrelevant",
+      "reason": "Parses retrieval and query options; no failure behavior shown.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:325": {
+      "question_id": "gt-09",
+      "id": "325",
+      "label": "irrelevant",
+      "reason": "General CLI usage examples.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:371": {
+      "question_id": "gt-09",
+      "id": "371",
+      "label": "related",
+      "reason": "Contains an example warning that vector results are shown without reranking.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:361": {
+      "question_id": "gt-09",
+      "id": "361",
+      "label": "related",
+      "reason": "Shows the reranker invocation before the fallback branch.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:337": {
+      "question_id": "gt-09",
+      "id": "337",
+      "label": "related",
+      "reason": "Parses the option to disable the reranker.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:115": {
+      "question_id": "gt-09",
+      "id": "115",
+      "label": "irrelevant",
+      "reason": "Declares lexical scoring functions.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:303": {
+      "question_id": "gt-09",
+      "id": "303",
+      "label": "related",
+      "reason": "Service reports a reranking error as HTTP 502; does not show CLI fallback.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:310": {
+      "question_id": "gt-09",
+      "id": "310",
+      "label": "irrelevant",
+      "reason": "Formats successful reranker decisions.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:309": {
+      "question_id": "gt-09",
+      "id": "309",
+      "label": "related",
+      "reason": "Historical service handles inference failures; CLI fallback is not shown.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:362": {
+      "question_id": "gt-09",
+      "id": "362",
+      "label": "direct",
+      "reason": "Warns when reranking fails and prints original vector matches.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:297": {
+      "question_id": "gt-09",
+      "id": "297",
+      "label": "irrelevant",
+      "reason": "Defines service request fields.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:306": {
+      "question_id": "gt-09",
+      "id": "306",
+      "label": "irrelevant",
+      "reason": "Defines service request fields.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:348": {
+      "question_id": "gt-09",
+      "id": "348",
+      "label": "direct",
+      "reason": "Warns when Laya is unreachable and displays vector results.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:379": {
+      "question_id": "gt-09",
+      "id": "379",
+      "label": "irrelevant",
+      "reason": "Tests historical blob occurrence content.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:316": {
+      "question_id": "gt-09",
+      "id": "316",
+      "label": "direct",
+      "reason": "Warns on reranker failure and prints vector matches.",
+      "reviewed_at_utc": null
+    },
+    "gt-09:311": {
+      "question_id": "gt-09",
+      "id": "311",
+      "label": "related",
+      "reason": "Documents disabling Laya and showing vector results.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:119": {
+      "question_id": "llama-01",
+      "id": "119",
+      "label": "irrelevant",
+      "reason": "Hugging Face download command-line options.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:77": {
+      "question_id": "llama-01",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Command-line binary prompt file handling.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:175": {
+      "question_id": "llama-01",
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative decoding model presets.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:639": {
+      "question_id": "llama-01",
+      "id": "639",
+      "label": "irrelevant",
+      "reason": "Context state-reading structure, not GGUF model loading.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:675": {
+      "question_id": "llama-01",
+      "id": "675",
+      "label": "irrelevant",
+      "reason": "Context state-reading structure, not GGUF model loading.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1547": {
+      "question_id": "llama-01",
+      "id": "1547",
+      "label": "irrelevant",
+      "reason": "Sampler backend probe structure.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1214": {
+      "question_id": "llama-01",
+      "id": "1214",
+      "label": "related",
+      "reason": "Reads and logs GGUF metadata after loading.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1242": {
+      "question_id": "llama-01",
+      "id": "1242",
+      "label": "related",
+      "reason": "Uses GGUF tensor metadata when constructing a tensor, after loading.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:177": {
+      "question_id": "llama-01",
+      "id": "177",
+      "label": "irrelevant",
+      "reason": "Model preset options.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1207": {
+      "question_id": "llama-01",
+      "id": "1207",
+      "label": "related",
+      "reason": "Indexes tensors from a secondary split rather than the main file.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1208": {
+      "question_id": "llama-01",
+      "id": "1208",
+      "label": "related",
+      "reason": "Validates split tensors and opens an alternative GGUF file-pointer input.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1204": {
+      "question_id": "llama-01",
+      "id": "1204",
+      "label": "direct",
+      "reason": "Reads architecture metadata and indexes main-file tensor weights.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1199": {
+      "question_id": "llama-01",
+      "id": "1199",
+      "label": "direct",
+      "reason": "Initializes GGUF parameters and opens the main model file.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1211": {
+      "question_id": "llama-01",
+      "id": "1211",
+      "label": "related",
+      "reason": "Indexes tensors from a main GGUF opened by file pointer, a related loading path.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:391": {
+      "question_id": "llama-01",
+      "id": "391",
+      "label": "related",
+      "reason": "Opens and enumerates a GGUF control vector, a different kind of file.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1215": {
+      "question_id": "llama-01",
+      "id": "1215",
+      "label": "related",
+      "reason": "Logs metadata and tensor-type counts after model loading.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1321": {
+      "question_id": "llama-01",
+      "id": "1321",
+      "label": "related",
+      "reason": "Reads tensor-specific precision metadata from an initialized model loader.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1205": {
+      "question_id": "llama-01",
+      "id": "1205",
+      "label": "related",
+      "reason": "Discovers and opens split model shards.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:1325": {
+      "question_id": "llama-01",
+      "id": "1325",
+      "label": "related",
+      "reason": "Reads model metadata into hyperparameters after the GGUF is loaded.",
+      "reviewed_at_utc": null
+    },
+    "llama-01:396": {
+      "question_id": "llama-01",
+      "id": "396",
+      "label": "irrelevant",
+      "reason": "Frees a GGUF control-vector context.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:77": {
+      "question_id": "llama-02",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Command-line prompt file handling.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:175": {
+      "question_id": "llama-02",
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative model preset options.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:119": {
+      "question_id": "llama-02",
+      "id": "119",
+      "label": "related",
+      "reason": "Configures remote model file selection, without split-model validation.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:2490": {
+      "question_id": "llama-02",
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples draft tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:2814": {
+      "question_id": "llama-02",
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server reranking input documents.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:33": {
+      "question_id": "llama-02",
+      "id": "33",
+      "label": "related",
+      "reason": "Notes that a sharded speculative draft requires explicit type selection.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:2825": {
+      "question_id": "llama-02",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts server prompt tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:118": {
+      "question_id": "llama-02",
+      "id": "118",
+      "label": "related",
+      "reason": "Accepts model path and download URL options.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:2749": {
+      "question_id": "llama-02",
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Processes server generation tasks.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:120": {
+      "question_id": "llama-02",
+      "id": "120",
+      "label": "irrelevant",
+      "reason": "Configures sidecar and context-file options.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:37": {
+      "question_id": "llama-02",
+      "id": "37",
+      "label": "irrelevant",
+      "reason": "Finalizes sidecar and server preset downloads.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1204": {
+      "question_id": "llama-02",
+      "id": "1204",
+      "label": "related",
+      "reason": "Reads the split count after indexing the main model file.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1207": {
+      "question_id": "llama-02",
+      "id": "1207",
+      "label": "related",
+      "reason": "Validates an additional shard index and indexes its tensors.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1252": {
+      "question_id": "llama-02",
+      "id": "1252",
+      "label": "related",
+      "reason": "Reads and validates tensor data from a selected model file.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1205": {
+      "question_id": "llama-02",
+      "id": "1205",
+      "label": "direct",
+      "reason": "Checks the first shard and split count, discovers split paths, and opens additional shards.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1261": {
+      "question_id": "llama-02",
+      "id": "1261",
+      "label": "related",
+      "reason": "Reads and validates tensor bytes from a selected shard file.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1136": {
+      "question_id": "llama-02",
+      "id": "1136",
+      "label": "direct",
+      "reason": "Validates the split prefix and generates each shard path.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:36": {
+      "question_id": "llama-02",
+      "id": "36",
+      "label": "irrelevant",
+      "reason": "Queues model and sidecar downloads without showing split discovery or validation.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1248": {
+      "question_id": "llama-02",
+      "id": "1248",
+      "label": "related",
+      "reason": "Initializes mappings for the already discovered model files.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1322": {
+      "question_id": "llama-02",
+      "id": "1322",
+      "label": "irrelevant",
+      "reason": "Initializes tensor-parallel configuration, not split model files.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:34": {
+      "question_id": "llama-02",
+      "id": "34",
+      "label": "irrelevant",
+      "reason": "Configures speculative sidecar type selection.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:1267": {
+      "question_id": "llama-02",
+      "id": "1267",
+      "label": "irrelevant",
+      "reason": "Prints model file format and size.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:32": {
+      "question_id": "llama-02",
+      "id": "32",
+      "label": "related",
+      "reason": "Schedules model-file downloads and marks the primary file as the first split.",
+      "reviewed_at_utc": null
+    },
+    "llama-02:35": {
+      "question_id": "llama-02",
+      "id": "35",
+      "label": "irrelevant",
+      "reason": "Configures speculative sidecar download fallback.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:2814": {
+      "question_id": "llama-03",
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank input.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:140": {
+      "question_id": "llama-03",
+      "id": "140",
+      "label": "irrelevant",
+      "reason": "Configures chat reasoning format.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:521": {
+      "question_id": "llama-03",
+      "id": "521",
+      "label": "direct",
+      "reason": "Reports that quantized V cache requires flash attention.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:144": {
+      "question_id": "llama-03",
+      "id": "144",
+      "label": "irrelevant",
+      "reason": "Chat parsing and prefill options.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:175": {
+      "question_id": "llama-03",
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative model presets.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:178": {
+      "question_id": "llama-03",
+      "id": "178",
+      "label": "irrelevant",
+      "reason": "Speculative decoding options.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:174": {
+      "question_id": "llama-03",
+      "id": "174",
+      "label": "irrelevant",
+      "reason": "Model presets.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:340": {
+      "question_id": "llama-03",
+      "id": "340",
+      "label": "irrelevant",
+      "reason": "Returns a context pointer.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:70": {
+      "question_id": "llama-03",
+      "id": "70",
+      "label": "related",
+      "reason": "Defines context-size and KV pool CLI parameters, without flash-attention compatibility checks.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:2490": {
+      "question_id": "llama-03",
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples draft tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:1385": {
+      "question_id": "llama-03",
+      "id": "1385",
+      "label": "related",
+      "reason": "Constructs KV caches with flash-attention and cache settings.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:513": {
+      "question_id": "llama-03",
+      "id": "513",
+      "label": "related",
+      "reason": "Sets flash-attention mode from context parameters, without conflict validation.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:1386": {
+      "question_id": "llama-03",
+      "id": "1386",
+      "label": "related",
+      "reason": "Constructs a KV cache using flash-attention settings.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:717": {
+      "question_id": "llama-03",
+      "id": "717",
+      "label": "direct",
+      "reason": "Adjusts or rejects quantized-cache and flash-attention configurations.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:1383": {
+      "question_id": "llama-03",
+      "id": "1383",
+      "label": "related",
+      "reason": "Constructs an attention cache with the selected flash-attention mode.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:714": {
+      "question_id": "llama-03",
+      "id": "714",
+      "label": "related",
+      "reason": "Defines default flash-attention and context parameters.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:74": {
+      "question_id": "llama-03",
+      "id": "74",
+      "label": "related",
+      "reason": "Parses the flash-attention CLI mode.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:1387": {
+      "question_id": "llama-03",
+      "id": "1387",
+      "label": "related",
+      "reason": "Constructs a KV cache with flash-attention settings.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:699": {
+      "question_id": "llama-03",
+      "id": "699",
+      "label": "related",
+      "reason": "Disables flash attention for optimization because backward pass support is absent.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:119": {
+      "question_id": "llama-03",
+      "id": "119",
+      "label": "irrelevant",
+      "reason": "Hugging Face model-download options.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:2704": {
+      "question_id": "llama-03",
+      "id": "2704",
+      "label": "irrelevant",
+      "reason": "Server context-size and prompt-cache handling.",
+      "reviewed_at_utc": null
+    },
+    "llama-03:2575": {
+      "question_id": "llama-03",
+      "id": "2575",
+      "label": "irrelevant",
+      "reason": "Server checkpoint and model-alias configuration.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2814": {
+      "question_id": "llama-04",
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank input.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2821": {
+      "question_id": "llama-04",
+      "id": "2821",
+      "label": "irrelevant",
+      "reason": "Tokenizes embedding inputs.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2825": {
+      "question_id": "llama-04",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts input tokens for a server response.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:869": {
+      "question_id": "llama-04",
+      "id": "869",
+      "label": "direct",
+      "reason": "Rejects candidates that fail character and partial UTF-8 grammar matching.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2758": {
+      "question_id": "llama-04",
+      "id": "2758",
+      "label": "irrelevant",
+      "reason": "Handles accepted speculative draft tokens, not grammar constraints.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2749": {
+      "question_id": "llama-04",
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Processes server tasks and speculative decoding.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:92": {
+      "question_id": "llama-04",
+      "id": "92",
+      "label": "related",
+      "reason": "Configures grammar or JSON schema constraints for sampling.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:1882": {
+      "question_id": "llama-04",
+      "id": "1882",
+      "label": "related",
+      "reason": "Defines state for the grammar sampler.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2313": {
+      "question_id": "llama-04",
+      "id": "2313",
+      "label": "irrelevant",
+      "reason": "Tokenizes input fragments.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:2337": {
+      "question_id": "llama-04",
+      "id": "2337",
+      "label": "irrelevant",
+      "reason": "Checks whether a vocabulary token is unknown.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:886": {
+      "question_id": "llama-04",
+      "id": "886",
+      "label": "direct",
+      "reason": "Decodes candidates, rejects disallowed end tokens, and masks rejected candidates.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:868": {
+      "question_id": "llama-04",
+      "id": "868",
+      "label": "direct",
+      "reason": "Rejects candidates against token rules and grammar stack state.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:857": {
+      "question_id": "llama-04",
+      "id": "857",
+      "label": "direct",
+      "reason": "Applies candidate rejection across possible grammar stacks.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:889": {
+      "question_id": "llama-04",
+      "id": "889",
+      "label": "related",
+      "reason": "Accepts a sampled token into the grammar after a trigger.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:893": {
+      "question_id": "llama-04",
+      "id": "893",
+      "label": "related",
+      "reason": "Updates grammar stacks when a token is accepted.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:891": {
+      "question_id": "llama-04",
+      "id": "891",
+      "label": "related",
+      "reason": "Accepts a string into grammar state and validates surviving stacks.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:894": {
+      "question_id": "llama-04",
+      "id": "894",
+      "label": "related",
+      "reason": "Updates surviving grammar stacks after accepting a token.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:854": {
+      "question_id": "llama-04",
+      "id": "854",
+      "label": "related",
+      "reason": "Advances grammar stacks used by candidate matching.",
+      "reviewed_at_utc": null
+    },
+    "llama-04:1888": {
+      "question_id": "llama-04",
+      "id": "1888",
+      "label": "related",
+      "reason": "Feeds accepted tokens into grammar state.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2814": {
+      "question_id": "llama-05",
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank input.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2490": {
+      "question_id": "llama-05",
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples speculative tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2749": {
+      "question_id": "llama-05",
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Handles server tasks, not KV cache cell allocation.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:174": {
+      "question_id": "llama-05",
+      "id": "174",
+      "label": "irrelevant",
+      "reason": "Model preset values.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:175": {
+      "question_id": "llama-05",
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative model preset values.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2825": {
+      "question_id": "llama-05",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts input tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:176": {
+      "question_id": "llama-05",
+      "id": "176",
+      "label": "irrelevant",
+      "reason": "Model preset values.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:926": {
+      "question_id": "llama-05",
+      "id": "926",
+      "label": "related",
+      "reason": "Shows diagnostic state at the start of find_slot, but not the search algorithm.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2729": {
+      "question_id": "llama-05",
+      "id": "2729",
+      "label": "related",
+      "reason": "Handles prompt tokens already in the KV cache, not microbatch slot search.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:70": {
+      "question_id": "llama-05",
+      "id": "70",
+      "label": "related",
+      "reason": "Configures context and unified KV pool size.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:909": {
+      "question_id": "llama-05",
+      "id": "909",
+      "label": "related",
+      "reason": "Moves the search head when KV cache cells are freed.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:988": {
+      "question_id": "llama-05",
+      "id": "988",
+      "label": "related",
+      "reason": "Restores KV-cache slot metadata and data, not the slot search itself.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:994": {
+      "question_id": "llama-05",
+      "id": "994",
+      "label": "related",
+      "reason": "Restores mirrored cache slot layouts instead of searching.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:912": {
+      "question_id": "llama-05",
+      "id": "912",
+      "label": "related",
+      "reason": "Moves the search head after freeing KV cells.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:913": {
+      "question_id": "llama-05",
+      "id": "913",
+      "label": "related",
+      "reason": "Updates the cache head after sequence positions shift or cells are freed.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:1009": {
+      "question_id": "llama-05",
+      "id": "1009",
+      "label": "related",
+      "reason": "Stores KV cache slot information and microbatches in a context.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:1386": {
+      "question_id": "llama-05",
+      "id": "1386",
+      "label": "related",
+      "reason": "Constructs a KV cache with model and context settings.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2578": {
+      "question_id": "llama-05",
+      "id": "2578",
+      "label": "irrelevant",
+      "reason": "Configures server idle-slot prompt caching, not KV microbatch allocation.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2577": {
+      "question_id": "llama-05",
+      "id": "2577",
+      "label": "irrelevant",
+      "reason": "Initializes server queues and idle-slot prompt caching.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:996": {
+      "question_id": "llama-05",
+      "id": "996",
+      "label": "related",
+      "reason": "Checks allocated cells while restoring KV-cache state.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2706": {
+      "question_id": "llama-05",
+      "id": "2706",
+      "label": "irrelevant",
+      "reason": "Handles server prompt-cache reuse and shifting.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2705": {
+      "question_id": "llama-05",
+      "id": "2705",
+      "label": "irrelevant",
+      "reason": "Handles server prompt-cache reuse and shifting.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2707": {
+      "question_id": "llama-05",
+      "id": "2707",
+      "label": "irrelevant",
+      "reason": "Matches cached prompt chunks for server reuse.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:73": {
+      "question_id": "llama-05",
+      "id": "73",
+      "label": "related",
+      "reason": "Configures unified KV buffer and cache options.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:2728": {
+      "question_id": "llama-05",
+      "id": "2728",
+      "label": "irrelevant",
+      "reason": "Handles a multimodal prompt chunk already cached.",
+      "reviewed_at_utc": null
+    },
+    "llama-05:155": {
+      "question_id": "llama-05",
+      "id": "155",
+      "label": "related",
+      "reason": "Configures draft-model KV cache types, but not slot search.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2384": {
+      "question_id": "llama-06",
+      "id": "2384",
+      "label": "related",
+      "reason": "Vocabulary tokenizer forwards both special-token flags to its implementation.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2825": {
+      "question_id": "llama-06",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts server prompt tokens without showing option forwarding.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:124": {
+      "question_id": "llama-06",
+      "id": "124",
+      "label": "related",
+      "reason": "CLI options control BOS addition and special-token parsing.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2259": {
+      "question_id": "llama-06",
+      "id": "2259",
+      "label": "irrelevant",
+      "reason": "Selects tokenizer pre-processing types.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2313": {
+      "question_id": "llama-06",
+      "id": "2313",
+      "label": "related",
+      "reason": "Shows special EOS insertion and token fragment processing.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2308": {
+      "question_id": "llama-06",
+      "id": "2308",
+      "label": "related",
+      "reason": "Internal tokenizer accepts both flags and uses them for special-token processing.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:377": {
+      "question_id": "llama-06",
+      "id": "377",
+      "label": "related",
+      "reason": "A context-based convenience wrapper forwards both special-token flags.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2246": {
+      "question_id": "llama-06",
+      "id": "2246",
+      "label": "related",
+      "reason": "Declares tokenizer overloads that accept add_special and parse_special.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2257": {
+      "question_id": "llama-06",
+      "id": "2257",
+      "label": "irrelevant",
+      "reason": "Selects tokenizer pre-processing types.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2330": {
+      "question_id": "llama-06",
+      "id": "2330",
+      "label": "irrelevant",
+      "reason": "Returns the tokenizer pre-processing name.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2248": {
+      "question_id": "llama-06",
+      "id": "2248",
+      "label": "related",
+      "reason": "Loads vocabulary and default special token IDs from model metadata.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2241": {
+      "question_id": "llama-06",
+      "id": "2241",
+      "label": "related",
+      "reason": "Defines the special-token cache and tokenizer state.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2269": {
+      "question_id": "llama-06",
+      "id": "2269",
+      "label": "related",
+      "reason": "Reads special token IDs from GGUF metadata.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2270": {
+      "question_id": "llama-06",
+      "id": "2270",
+      "label": "related",
+      "reason": "Loads add-BOS and add-EOS settings from tokenizer metadata.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2255": {
+      "question_id": "llama-06",
+      "id": "2255",
+      "label": "related",
+      "reason": "Initializes default special token IDs.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2250": {
+      "question_id": "llama-06",
+      "id": "2250",
+      "label": "related",
+      "reason": "Sets tokenizer-specific special token IDs.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2321": {
+      "question_id": "llama-06",
+      "id": "2321",
+      "label": "irrelevant",
+      "reason": "Detokenizes with separate remove/unparse options.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2299": {
+      "question_id": "llama-06",
+      "id": "2299",
+      "label": "related",
+      "reason": "Uses parse_special when partitioning special tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2281": {
+      "question_id": "llama-06",
+      "id": "2281",
+      "label": "irrelevant",
+      "reason": "Checks end-of-generation token IDs.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2312": {
+      "question_id": "llama-06",
+      "id": "2312",
+      "label": "related",
+      "reason": "Uses add_special while inserting BOS tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2309": {
+      "question_id": "llama-06",
+      "id": "2309",
+      "label": "related",
+      "reason": "Uses add_special to append EOS during tokenization.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2260": {
+      "question_id": "llama-06",
+      "id": "2260",
+      "label": "irrelevant",
+      "reason": "Selects pre-tokenizer types.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2311": {
+      "question_id": "llama-06",
+      "id": "2311",
+      "label": "related",
+      "reason": "Uses add_special when appending BOS and EOS tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-06:2240": {
+      "question_id": "llama-06",
+      "id": "2240",
+      "label": "related",
+      "reason": "Defines special token IDs and tokenizer flags.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2814": {
+      "question_id": "llama-07",
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank inputs.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:140": {
+      "question_id": "llama-07",
+      "id": "140",
+      "label": "related",
+      "reason": "Configures Jinja and reasoning-related chat template settings.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:235": {
+      "question_id": "llama-07",
+      "id": "235",
+      "label": "related",
+      "reason": "Renders a Jinja template, a different formatting path.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:144": {
+      "question_id": "llama-07",
+      "id": "144",
+      "label": "related",
+      "reason": "Configures chat parsing and prefill behavior.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:255": {
+      "question_id": "llama-07",
+      "id": "255",
+      "label": "related",
+      "reason": "Processes specialized and Jinja chat templates, not legacy buffer sizing.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2825": {
+      "question_id": "llama-07",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts server input tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2626": {
+      "question_id": "llama-07",
+      "id": "2626",
+      "label": "irrelevant",
+      "reason": "Constructs a server completion response.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2622": {
+      "question_id": "llama-07",
+      "id": "2622",
+      "label": "irrelevant",
+      "reason": "Constructs a server streaming response.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:247": {
+      "question_id": "llama-07",
+      "id": "247",
+      "label": "related",
+      "reason": "Selects specialized chat templates.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:261": {
+      "question_id": "llama-07",
+      "id": "261",
+      "label": "direct",
+      "reason": "Resizes the output buffer and reapplies the legacy chat template.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2582": {
+      "question_id": "llama-07",
+      "id": "2582",
+      "label": "related",
+      "reason": "Initializes server chat-template settings including Jinja mode.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:143": {
+      "question_id": "llama-07",
+      "id": "143",
+      "label": "related",
+      "reason": "Configures custom chat templates for legacy or Jinja use.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:263": {
+      "question_id": "llama-07",
+      "id": "263",
+      "label": "related",
+      "reason": "Dispatches between Jinja and legacy template application.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2580": {
+      "question_id": "llama-07",
+      "id": "2580",
+      "label": "related",
+      "reason": "Initializes and validates chat templates for server use.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:2581": {
+      "question_id": "llama-07",
+      "id": "2581",
+      "label": "related",
+      "reason": "Handles template initialization errors and server chat settings.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:230": {
+      "question_id": "llama-07",
+      "id": "230",
+      "label": "related",
+      "reason": "Handles chat-template initialization errors.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:214": {
+      "question_id": "llama-07",
+      "id": "214",
+      "label": "related",
+      "reason": "Checks template support with a legacy template call and zero-sized output.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:218": {
+      "question_id": "llama-07",
+      "id": "218",
+      "label": "related",
+      "reason": "Creates an example message and applies the selected chat template.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:45": {
+      "question_id": "llama-07",
+      "id": "45",
+      "label": "related",
+      "reason": "Validates a supplied chat template before use.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:259": {
+      "question_id": "llama-07",
+      "id": "259",
+      "label": "related",
+      "reason": "Builds the legacy chat input and initial buffer before the retry path.",
+      "reviewed_at_utc": null
+    },
+    "llama-07:254": {
+      "question_id": "llama-07",
+      "id": "254",
+      "label": "related",
+      "reason": "Prepares chat-template inputs for the Jinja rendering path.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2820": {
+      "question_id": "llama-08",
+      "id": "2820",
+      "label": "related",
+      "reason": "Implements the embeddings handler but does not register HTTP paths.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2814": {
+      "question_id": "llama-08",
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Handles reranking requests, not embedding routes.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2836": {
+      "question_id": "llama-08",
+      "id": "2836",
+      "label": "direct",
+      "reason": "Registers /embedding, /embeddings, and /v1/embeddings.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2821": {
+      "question_id": "llama-08",
+      "id": "2821",
+      "label": "related",
+      "reason": "Validates and tokenizes input in the embeddings handler.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2825": {
+      "question_id": "llama-08",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Handles token counting.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2823": {
+      "question_id": "llama-08",
+      "id": "2823",
+      "label": "related",
+      "reason": "Formats the embeddings response.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2778": {
+      "question_id": "llama-08",
+      "id": "2778",
+      "label": "irrelevant",
+      "reason": "Returns a generic server response reader.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:140": {
+      "question_id": "llama-08",
+      "id": "140",
+      "label": "irrelevant",
+      "reason": "Configures chat reasoning.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2490": {
+      "question_id": "llama-08",
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples speculative tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2811": {
+      "question_id": "llama-08",
+      "id": "2811",
+      "label": "irrelevant",
+      "reason": "Handles other server endpoints and models.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:137": {
+      "question_id": "llama-08",
+      "id": "137",
+      "label": "irrelevant",
+      "reason": "Configures metrics, props, and slot options.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:347": {
+      "question_id": "llama-08",
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Obtains the remote model-download endpoint.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2798": {
+      "question_id": "llama-08",
+      "id": "2798",
+      "label": "irrelevant",
+      "reason": "Builds server properties response.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2801": {
+      "question_id": "llama-08",
+      "id": "2801",
+      "label": "irrelevant",
+      "reason": "Defines health and metrics handlers.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2835": {
+      "question_id": "llama-08",
+      "id": "2835",
+      "label": "related",
+      "reason": "Registers neighboring HTTP routes immediately before the embedding routes.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2804": {
+      "question_id": "llama-08",
+      "id": "2804",
+      "label": "irrelevant",
+      "reason": "Handles server slot actions.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:133": {
+      "question_id": "llama-08",
+      "id": "133",
+      "label": "related",
+      "reason": "Configures whether the server supports embeddings.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2838": {
+      "question_id": "llama-08",
+      "id": "2838",
+      "label": "irrelevant",
+      "reason": "Configures stream and CORS routes.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:52": {
+      "question_id": "llama-08",
+      "id": "52",
+      "label": "irrelevant",
+      "reason": "Registers RPC devices.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2833": {
+      "question_id": "llama-08",
+      "id": "2833",
+      "label": "related",
+      "reason": "Initializes HTTP server routing and proxy handlers.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2813": {
+      "question_id": "llama-08",
+      "id": "2813",
+      "label": "related",
+      "reason": "Connects embeddings handlers to the implementation but does not list HTTP paths.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2786": {
+      "question_id": "llama-08",
+      "id": "2786",
+      "label": "irrelevant",
+      "reason": "Implements completion request handling.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2805": {
+      "question_id": "llama-08",
+      "id": "2805",
+      "label": "irrelevant",
+      "reason": "Handles props and infill endpoints.",
+      "reviewed_at_utc": null
+    },
+    "llama-08:2837": {
+      "question_id": "llama-08",
+      "id": "2837",
+      "label": "irrelevant",
+      "reason": "Registers token counting, LoRA, slots, and streams routes.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:2490": {
+      "question_id": "llama-09",
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples and accepts a token, without chain construction.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:2603": {
+      "question_id": "llama-09",
+      "id": "2603",
+      "label": "related",
+      "reason": "Uses and logs a sampler chain in the server.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1547": {
+      "question_id": "llama-09",
+      "id": "1547",
+      "label": "irrelevant",
+      "reason": "Sampler backend probe structure.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:82": {
+      "question_id": "llama-09",
+      "id": "82",
+      "label": "related",
+      "reason": "Configures the sequence of sampler stages.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:2510": {
+      "question_id": "llama-09",
+      "id": "2510",
+      "label": "irrelevant",
+      "reason": "Resets and primes a sampler with prompt tokens.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1666": {
+      "question_id": "llama-09",
+      "id": "1666",
+      "label": "related",
+      "reason": "Iterates over sampler chain entries for backend setup.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:341": {
+      "question_id": "llama-09",
+      "id": "341",
+      "label": "irrelevant",
+      "reason": "Retrieves a sampler for a sequence.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:2750": {
+      "question_id": "llama-09",
+      "id": "2750",
+      "label": "irrelevant",
+      "reason": "Samples and accepts tokens in the server.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:337": {
+      "question_id": "llama-09",
+      "id": "337",
+      "label": "related",
+      "reason": "Initializes configured samplers for contexts.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1593": {
+      "question_id": "llama-09",
+      "id": "1593",
+      "label": "direct",
+      "reason": "Appends a sampler pointer to the chain vector.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1589": {
+      "question_id": "llama-09",
+      "id": "1589",
+      "label": "related",
+      "reason": "Uses a sampler chain buffer when sampling a token.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1581": {
+      "question_id": "llama-09",
+      "id": "1581",
+      "label": "related",
+      "reason": "Copies sampler states between corresponding chain entries.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1596": {
+      "question_id": "llama-09",
+      "id": "1596",
+      "label": "related",
+      "reason": "Retrieves a sampler from the chain vector by index.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:2067": {
+      "question_id": "llama-09",
+      "id": "2067",
+      "label": "related",
+      "reason": "Resets sampler-chain timing and count metrics.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1555": {
+      "question_id": "llama-09",
+      "id": "1555",
+      "label": "related",
+      "reason": "Iterates over chain stages to accept a token.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1562": {
+      "question_id": "llama-09",
+      "id": "1562",
+      "label": "direct",
+      "reason": "Clones a sampler chain by appending cloned stages with llama_sampler_chain_add.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1564": {
+      "question_id": "llama-09",
+      "id": "1564",
+      "label": "related",
+      "reason": "Frees all sampler stages in a chain.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1586": {
+      "question_id": "llama-09",
+      "id": "1586",
+      "label": "related",
+      "reason": "Reports the number of nodes for an initialized sampler chain.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1601": {
+      "question_id": "llama-09",
+      "id": "1601",
+      "label": "related",
+      "reason": "Returns the number of sampler stages in a chain.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:2061": {
+      "question_id": "llama-09",
+      "id": "2061",
+      "label": "related",
+      "reason": "Reports sampler-chain performance data.",
+      "reviewed_at_utc": null
+    },
+    "llama-09:1576": {
+      "question_id": "llama-09",
+      "id": "1576",
+      "label": "related",
+      "reason": "Iterates over backend sampler stages to set inputs.",
+      "reviewed_at_utc": null
+    }
+  }
+}

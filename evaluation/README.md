@@ -6,3 +6,5 @@
 - [`reports/`](reports/) — performance and large-repository findings.
 
 Captured CLI outputs and machine-readable profiles remain in this directory so experiment reports can link to the original artifacts.
+
+The frozen benchmark's matched retrieval and ablation analysis is summarized in [Ablations and Analysis](../final_report/AblationsAndAnalysis.md), with scripts and artifacts under [`benchmark/`](benchmark/).

@@ -1,0 +1,6832 @@
+{
+  "bootstrap": "5000 paired question resamples, stratified by repository; 2.5th and 97.5th percentiles; seed 20261207",
+  "summaries": [
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.13333333333333333,
+      "treatment": 0.13333333333333333,
+      "delta": 0.0,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 18,
+      "worse": 0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4722222222222222,
+      "treatment": 0.4722222222222222,
+      "delta": 0.0,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 18,
+      "worse": 0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.2657407407407407,
+      "treatment": 0.2657407407407407,
+      "delta": 0.0,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 18,
+      "worse": 0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.11111111111111112,
+      "treatment": 0.11111111111111112,
+      "delta": 0.0,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 18,
+      "worse": 0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4722222222222222,
+      "treatment": 0.4722222222222222,
+      "delta": 0.0,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 18,
+      "worse": 0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.2537037037037037,
+      "treatment": 0.2537037037037037,
+      "delta": 0.0,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 18,
+      "worse": 0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.03333333333333333,
+      "treatment": 0.06666666666666667,
+      "delta": 0.03333333333333333,
+      "bootstrap_low": 0.011111111111111112,
+      "bootstrap_high": 0.06666666666666667,
+      "improved": 3,
+      "unchanged": 15,
+      "worse": 0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.16666666666666666,
+      "treatment": 0.3333333333333333,
+      "delta": 0.16666666666666666,
+      "bootstrap_low": 0.05555555555555555,
+      "bootstrap_high": 0.3333333333333333,
+      "improved": 3,
+      "unchanged": 15,
+      "worse": 0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.08333333333333333,
+      "treatment": 0.11944444444444445,
+      "delta": 0.03611111111111111,
+      "bootstrap_low": -0.10555555555555557,
+      "bootstrap_high": 0.18055555555555555,
+      "improved": 3,
+      "unchanged": 14,
+      "worse": 1
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.11111111111111112,
+      "treatment": 0.11111111111111112,
+      "delta": 0.0,
+      "bootstrap_low": -0.044444444444444446,
+      "bootstrap_high": 0.044444444444444446,
+      "improved": 2,
+      "unchanged": 14,
+      "worse": 2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4722222222222222,
+      "treatment": 0.4722222222222222,
+      "delta": 0.0,
+      "bootstrap_low": -0.2222222222222222,
+      "bootstrap_high": 0.2222222222222222,
+      "improved": 2,
+      "unchanged": 14,
+      "worse": 2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.2537037037037037,
+      "treatment": 0.32592592592592595,
+      "delta": 0.07222222222222222,
+      "bootstrap_low": -0.06666666666666667,
+      "bootstrap_high": 0.25,
+      "improved": 2,
+      "unchanged": 13,
+      "worse": 3
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.03333333333333333,
+      "treatment": 0.15555555555555556,
+      "delta": 0.12222222222222223,
+      "bootstrap_low": 0.044444444444444446,
+      "bootstrap_high": 0.2,
+      "improved": 8,
+      "unchanged": 9,
+      "worse": 1
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.16666666666666666,
+      "treatment": 0.4166666666666667,
+      "delta": 0.25,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.5,
+      "improved": 6,
+      "unchanged": 11,
+      "worse": 1
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.08333333333333333,
+      "treatment": 0.30277777777777776,
+      "delta": 0.21944444444444444,
+      "bootstrap_low": 0.06666666666666667,
+      "bootstrap_high": 0.3972222222222222,
+      "improved": 7,
+      "unchanged": 10,
+      "worse": 1
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.03333333333333333,
+      "treatment": 0.13333333333333333,
+      "delta": 0.1,
+      "bootstrap_low": 0.03333333333333333,
+      "bootstrap_high": 0.16666666666666669,
+      "improved": 8,
+      "unchanged": 9,
+      "worse": 1
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.16666666666666666,
+      "treatment": 0.4722222222222222,
+      "delta": 0.3055555555555556,
+      "bootstrap_low": 0.05555555555555555,
+      "bootstrap_high": 0.5555555555555556,
+      "improved": 7,
+      "unchanged": 10,
+      "worse": 1
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.08333333333333333,
+      "treatment": 0.2657407407407407,
+      "delta": 0.1824074074074074,
+      "bootstrap_low": -0.002777777777777777,
+      "bootstrap_high": 0.37222222222222223,
+      "improved": 8,
+      "unchanged": 8,
+      "worse": 2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.13333333333333333,
+      "treatment": 0.11111111111111112,
+      "delta": -0.022222222222222223,
+      "bootstrap_low": -0.1,
+      "bootstrap_high": 0.05555555555555556,
+      "improved": 4,
+      "unchanged": 9,
+      "worse": 5
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4722222222222222,
+      "treatment": 0.4722222222222222,
+      "delta": 0.0,
+      "bootstrap_low": -0.2777777777777778,
+      "bootstrap_high": 0.3333333333333333,
+      "improved": 4,
+      "unchanged": 10,
+      "worse": 4
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.2657407407407407,
+      "treatment": 0.2537037037037037,
+      "delta": -0.012037037037037037,
+      "bootstrap_low": -0.18703703703703703,
+      "bootstrap_high": 0.14814814814814814,
+      "improved": 6,
+      "unchanged": 7,
+      "worse": 5
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.03333333333333333,
+      "treatment": 0.044444444444444446,
+      "delta": 0.011111111111111112,
+      "bootstrap_low": -0.022222222222222223,
+      "bootstrap_high": 0.05555555555555556,
+      "improved": 2,
+      "unchanged": 15,
+      "worse": 1
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.16666666666666666,
+      "treatment": 0.2222222222222222,
+      "delta": 0.05555555555555555,
+      "bootstrap_low": -0.1111111111111111,
+      "bootstrap_high": 0.2222222222222222,
+      "improved": 2,
+      "unchanged": 15,
+      "worse": 1
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.08796296296296297,
+      "treatment": 0.10555555555555556,
+      "delta": 0.017592592592592594,
+      "bootstrap_low": -0.11944444444444444,
+      "bootstrap_high": 0.17314814814814816,
+      "improved": 3,
+      "unchanged": 13,
+      "worse": 2
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.03333333333333333,
+      "treatment": 0.06666666666666667,
+      "delta": 0.03333333333333333,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.06666666666666667,
+      "improved": 3,
+      "unchanged": 15,
+      "worse": 0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.16666666666666666,
+      "treatment": 0.3333333333333333,
+      "delta": 0.16666666666666666,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.3333333333333333,
+      "improved": 3,
+      "unchanged": 15,
+      "worse": 0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.08796296296296297,
+      "treatment": 0.3333333333333333,
+      "delta": 0.24537037037037038,
+      "bootstrap_low": 0.0925925925925926,
+      "bootstrap_high": 0.4305555555555556,
+      "improved": 5,
+      "unchanged": 13,
+      "worse": 0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.13333333333333333,
+      "treatment": 0.05555555555555556,
+      "delta": -0.07777777777777778,
+      "bootstrap_low": -0.14444444444444446,
+      "bootstrap_high": -0.022222222222222223,
+      "improved": 0,
+      "unchanged": 13,
+      "worse": 5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4722222222222222,
+      "treatment": 0.2777777777777778,
+      "delta": -0.19444444444444445,
+      "bootstrap_low": -0.3611111111111111,
+      "bootstrap_high": -0.05555555555555555,
+      "improved": 0,
+      "unchanged": 14,
+      "worse": 4
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.2657407407407407,
+      "treatment": 0.14351851851851852,
+      "delta": -0.12222222222222222,
+      "bootstrap_low": -0.2657407407407407,
+      "bootstrap_high": 0.016666666666666666,
+      "improved": 3,
+      "unchanged": 9,
+      "worse": 6
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.13333333333333333,
+      "treatment": 0.18888888888888888,
+      "delta": 0.05555555555555555,
+      "bootstrap_low": 0.02222222222222222,
+      "bootstrap_high": 0.08888888888888889,
+      "improved": 5,
+      "unchanged": 13,
+      "worse": 0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4722222222222222,
+      "treatment": 0.6111111111111112,
+      "delta": 0.1388888888888889,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.3055555555555556,
+      "improved": 3,
+      "unchanged": 15,
+      "worse": 0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.2657407407407407,
+      "treatment": 0.5277777777777778,
+      "delta": 0.26203703703703707,
+      "bootstrap_low": 0.12962962962962965,
+      "bootstrap_high": 0.40740740740740744,
+      "improved": 8,
+      "unchanged": 10,
+      "worse": 0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.11111111111111112,
+      "treatment": 0.07777777777777778,
+      "delta": -0.03333333333333333,
+      "bootstrap_low": -0.07777777777777778,
+      "bootstrap_high": 0.011111111111111112,
+      "improved": 1,
+      "unchanged": 13,
+      "worse": 4
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4166666666666667,
+      "treatment": 0.3055555555555556,
+      "delta": -0.1111111111111111,
+      "bootstrap_low": -0.2777777777777778,
+      "bootstrap_high": 0.0,
+      "improved": 0,
+      "unchanged": 16,
+      "worse": 2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.24259259259259258,
+      "treatment": 0.15462962962962962,
+      "delta": -0.08796296296296297,
+      "bootstrap_low": -0.1925925925925926,
+      "bootstrap_high": -0.0018518518518518515,
+      "improved": 1,
+      "unchanged": 12,
+      "worse": 5
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "n": 18,
+      "baseline": 0.11111111111111112,
+      "treatment": 0.17777777777777778,
+      "delta": 0.06666666666666667,
+      "bootstrap_low": 0.022222222222222223,
+      "bootstrap_high": 0.11111111111111112,
+      "improved": 6,
+      "unchanged": 12,
+      "worse": 0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "n": 18,
+      "baseline": 0.4166666666666667,
+      "treatment": 0.5833333333333334,
+      "delta": 0.16666666666666666,
+      "bootstrap_low": 0.0,
+      "bootstrap_high": 0.3333333333333333,
+      "improved": 3,
+      "unchanged": 15,
+      "worse": 0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "n": 18,
+      "baseline": 0.24259259259259258,
+      "treatment": 0.6111111111111112,
+      "delta": 0.3685185185185185,
+      "bootstrap_low": 0.19444444444444445,
+      "bootstrap_high": 0.5537037037037037,
+      "improved": 9,
+      "unchanged": 9,
+      "worse": 0
+    }
+  ],
+  "per_question": [
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.3333333333333333,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.25,
+      "treatment": 0.25,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.3333333333333333,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: expansion on - off",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.3333333333333333,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.25,
+      "delta": 0.25
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.2,
+      "delta": -0.8
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 0.25,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 0.25,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.2,
+      "delta": -0.3
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.3333333333333333,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: zero depth - normal depth",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.3333333333333333,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.4,
+      "delta": 0.4
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.4,
+      "delta": 0.4
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.4,
+      "delta": 0.4
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.4,
+      "delta": 0.4
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 1.0,
+      "delta": 0.75
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 0.0,
+      "delta": -0.25
+    },
+    {
+      "comparison": "vector: raw query - instructed query",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.25,
+      "delta": 0.25
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.4,
+      "delta": 0.4
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.4,
+      "delta": 0.4
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.3333333333333333,
+      "delta": 0.3333333333333333
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.25,
+      "delta": -0.75
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 0.5,
+      "delta": 0.25
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 0.0,
+      "delta": -0.25
+    },
+    {
+      "comparison": "keyword - vector",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.0,
+      "delta": -0.4
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.2,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.2,
+      "delta": -0.1333333333333333
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.25,
+      "treatment": 0.5,
+      "delta": 0.25
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.3333333333333333,
+      "delta": 0.3333333333333333
+    },
+    {
+      "comparison": "hybrid - keyword",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.3333333333333333,
+      "delta": 0.3333333333333333
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 0.2,
+      "delta": -0.04999999999999999
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.5,
+      "delta": 0.16666666666666669
+    },
+    {
+      "comparison": "vector: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.25,
+      "treatment": 1.0,
+      "delta": 0.75
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 1.0,
+      "delta": 0.6666666666666667
+    },
+    {
+      "comparison": "vector: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.0,
+      "delta": -0.4
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.0,
+      "delta": -0.4
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.2,
+      "delta": -0.2
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.5,
+      "delta": -0.5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.5,
+      "delta": 0.16666666666666669
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.25,
+      "treatment": 0.0,
+      "delta": -0.25
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.3333333333333333,
+      "delta": 0.1333333333333333
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.25,
+      "delta": -0.75
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.6,
+      "delta": 0.19999999999999996
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.5,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.3333333333333333,
+      "treatment": 1.0,
+      "delta": 0.6666666666666667
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.25,
+      "treatment": 1.0,
+      "delta": 0.75
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 1.0,
+      "delta": 0.8
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "keyword: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.2,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.2,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 0.0,
+      "delta": -1.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.0,
+      "delta": -0.2
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 0.0,
+      "delta": -0.5
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.3333333333333333,
+      "delta": -0.16666666666666669
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 0.25,
+      "delta": -0.75
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.2,
+      "delta": -0.1333333333333333
+    },
+    {
+      "comparison": "hybrid: Laya - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 0.5,
+      "delta": 0.16666666666666669
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.2,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.4,
+      "delta": 0.2
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 0.4,
+      "treatment": 0.4,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "precision_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.2,
+      "treatment": 0.2,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 0.5,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "recall_at_5",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-01",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-02",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-03",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-04",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-05",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-06",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-07",
+      "repo": "gittrace",
+      "baseline": 0.2,
+      "treatment": 1.0,
+      "delta": 0.8
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-08",
+      "repo": "gittrace",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "gt-09",
+      "repo": "gittrace",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-01",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 1.0,
+      "delta": 1.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-02",
+      "repo": "llama_cpp",
+      "baseline": 0.5,
+      "treatment": 1.0,
+      "delta": 0.5
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-03",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-04",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-05",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-06",
+      "repo": "llama_cpp",
+      "baseline": 0.0,
+      "treatment": 0.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-07",
+      "repo": "llama_cpp",
+      "baseline": 1.0,
+      "treatment": 1.0,
+      "delta": 0.0
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-08",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 1.0,
+      "delta": 0.6666666666666667
+    },
+    {
+      "comparison": "hybrid: Gemini - no reranker",
+      "metric": "reciprocal_rank",
+      "question_id": "llama-09",
+      "repo": "llama_cpp",
+      "baseline": 0.3333333333333333,
+      "treatment": 1.0,
+      "delta": 0.6666666666666667
+    }
+  ]
+}

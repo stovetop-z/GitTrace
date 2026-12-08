@@ -1,0 +1,112 @@
+{
+  "question_id": "llama-07",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank inputs."
+    },
+    {
+      "id": "140",
+      "label": "related",
+      "reason": "Configures Jinja and reasoning-related chat template settings."
+    },
+    {
+      "id": "235",
+      "label": "related",
+      "reason": "Renders a Jinja template, a different formatting path."
+    },
+    {
+      "id": "144",
+      "label": "related",
+      "reason": "Configures chat parsing and prefill behavior."
+    },
+    {
+      "id": "255",
+      "label": "related",
+      "reason": "Processes specialized and Jinja chat templates, not legacy buffer sizing."
+    },
+    {
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts server input tokens."
+    },
+    {
+      "id": "2626",
+      "label": "irrelevant",
+      "reason": "Constructs a server completion response."
+    },
+    {
+      "id": "2622",
+      "label": "irrelevant",
+      "reason": "Constructs a server streaming response."
+    },
+    {
+      "id": "247",
+      "label": "related",
+      "reason": "Selects specialized chat templates."
+    },
+    {
+      "id": "261",
+      "label": "direct",
+      "reason": "Resizes the output buffer and reapplies the legacy chat template."
+    },
+    {
+      "id": "2582",
+      "label": "related",
+      "reason": "Initializes server chat-template settings including Jinja mode."
+    },
+    {
+      "id": "143",
+      "label": "related",
+      "reason": "Configures custom chat templates for legacy or Jinja use."
+    },
+    {
+      "id": "263",
+      "label": "related",
+      "reason": "Dispatches between Jinja and legacy template application."
+    },
+    {
+      "id": "2580",
+      "label": "related",
+      "reason": "Initializes and validates chat templates for server use."
+    },
+    {
+      "id": "2581",
+      "label": "related",
+      "reason": "Handles template initialization errors and server chat settings."
+    },
+    {
+      "id": "230",
+      "label": "related",
+      "reason": "Handles chat-template initialization errors."
+    },
+    {
+      "id": "214",
+      "label": "related",
+      "reason": "Checks template support with a legacy template call and zero-sized output."
+    },
+    {
+      "id": "218",
+      "label": "related",
+      "reason": "Creates an example message and applies the selected chat template."
+    },
+    {
+      "id": "45",
+      "label": "related",
+      "reason": "Validates a supplied chat template before use."
+    },
+    {
+      "id": "259",
+      "label": "related",
+      "reason": "Builds the legacy chat input and initial buffer before the retry path."
+    },
+    {
+      "id": "254",
+      "label": "related",
+      "reason": "Prepares chat-template inputs for the Jinja rendering path."
+    }
+  ]
+}

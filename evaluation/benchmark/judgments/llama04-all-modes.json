@@ -1,0 +1,102 @@
+{
+  "question_id": "llama-04",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server rerank input."
+    },
+    {
+      "id": "2821",
+      "label": "irrelevant",
+      "reason": "Tokenizes embedding inputs."
+    },
+    {
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts input tokens for a server response."
+    },
+    {
+      "id": "869",
+      "label": "direct",
+      "reason": "Rejects candidates that fail character and partial UTF-8 grammar matching."
+    },
+    {
+      "id": "2758",
+      "label": "irrelevant",
+      "reason": "Handles accepted speculative draft tokens, not grammar constraints."
+    },
+    {
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Processes server tasks and speculative decoding."
+    },
+    {
+      "id": "92",
+      "label": "related",
+      "reason": "Configures grammar or JSON schema constraints for sampling."
+    },
+    {
+      "id": "1882",
+      "label": "related",
+      "reason": "Defines state for the grammar sampler."
+    },
+    {
+      "id": "2313",
+      "label": "irrelevant",
+      "reason": "Tokenizes input fragments."
+    },
+    {
+      "id": "2337",
+      "label": "irrelevant",
+      "reason": "Checks whether a vocabulary token is unknown."
+    },
+    {
+      "id": "886",
+      "label": "direct",
+      "reason": "Decodes candidates, rejects disallowed end tokens, and masks rejected candidates."
+    },
+    {
+      "id": "868",
+      "label": "direct",
+      "reason": "Rejects candidates against token rules and grammar stack state."
+    },
+    {
+      "id": "857",
+      "label": "direct",
+      "reason": "Applies candidate rejection across possible grammar stacks."
+    },
+    {
+      "id": "889",
+      "label": "related",
+      "reason": "Accepts a sampled token into the grammar after a trigger."
+    },
+    {
+      "id": "893",
+      "label": "related",
+      "reason": "Updates grammar stacks when a token is accepted."
+    },
+    {
+      "id": "891",
+      "label": "related",
+      "reason": "Accepts a string into grammar state and validates surviving stacks."
+    },
+    {
+      "id": "894",
+      "label": "related",
+      "reason": "Updates surviving grammar stacks after accepting a token."
+    },
+    {
+      "id": "854",
+      "label": "related",
+      "reason": "Advances grammar stacks used by candidate matching."
+    },
+    {
+      "id": "1888",
+      "label": "related",
+      "reason": "Feeds accepted tokens into grammar state."
+    }
+  ]
+}

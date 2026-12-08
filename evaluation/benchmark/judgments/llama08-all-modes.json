@@ -1,0 +1,127 @@
+{
+  "question_id": "llama-08",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2820",
+      "label": "related",
+      "reason": "Implements the embeddings handler but does not register HTTP paths."
+    },
+    {
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Handles reranking requests, not embedding routes."
+    },
+    {
+      "id": "2836",
+      "label": "direct",
+      "reason": "Registers /embedding, /embeddings, and /v1/embeddings."
+    },
+    {
+      "id": "2821",
+      "label": "related",
+      "reason": "Validates and tokenizes input in the embeddings handler."
+    },
+    {
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Handles token counting."
+    },
+    {
+      "id": "2823",
+      "label": "related",
+      "reason": "Formats the embeddings response."
+    },
+    {
+      "id": "2778",
+      "label": "irrelevant",
+      "reason": "Returns a generic server response reader."
+    },
+    {
+      "id": "140",
+      "label": "irrelevant",
+      "reason": "Configures chat reasoning."
+    },
+    {
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples speculative tokens."
+    },
+    {
+      "id": "2811",
+      "label": "irrelevant",
+      "reason": "Handles other server endpoints and models."
+    },
+    {
+      "id": "137",
+      "label": "irrelevant",
+      "reason": "Configures metrics, props, and slot options."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Obtains the remote model-download endpoint."
+    },
+    {
+      "id": "2798",
+      "label": "irrelevant",
+      "reason": "Builds server properties response."
+    },
+    {
+      "id": "2801",
+      "label": "irrelevant",
+      "reason": "Defines health and metrics handlers."
+    },
+    {
+      "id": "2835",
+      "label": "related",
+      "reason": "Registers neighboring HTTP routes immediately before the embedding routes."
+    },
+    {
+      "id": "2804",
+      "label": "irrelevant",
+      "reason": "Handles server slot actions."
+    },
+    {
+      "id": "133",
+      "label": "related",
+      "reason": "Configures whether the server supports embeddings."
+    },
+    {
+      "id": "2838",
+      "label": "irrelevant",
+      "reason": "Configures stream and CORS routes."
+    },
+    {
+      "id": "52",
+      "label": "irrelevant",
+      "reason": "Registers RPC devices."
+    },
+    {
+      "id": "2833",
+      "label": "related",
+      "reason": "Initializes HTTP server routing and proxy handlers."
+    },
+    {
+      "id": "2813",
+      "label": "related",
+      "reason": "Connects embeddings handlers to the implementation but does not list HTTP paths."
+    },
+    {
+      "id": "2786",
+      "label": "irrelevant",
+      "reason": "Implements completion request handling."
+    },
+    {
+      "id": "2805",
+      "label": "irrelevant",
+      "reason": "Handles props and infill endpoints."
+    },
+    {
+      "id": "2837",
+      "label": "irrelevant",
+      "reason": "Registers token counting, LoRA, slots, and streams routes."
+    }
+  ]
+}

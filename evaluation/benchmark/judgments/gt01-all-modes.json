@@ -1,0 +1,107 @@
+{
+  "question_id": "gt-01",
+  "scope": "All 20 distinct candidates from the three gt-01 retrieval-mode pools. Codex-authored candidate review; not independent human annotation.",
+  "criterion": "Positive means direct or related under the service rubric; negative means irrelevant. The labels judge useful context, not the frozen snapshot-span retrieval metric.",
+  "candidates": [
+    {
+      "id": "77",
+      "label": "related",
+      "reason": "Declares lineage depth and the search interface, but does not show the adjustment."
+    },
+    {
+      "id": "47",
+      "label": "related",
+      "reason": "Shows vector ranking by match similarity, but omits the decay calculation."
+    },
+    {
+      "id": "353",
+      "label": "irrelevant",
+      "reason": "An embedding smoke test with no lineage-depth adjustment."
+    },
+    {
+      "id": "81",
+      "label": "irrelevant",
+      "reason": "Generic historical search declarations without lineage-depth details."
+    },
+    {
+      "id": "110",
+      "label": "irrelevant",
+      "reason": "Keyword expansion rules do not explain the vector lineage adjustment."
+    },
+    {
+      "id": "115",
+      "label": "irrelevant",
+      "reason": "BM25 declarations do not explain lineage-adjusted cosine."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "The interactive prompt and reranker plumbing do not explain the scoring adjustment."
+    },
+    {
+      "id": "57",
+      "label": "related",
+      "reason": "Lineage inference is context for lineage depth, but this excerpt does not show the search decay."
+    },
+    {
+      "id": "310",
+      "label": "irrelevant",
+      "reason": "Reranker response processing does not calculate lineage decay."
+    },
+    {
+      "id": "371",
+      "label": "irrelevant",
+      "reason": "A keyword-retrieval test fixture does not explain lineage-adjusted cosine."
+    },
+    {
+      "id": "328",
+      "label": "related",
+      "reason": "Shows raw and lineage-adjusted similarity in output, without the formula."
+    },
+    {
+      "id": "46",
+      "label": "direct",
+      "reason": "Computes exponential lineage-depth decay and multiplies it into cosine."
+    },
+    {
+      "id": "14",
+      "label": "direct",
+      "reason": "Comments that similarity is cosine multiplied by the lineage-depth adjustment."
+    },
+    {
+      "id": "80",
+      "label": "related",
+      "reason": "Declares lineage depth, lineage inference, and cosine similarity, without the adjustment."
+    },
+    {
+      "id": "63",
+      "label": "direct",
+      "reason": "Historical search multiplies cosine similarity by exponential lineage-depth decay."
+    },
+    {
+      "id": "59",
+      "label": "related",
+      "reason": "Invokes historical lineage inference, but does not show the score."
+    },
+    {
+      "id": "369",
+      "label": "related",
+      "reason": "A lexical test fixture states the decay relationship but is not the search implementation."
+    },
+    {
+      "id": "15",
+      "label": "related",
+      "reason": "Defines the stored lineage depth used by the adjustment."
+    },
+    {
+      "id": "346",
+      "label": "irrelevant",
+      "reason": "Prints similarity without explaining lineage depth or adjustment."
+    },
+    {
+      "id": "30",
+      "label": "irrelevant",
+      "reason": "Historical search uses cosine without a lineage-depth adjustment."
+    }
+  ]
+}

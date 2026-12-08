@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import shutil
 import subprocess
 import time
 from datetime import date
@@ -33,6 +32,8 @@ def run_condition(binary: Path, repo: Path, repo_name: str, questions: list[dict
     for question in questions:
         command.extend(["--query", question["question"]])
 
+    active_dev_log = ROOT / "dev.log"
+    log_offset = active_dev_log.stat().st_size if active_dev_log.exists() else 0
     start = time.perf_counter()
     process = subprocess.Popen(
         command, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -40,21 +41,32 @@ def run_condition(binary: Path, repo: Path, repo_name: str, questions: list[dict
     )
     output: list[str] = []
     assert process.stdout is not None
-    with log_path.open("w") as stream:
-        for line in process.stdout:
-            stream.write(line)
-            output.append(line)
-            message = line.strip()
-            if message.startswith(("Embedding:", "Embedding complete:", "Query:", "Embedding backend:")):
-                print(f"    {message}", flush=True)
-    code = process.wait()
+    try:
+        with log_path.open("w") as stream:
+            for line in process.stdout:
+                stream.write(line)
+                output.append(line)
+                message = line.strip()
+                if message.startswith(("Embedding:", "Embedding complete:", "Query:", "Embedding backend:")):
+                    print(f"    {message}", flush=True)
+        code = process.wait()
+    except KeyboardInterrupt:
+        if process.poll() is None:
+            process.terminate()
+            try:
+                process.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+        raise
     wall_seconds = time.perf_counter() - start
     if code:
         raise RuntimeError(f"{stem} failed with exit code {code}; see {log_path}")
 
-    active_dev_log = ROOT / "dev.log"
     if active_dev_log.exists():
-        shutil.copyfile(active_dev_log, dev_log_path)
+        with active_dev_log.open("rb") as source, dev_log_path.open("wb") as target:
+            source.seek(log_offset)
+            target.write(source.read())
     profile = json.loads(profile_path.read_text())
     if profile.get("embedding_failures", 0):
         raise RuntimeError(f"{stem} reported embedding failures; see {log_path}")
@@ -62,7 +74,7 @@ def run_condition(binary: Path, repo: Path, repo_name: str, questions: list[dict
     profile["embedding_model_path"] = model_path.name
     profile_path.write_text(json.dumps(profile, indent=2) + "\n")
     parsed = parse_outputs("".join(output), questions)
-    rows = [score_question(q, parsed[q["id"]], snapshot_sha) for q in questions]
+    rows = [score_question(q, parsed[q["id"]], snapshot_sha, repo) for q in questions]
     dev_log = dev_log_path.read_text(errors="replace") if dev_log_path.exists() else ""
     offloads = re.findall(r"offloaded\s+(\d+)/(\d+) layers to GPU", dev_log)
     gpu_offload_fraction = None
@@ -129,6 +141,9 @@ def main() -> int:
                 model_path, model_name, index_path, args.output_dir,
             )
             runs[model_name][repo_name] = result
+            (args.output_dir / "metrics.partial.json").write_text(
+                json.dumps({"models": runs}, indent=2) + "\n"
+            )
 
         jina_chunks = runs["jina"][repo_name]["profile"]["chunks_created"]
         bge_chunks = runs["bge"][repo_name]["profile"]["chunks_created"]
@@ -194,7 +209,7 @@ def main() -> int:
                 f"| {profile['embedding_model_calls']} "
                 f"| {profile['embedding_pooling_type']} "
                 f"| {profile['chunk_embedding_ms'] / 1000:.2f} "
-                f"| {run['wall_seconds']:.2f} | {run['embedding_backend']} "
+                f"| {run['wall_seconds']:.2f} | {run['backend']} "
                 f"| {run['gpu_offload_fraction']:.3f} |"
             )
     lines.extend(["", "## Per-repository retrieval metrics", "",

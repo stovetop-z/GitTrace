@@ -1,0 +1,127 @@
+{
+  "question_id": "llama-02",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Command-line prompt file handling."
+    },
+    {
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Speculative model preset options."
+    },
+    {
+      "id": "119",
+      "label": "related",
+      "reason": "Configures remote model file selection, without split-model validation."
+    },
+    {
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples draft tokens."
+    },
+    {
+      "id": "2814",
+      "label": "irrelevant",
+      "reason": "Validates server reranking input documents."
+    },
+    {
+      "id": "33",
+      "label": "related",
+      "reason": "Notes that a sharded speculative draft requires explicit type selection."
+    },
+    {
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts server prompt tokens."
+    },
+    {
+      "id": "118",
+      "label": "related",
+      "reason": "Accepts model path and download URL options."
+    },
+    {
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Processes server generation tasks."
+    },
+    {
+      "id": "120",
+      "label": "irrelevant",
+      "reason": "Configures sidecar and context-file options."
+    },
+    {
+      "id": "37",
+      "label": "irrelevant",
+      "reason": "Finalizes sidecar and server preset downloads."
+    },
+    {
+      "id": "1204",
+      "label": "related",
+      "reason": "Reads the split count after indexing the main model file."
+    },
+    {
+      "id": "1207",
+      "label": "related",
+      "reason": "Validates an additional shard index and indexes its tensors."
+    },
+    {
+      "id": "1252",
+      "label": "related",
+      "reason": "Reads and validates tensor data from a selected model file."
+    },
+    {
+      "id": "1205",
+      "label": "direct",
+      "reason": "Checks the first shard and split count, discovers split paths, and opens additional shards."
+    },
+    {
+      "id": "1261",
+      "label": "related",
+      "reason": "Reads and validates tensor bytes from a selected shard file."
+    },
+    {
+      "id": "1136",
+      "label": "direct",
+      "reason": "Validates the split prefix and generates each shard path."
+    },
+    {
+      "id": "36",
+      "label": "irrelevant",
+      "reason": "Queues model and sidecar downloads without showing split discovery or validation."
+    },
+    {
+      "id": "1248",
+      "label": "related",
+      "reason": "Initializes mappings for the already discovered model files."
+    },
+    {
+      "id": "1322",
+      "label": "irrelevant",
+      "reason": "Initializes tensor-parallel configuration, not split model files."
+    },
+    {
+      "id": "34",
+      "label": "irrelevant",
+      "reason": "Configures speculative sidecar type selection."
+    },
+    {
+      "id": "1267",
+      "label": "irrelevant",
+      "reason": "Prints model file format and size."
+    },
+    {
+      "id": "32",
+      "label": "related",
+      "reason": "Schedules model-file downloads and marks the primary file as the first split."
+    },
+    {
+      "id": "35",
+      "label": "irrelevant",
+      "reason": "Configures speculative sidecar download fallback."
+    }
+  ]
+}

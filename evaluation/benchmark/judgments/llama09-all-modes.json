@@ -1,0 +1,112 @@
+{
+  "question_id": "llama-09",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "2490",
+      "label": "irrelevant",
+      "reason": "Samples and accepts a token, without chain construction."
+    },
+    {
+      "id": "2603",
+      "label": "related",
+      "reason": "Uses and logs a sampler chain in the server."
+    },
+    {
+      "id": "1547",
+      "label": "irrelevant",
+      "reason": "Sampler backend probe structure."
+    },
+    {
+      "id": "82",
+      "label": "related",
+      "reason": "Configures the sequence of sampler stages."
+    },
+    {
+      "id": "2510",
+      "label": "irrelevant",
+      "reason": "Resets and primes a sampler with prompt tokens."
+    },
+    {
+      "id": "1666",
+      "label": "related",
+      "reason": "Iterates over sampler chain entries for backend setup."
+    },
+    {
+      "id": "341",
+      "label": "irrelevant",
+      "reason": "Retrieves a sampler for a sequence."
+    },
+    {
+      "id": "2750",
+      "label": "irrelevant",
+      "reason": "Samples and accepts tokens in the server."
+    },
+    {
+      "id": "337",
+      "label": "related",
+      "reason": "Initializes configured samplers for contexts."
+    },
+    {
+      "id": "1593",
+      "label": "direct",
+      "reason": "Appends a sampler pointer to the chain vector."
+    },
+    {
+      "id": "1589",
+      "label": "related",
+      "reason": "Uses a sampler chain buffer when sampling a token."
+    },
+    {
+      "id": "1581",
+      "label": "related",
+      "reason": "Copies sampler states between corresponding chain entries."
+    },
+    {
+      "id": "1596",
+      "label": "related",
+      "reason": "Retrieves a sampler from the chain vector by index."
+    },
+    {
+      "id": "2067",
+      "label": "related",
+      "reason": "Resets sampler-chain timing and count metrics."
+    },
+    {
+      "id": "1555",
+      "label": "related",
+      "reason": "Iterates over chain stages to accept a token."
+    },
+    {
+      "id": "1562",
+      "label": "direct",
+      "reason": "Clones a sampler chain by appending cloned stages with llama_sampler_chain_add."
+    },
+    {
+      "id": "1564",
+      "label": "related",
+      "reason": "Frees all sampler stages in a chain."
+    },
+    {
+      "id": "1586",
+      "label": "related",
+      "reason": "Reports the number of nodes for an initialized sampler chain."
+    },
+    {
+      "id": "1601",
+      "label": "related",
+      "reason": "Returns the number of sampler stages in a chain."
+    },
+    {
+      "id": "2061",
+      "label": "related",
+      "reason": "Reports sampler-chain performance data."
+    },
+    {
+      "id": "1576",
+      "label": "related",
+      "reason": "Iterates over backend sampler stages to set inputs."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "question_id": "gt-03",
+  "scope": "All distinct candidates across the three retrieval modes; Codex-authored review, not independent human annotation.",
+  "criterion": "Direct or related counts as accepted; relevance assesses captured text regardless of commit.",
+  "candidates": [
+    {
+      "id": "129",
+      "label": "related",
+      "reason": "Checks ignored directories during filesystem traversal for the fingerprint, not the history walk."
+    },
+    {
+      "id": "351",
+      "label": "irrelevant",
+      "reason": "Calls history scanning but does not show ignore checks."
+    },
+    {
+      "id": "350",
+      "label": "irrelevant",
+      "reason": "Initializes the repository without showing the history ignore check."
+    },
+    {
+      "id": "347",
+      "label": "irrelevant",
+      "reason": "Interactive search and reranking, not the history walk."
+    },
+    {
+      "id": "130",
+      "label": "related",
+      "reason": "Documents exclusion-rule configuration used by ignore handling."
+    },
+    {
+      "id": "393",
+      "label": "irrelevant",
+      "reason": "Tests scanning a repository, without an ignore check."
+    },
+    {
+      "id": "369",
+      "label": "related",
+      "reason": "A test fixture describes calling the ignore check and skipping paths, but is not the implementation."
+    },
+    {
+      "id": "144",
+      "label": "irrelevant",
+      "reason": "Loads cache and evaluates incremental ancestry, not ignored-path skipping."
+    },
+    {
+      "id": "366",
+      "label": "irrelevant",
+      "reason": "Calls history scanning without showing ignore checks."
+    },
+    {
+      "id": "349",
+      "label": "irrelevant",
+      "reason": "Parses command-line options."
+    },
+    {
+      "id": "140",
+      "label": "related",
+      "reason": "Registers repository ignore rules used by later checks, without the tree-walk check."
+    },
+    {
+      "id": "170",
+      "label": "related",
+      "reason": "Historical initialization registers ignore rules, without the tree-walk check."
+    },
+    {
+      "id": "110",
+      "label": "irrelevant",
+      "reason": "Lexical synonym expansion does not filter Git paths."
+    },
+    {
+      "id": "131",
+      "label": "irrelevant",
+      "reason": "Serializes the ignore fingerprint, not history-walk filtering."
+    },
+    {
+      "id": "174",
+      "label": "direct",
+      "reason": "Historical tree callback checks git_ignore_path_is_ignored and returns before blob processing."
+    },
+    {
+      "id": "151",
+      "label": "related",
+      "reason": "Invokes the history tree-walk callback, but the skip check is outside this excerpt."
+    },
+    {
+      "id": "149",
+      "label": "direct",
+      "reason": "Checks the path with git_ignore_path_is_ignored and returns when ignored."
+    },
+    {
+      "id": "376",
+      "label": "related",
+      "reason": "Creates ignored paths for a history test, but does not show the skip implementation."
+    },
+    {
+      "id": "406",
+      "label": "irrelevant",
+      "reason": "Tests index status and profiling rather than ignored paths."
+    }
+  ]
+}

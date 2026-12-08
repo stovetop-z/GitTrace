@@ -1,0 +1,1263 @@
+{
+  "settings": {
+    "source": "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/results/gemma-current-gittrace-v1",
+    "source_metadata": {
+      "repo": "gittrace",
+      "snapshot": "55aa19664c71ab3f481ad680e4e4a0d255b9c7a6",
+      "scope": "current",
+      "retrieval_mode": "hybrid",
+      "top_k": 5,
+      "query_format": "raw",
+      "query_expansion": false,
+      "reranker": false,
+      "gemma_model": "hf.co/axteam/gemma-4-E2B-it-GGUF:Q4_K_M",
+      "gemma_endpoint": "http://127.0.0.1:11434/api/chat",
+      "embedding_model": "/Users/stovetop/Projects/personal/GitTrace/GitTrace/chunkdb/embedder/jina-embeddings-v2-base-code-Q4_K_M.gguf",
+      "embedding_sha256": "cc1b9c936e806c5b3a4fa437903cd538ff9839e948870cb44be49825fe00fee1",
+      "binary": "/Users/stovetop/Projects/personal/GitTrace/build-release/GitTrace",
+      "binary_sha256": "eab4f4ecd2eb5b28134f58159cae4574232a26aac8e00e283d2c018498efd537",
+      "questions_sha256": "23eab664b8990cbbeec35a8671e7a23c45b018ad17f09f2c488c89136309b8a6",
+      "source_head": "6204209abbe8d79731226acb5de063655303b321"
+    },
+    "prior": "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/results/gemma-pairwise-gittrace-v1",
+    "model": "hf.co/axteam/gemma-4-E2B-it-GGUF:Q4_K_M",
+    "endpoint": "http://127.0.0.1:11434/api/chat",
+    "requests_per_pair": 2,
+    "retries": 1,
+    "ranking": "one point per consistent win; ties and order disagreements award half a point each; original rank breaks equal scores",
+    "pairs": 90,
+    "questions": 9
+  },
+  "outcomes": {
+    "left": 46,
+    "right": 28,
+    "inconsistent": 14,
+    "tie": 2
+  },
+  "reused_pairs": 28,
+  "new_pairs": 62,
+  "runs": {
+    "original": {
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.17777777777777778,
+        "recall_at_5": 0.6666666666666666,
+        "mrr": 0.4388888888888889
+      },
+      "questions": [
+        {
+          "question_id": "gt-01",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunk.h",
+              "start_line": 46,
+              "end_line": 52,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "struct ChunkMatch\n{\n    const Chunk* chunk;\n    float raw_cosine_similarity = 0.0f;\n    float similarity = 0.0f; // Cosine multiplied by the lineage-depth adjustment.\n    float retrieval_score = 0.0f;\n}"
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 315,
+              "end_line": 345,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    // Build a small in-memory BM25 ranking over chunk text and paths, then fuse\n    // it with vector ranks. Reciprocal rank fusion avoids comparing raw cosine\n    // scores directly with BM25 scores.\n    const std::size_t count = matches.size();\n    std::vector<std::size_t> vector_rank(count, 0);\n    if (mode != RetrievalMode::Keyword) {\n        std::vector<std::size_t> vector_order(count);\n        std::iota(vector_order.begin(), vector_order.end(), 0);\n        std::stable_sort(vector_order.begin(), vector_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n            return matches[lhs].similarity > matches[rhs].similarity;\n        });\n        for (std::size_t i = 0; i < count; ++i) vector_rank[vector_order[i]] = i + 1;\n    }\n\n    std::vector<std::string> documents;\n    documents.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        documents.push_back(chunks[i].input + \" \" + chunks[i].filepath);\n    }\n    const std::vector<double> lexical_score =\n        gittrace::retrieval::bm25Scores(query, documents, expand_query_terms);\n\n    std::vector<std::size_t> lexical_rank(count, 0);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_rank[i] = i + 1;\n    }\n    std::vector<std::size_t> lexical_order;\n    lexical_order.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_order.push_back(i);\n    }"
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 134,
+              "end_line": 151,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "void print_match(const ChunkMatch& match, std::size_t rank,\n                 const LayaMatch* laya_match = nullptr)\n{\n    const Chunk& chunk = *match.chunk;\n    std::cout << '\\n' << rank << \". \" << chunk.filepath\n              << \":\" << chunk.start_line << \"-\" << chunk.end_line\n              << \"  score=\" << std::fixed << std::setprecision(4)\n              << match.retrieval_score\n              << \"  cosine=\" << match.raw_cosine_similarity\n              << \"  lineage-adjusted=\" << match.similarity;\n    if (laya_match) {\n        std::cout << \"  relevance=\" << laya_match->relevance\n                  << \" (confidence=\" << std::setprecision(3) << laya_match->confidence << ')';\n    }\n    std::cout << \"  commit=\" << chunk.commit_sha << '\\n';\n    std::cout << chunk.input;\n    if (chunk.input.empty() || chunk.input.back() != '\\n') std::cout << '\\n';\n}"
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 346,
+              "end_line": 377,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    std::stable_sort(lexical_order.begin(), lexical_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n        return lexical_score[lhs] > lexical_score[rhs];\n    });\n    std::fill(lexical_rank.begin(), lexical_rank.end(), 0);\n    for (std::size_t i = 0; i < lexical_order.size(); ++i) lexical_rank[lexical_order[i]] = i + 1;\n\n    if (mode == RetrievalMode::Keyword) {\n        for (std::size_t i = 0; i < count; ++i) {\n            matches[i].retrieval_score = static_cast<float>(lexical_score[i]);\n        }\n    } else if (mode == RetrievalMode::Vector) {\n        for (ChunkMatch& match : matches) match.retrieval_score = match.similarity;\n    } else {\n        constexpr double rrf_constant = 60.0;\n        for (std::size_t i = 0; i < count; ++i) {\n            double fused = 1.0 / (rrf_constant + static_cast<double>(vector_rank[i]));\n            if (lexical_rank[i] != 0) {\n                fused += 1.0 / (rrf_constant + static_cast<double>(lexical_rank[i]));\n            }\n            matches[i].retrieval_score = static_cast<float>(fused);\n        }\n    }\n\n    if (mode == RetrievalMode::Keyword) {\n        matches.erase(std::remove_if(matches.begin(), matches.end(), [](const ChunkMatch& match) {\n            return match.retrieval_score <= 0.0f;\n        }), matches.end());\n    }\n\n    std::stable_sort(matches.begin(), matches.end(), [](const ChunkMatch& lhs, const ChunkMatch& rhs) {\n        return lhs.retrieval_score > rhs.retrieval_score;\n    });"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 287,
+              "end_line": 314,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,\n                                        bool use_retrieval_instruction,\n                                        RetrievalMode mode,\n                                        bool expand_query_terms)\n{\n    static constexpr char retrieval_instruction[] =\n        \"Given a question about a software repository, retrieve code snippets that are appropriate responses to the question.\";\n    std::vector<float> query_embedding;\n    if (mode != RetrievalMode::Keyword) {\n        const std::string embedding_input = use_retrieval_instruction\n            ? \"<instruct>\" + std::string(retrieval_instruction) + \"\\n<query>\" + query\n            : query;\n        query_embedding = embed(embedding_input, true, false);\n        if (query_embedding.empty()) return {};\n    }\n    if (k == 0) return {};\n\n    std::vector<ChunkMatch> matches;\n    matches.reserve(chunks.size());\n    for (const Chunk& chunk : chunks) {\n        const float decay = mode == RetrievalMode::Keyword\n            ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));\n        const float raw_cosine_similarity = mode == RetrievalMode::Keyword\n            ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);\n        const float adjusted_similarity = raw_cosine_similarity * decay;\n        matches.push_back({&chunk, raw_cosine_similarity, adjusted_similarity, 0.0f});\n    }"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.2,
+          "first_relevant_rank": 5
+        },
+        {
+          "question_id": "gt-02",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 243,
+              "end_line": 279,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)\n{\n    if(initialized) return true;\n\n    if((!path || strlen(path) < 1)) \n    {\n        std::cerr << \"No path provided.\\n\";\n        return false;\n    }\n    repo_path = new char[strlen(path) + 1];\n    strcpy(repo_path, path);\n    this->activate_chunkdb = activate_chunkdb;\n\n    git_libgit2_init();\n    error = git_repository_open(&repo, repo_path);\n    if(error < 0)\n    {\n        const git_error* e = git_error_last();\n        std::cerr << \"Error opening repo: \" << repo_path << \"\\n\";\n        return false;\n    }\n    const char* workdir = git_repository_workdir(repo);\n    const std::filesystem::path repository_root = workdir && *workdir\n        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);\n    const std::filesystem::path ignore_path = repository_root / \".gittraceignore\";\n    std::ifstream ignore_file(ignore_path, std::ios::binary);\n    if (ignore_file) {\n        std::string rules((std::istreambuf_iterator<char>(ignore_file)),\n                          std::istreambuf_iterator<char>());\n        if (!rules.empty() && rules.back() != '\\n') rules.push_back('\\n');\n        if (!rules.empty() && git_ignore_add_rule(repo, rules.c_str()) < 0) {\n            const git_error* e = git_error_last();\n            std::cerr << \"Could not load \" << ignore_path << \": \"\n                      << (e ? e->message : \"invalid ignore rule\") << '\\n';\n            return false;\n        }\n    }"
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 37,
+              "end_line": 67,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "std::string ignore_fingerprint(git_repository* repo, const std::filesystem::path& root)\n{\n    std::vector<std::pair<std::string, std::string>> rule_files;\n    std::error_code ec;\n    std::filesystem::recursive_directory_iterator it(\n        root, std::filesystem::directory_options::skip_permission_denied, ec), end;\n    while (!ec && it != end) {\n        const auto path = it->path();\n        const std::string name = path.filename().string();\n        if (it->is_directory(ec)) {\n            if (name == \".git\" || name == \".gittrace\") {\n                it.disable_recursion_pending();\n            } else if (path != root) {\n                std::string relative = std::filesystem::relative(path, root, ec).generic_string();\n                if (!relative.empty()) {\n                    relative.push_back('/');\n                    int ignored = 0;\n                    if (git_ignore_path_is_ignored(&ignored, repo, relative.c_str()) == 0 && ignored)\n                        it.disable_recursion_pending();\n                }\n            }\n        } else if (!ec && name == \".gitignore\") {\n            const auto relative = std::filesystem::relative(path, root, ec).generic_string();\n            if (!ec) rule_files.emplace_back(relative, read_file(path));\n        }\n        it.increment(ec);\n        if (ec) ec.clear();\n    }\n    rule_files.emplace_back(\".gittraceignore\", read_file(root / \".gittraceignore\"));\n\n    const char* gitdir = git_repository_path(repo);"
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    if (gitdir) rule_files.emplace_back(\".git/info/exclude\", read_file(std::filesystem::path(gitdir) / \"info\" / \"exclude\"));\n\n    git_config* config = nullptr;\n    if (git_repository_config(&config, repo) == 0) {\n        const char* configured_excludes = nullptr;\n        if (git_config_get_string(&configured_excludes, config, \"core.excludesfile\") == 0 && configured_excludes) {\n            std::filesystem::path path(configured_excludes);\n            const char* home = std::getenv(\"HOME\");\n            if (path.string().rfind(\"~/\", 0) == 0) {\n                if (home) path = std::filesystem::path(home) / path.string().substr(2);\n            }\n            rule_files.emplace_back(\"core.excludesfile=\" + path.string(), read_file(path));\n            if (!path.is_absolute() && home)\n                rule_files.emplace_back(\"core.excludesfile-home=\" +\n                    (std::filesystem::path(home) / path).string(),\n                    read_file(std::filesystem::path(home) / path));\n        } else {\n            const char* home = std::getenv(\"HOME\");\n            const char* xdg = std::getenv(\"XDG_CONFIG_HOME\");\n            if (xdg && *xdg)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(xdg) / \"git\" / \"ignore\"));\n            else if (home)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(home) / \".config\" / \"git\" / \"ignore\"));\n        }\n        int ignore_case = 0;"
+            },
+            {
+              "rank": 4,
+              "path": ".gitignore",
+              "start_line": 1,
+              "end_line": 10,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "llama.cpp/\nGitTrace/chunkdb/embedder/\nGitTrace/rsc/grammars/\nbuild/\n/build-release/\ndev.log\n.vscode/\n.vgittrace/\n.gittraceignore\n.gittrace/"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 286,
+              "end_line": 319,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)\n{\n    using Clock = std::chrono::steady_clock;\n    if (!repo) {\n        std::cerr << \"Cannot read commits before initializing GitTrace\\n\";\n        return false;\n    }\n\n    const char* workdir = git_repository_workdir(repo);\n    const std::filesystem::path repository_root = workdir && *workdir\n        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);\n    const std::filesystem::path index_path = index_path_override.empty()\n        ? repository_root / \".gittrace\" / \"index.sqlite\"\n        : std::filesystem::absolute(index_path_override);\n    gittrace::index::WriterLock writer_lock;\n    if (activate_chunkdb && use_index_cache) {\n        std::string lock_error;\n        if (!writer_lock.acquire(index_path.string(), 30000, lock_error)) {\n            std::cerr << \"Could not acquire index writer lock: \" << lock_error << '\\n';\n            return false;\n        }\n    }\n    std::string manifest;\n    std::string config_manifest;\n    if (activate_chunkdb && use_index_cache) {\n        const auto manifest_started = Clock::now();\n        manifest = cache_manifest(repo, repository_root, true);\n        config_manifest = cache_config(manifest);\n        metrics.manifest_ms += std::chrono::duration<double, std::milli>(\n            Clock::now() - manifest_started).count();\n    }\n    bool cached_seed_loaded = false;\n    bool incremental_walk = false;\n    std::string prior_head;"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-03",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 37,
+              "end_line": 67,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "std::string ignore_fingerprint(git_repository* repo, const std::filesystem::path& root)\n{\n    std::vector<std::pair<std::string, std::string>> rule_files;\n    std::error_code ec;\n    std::filesystem::recursive_directory_iterator it(\n        root, std::filesystem::directory_options::skip_permission_denied, ec), end;\n    while (!ec && it != end) {\n        const auto path = it->path();\n        const std::string name = path.filename().string();\n        if (it->is_directory(ec)) {\n            if (name == \".git\" || name == \".gittrace\") {\n                it.disable_recursion_pending();\n            } else if (path != root) {\n                std::string relative = std::filesystem::relative(path, root, ec).generic_string();\n                if (!relative.empty()) {\n                    relative.push_back('/');\n                    int ignored = 0;\n                    if (git_ignore_path_is_ignored(&ignored, repo, relative.c_str()) == 0 && ignored)\n                        it.disable_recursion_pending();\n                }\n            }\n        } else if (!ec && name == \".gitignore\") {\n            const auto relative = std::filesystem::relative(path, root, ec).generic_string();\n            if (!ec) rule_files.emplace_back(relative, read_file(path));\n        }\n        it.increment(ec);\n        if (ec) ec.clear();\n    }\n    rule_files.emplace_back(\".gittraceignore\", read_file(root / \".gittraceignore\"));\n\n    const char* gitdir = git_repository_path(repo);"
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 243,
+              "end_line": 279,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)\n{\n    if(initialized) return true;\n\n    if((!path || strlen(path) < 1)) \n    {\n        std::cerr << \"No path provided.\\n\";\n        return false;\n    }\n    repo_path = new char[strlen(path) + 1];\n    strcpy(repo_path, path);\n    this->activate_chunkdb = activate_chunkdb;\n\n    git_libgit2_init();\n    error = git_repository_open(&repo, repo_path);\n    if(error < 0)\n    {\n        const git_error* e = git_error_last();\n        std::cerr << \"Error opening repo: \" << repo_path << \"\\n\";\n        return false;\n    }\n    const char* workdir = git_repository_workdir(repo);\n    const std::filesystem::path repository_root = workdir && *workdir\n        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);\n    const std::filesystem::path ignore_path = repository_root / \".gittraceignore\";\n    std::ifstream ignore_file(ignore_path, std::ios::binary);\n    if (ignore_file) {\n        std::string rules((std::istreambuf_iterator<char>(ignore_file)),\n                          std::istreambuf_iterator<char>());\n        if (!rules.empty() && rules.back() != '\\n') rules.push_back('\\n');\n        if (!rules.empty() && git_ignore_add_rule(repo, rules.c_str()) < 0) {\n            const git_error* e = git_error_last();\n            std::cerr << \"Could not load \" << ignore_path << \": \"\n                      << (e ? e->message : \"invalid ignore rule\") << '\\n';\n            return false;\n        }\n    }"
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    if (gitdir) rule_files.emplace_back(\".git/info/exclude\", read_file(std::filesystem::path(gitdir) / \"info\" / \"exclude\"));\n\n    git_config* config = nullptr;\n    if (git_repository_config(&config, repo) == 0) {\n        const char* configured_excludes = nullptr;\n        if (git_config_get_string(&configured_excludes, config, \"core.excludesfile\") == 0 && configured_excludes) {\n            std::filesystem::path path(configured_excludes);\n            const char* home = std::getenv(\"HOME\");\n            if (path.string().rfind(\"~/\", 0) == 0) {\n                if (home) path = std::filesystem::path(home) / path.string().substr(2);\n            }\n            rule_files.emplace_back(\"core.excludesfile=\" + path.string(), read_file(path));\n            if (!path.is_absolute() && home)\n                rule_files.emplace_back(\"core.excludesfile-home=\" +\n                    (std::filesystem::path(home) / path).string(),\n                    read_file(std::filesystem::path(home) / path));\n        } else {\n            const char* home = std::getenv(\"HOME\");\n            const char* xdg = std::getenv(\"XDG_CONFIG_HOME\");\n            if (xdg && *xdg)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(xdg) / \"git\" / \"ignore\"));\n            else if (home)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(home) / \".config\" / \"git\" / \"ignore\"));\n        }\n        int ignore_case = 0;"
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 222,
+              "end_line": 248,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        !writeFile(repo / \".gitignore\", \"gitignored.txt\\n\") ||\n        !writeFile(repo / \".gittraceignore\", \"traceignored.txt\\n\") ||\n        !writeFile(repo / \"gitignored.txt\", \"tracked despite gitignore\\n\") ||\n        !writeFile(repo / \"traceignored.txt\", \"excluded by gittraceignore\\n\") ||\n        !run(prefix + \"add .\") || !run(prefix + \"add -f gitignored.txt\") ||\n        !run(prefix + \"commit -q -m first\") || !run(prefix + \"checkout -q -b feature\") ||\n        !run(prefix + \"checkout -q main\") ||\n        !writeFile(repo / \"alpha.txt\", \"alpha version two\\n\") ||\n        !run(prefix + \"mv beta.txt renamed-beta.txt\") ||\n        !writeFile(repo / \"new-file.txt\", \"new file in second commit\\n\") ||\n        !run(prefix + \"add .\") || !run(prefix + \"commit -q -m second\")) {\n        std::cerr << \"Failed to create test history\\n\";\n        fs::remove_all(root, ec);\n        return 1;\n    }\n    if (!run(prefix + \"checkout -q feature\") ||\n        !writeFile(repo / \"feature-only.txt\", \"reachable through merge\\n\") ||\n        !run(prefix + \"add feature-only.txt\") || !run(prefix + \"commit -q -m feature\") ||\n        !run(prefix + \"checkout -q main\") || !run(prefix + \"merge --no-ff -q feature -m merge\")) {\n        std::cerr << \"Failed to create branch and merge history\\n\";\n        fs::remove_all(root, ec);\n        return 1;\n    }\n\n    GitTrace trace;\n    if (!trace.init(repo.string().c_str(), false)) {\n        std::cerr << \"GitTrace could not open the test repository\\n\";"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                        if (dot != std::string::npos && dot + 1 < b.filepath.size() &&\n                            (slash == std::string::npos || dot > slash) && dot > (slash == std::string::npos ? 0 : slash + 1)) {\n                            std::string extension = b.filepath.substr(dot + 1);\n                            std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {\n                                return static_cast<char>(std::tolower(c));\n                            });\n                            wcontext->extensions->insert(std::move(extension));\n                        }\n\n                        const std::size_t index = wcontext->res->size();\n                        wcontext->res->push_back(std::move(b));\n                        wcontext->processed_blobs->emplace(std::move(blob_identity), index);\n                    }\n\n                    git_blob_free(blob);\n                }\n\n                return 0;\n            };\n\n            git_tree_walk(tree, GIT_TREEWALK_PRE, tree_recursive, &context);\n            git_tree_free(tree);\n        }\n        git_commit_free(commit);\n    }\n    git_revwalk_free(walker);\n    metrics.history_walk_ms = std::chrono::duration<double, std::milli>(\n        Clock::now() - history_started).count();\n    metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()\n                                                     : cached_states_seen.size()) + seen_blobs.size();"
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-04",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 499,
+              "end_line": 527,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "                }\n\n                // Reuse content but retain every path/commit occurrence.\n                const auto existing = wcontext->processed_blobs->find(blob_identity);\n                if (existing != wcontext->processed_blobs->end()) {\n                    wcontext->res->at(existing->second).occurrences.push_back(std::move(occurrence));\n                    return 0;\n                }\n\n                git_blob* blob = nullptr;\n                if(git_blob_lookup(&blob, wcontext->repo, entry_oid) == 0)\n                {\n                    if(!git_blob_is_binary(blob))\n                    {\n                        Blob b;\n                        b.sha = wcontext->curr_sha;\n                        b.blob_oid = blob_hash;\n                        b.filepath = filepath;\n                        b.time_mod = wcontext->timestamp;\n                        b.author_name = wcontext->a_name;\n                        b.author_email = wcontext->a_email;\n                        b.occurrences.push_back(std::move(occurrence));\n\n                        const unsigned char* content = static_cast<const unsigned char*>(git_blob_rawcontent(blob));\n                        git_object_size_t size = git_blob_rawsize(blob);\n                        b.raw_data.assign(content, content + size);\n\n                        const auto dot = b.filepath.find_last_of('.');\n                        const auto slash = b.filepath.find_last_of(\"/\\\\\");"
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 509,
+              "end_line": 537,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "             << \" | \" << std::fixed << std::setprecision(1) << chunks_per_second\n             << \" chunks/s | \" << std::setprecision(1) << elapsed_seconds << \" s\";\n        if (progress.complete) line << '\\n';\n        const std::string message = line.str();\n        gittrace_write(saved_stdout_fd, message.data(),\n                       static_cast<unsigned int>(message.size()));\n    });\n    if (!trace.beginGitTrace(!list_blobs, rebuild_index)) {\n        restore_console_output();\n        std::cerr << \"GitTrace could not build or load the index; see dev.log for details.\\n\";\n        return 1;\n    }\n    const GitTraceMetrics& metrics = trace.getMetrics();\n\n    if (list_blobs) {\n        std::cout << \"\\nUnique historical file versions:\\n\";\n        for (const Blob& blob : trace.blobs) print_blob(blob);\n    }\n    std::cout << \"GitTrace finished. Indexed \" << trace.getMetrics().unique_file_versions\n              << \" unique text file state(s).\";\n    if (trace.getMetrics().incremental_update)\n        std::cout << \" Updated from new commits without re-embedding known states.\";\n    if (trace.getMetrics().cache_hit)\n        std::cout << \" Reused \" << trace.getMetrics().chunks_created << \" cached chunks.\";\n    if (!embeddings_enabled) std::cout << \" Embeddings were skipped.\";\n    std::cout << '\\n';\n    restore_console_output();\n    if (embeddings_enabled && !queries.empty()) {\n        run_one_shot_queries(trace, queries, top_k, use_laya, laya_url,"
+            },
+            {
+              "rank": 3,
+              "path": "test.cpp",
+              "start_line": 249,
+              "end_line": 282,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        fs::remove_all(root, ec);\n        return 1;\n    }\n    trace.beginGitTrace();\n\n    std::map<std::string, std::string> expected = {\n        {\"alpha.txt|alpha version one\\n\", \"first\"},\n        {\"alpha.txt|alpha version two\\n\", \"merge\"},\n        {\"beta.txt|beta version one\\n\", \"first\"},\n        {\"renamed-beta.txt|beta version one\\n\", \"merge\"},\n        {\"new-file.txt|new file in second commit\\n\", \"merge\"},\n        {\"feature-only.txt|reachable through merge\\n\", \"merge\"},\n        {\"unchanged.txt|kept across commits\\n\", \"merge\"},\n        {\"duplicate-content.txt|kept across commits\\n\", \"merge\"},\n        {\".gitignore|gitignored.txt\\n\", \"merge\"},\n        {\".gittraceignore|traceignored.txt\\n\", \"merge\"}\n    };\n    if (trace.blobs.size() != expected.size()) {\n        std::cerr << \"Expected \" << expected.size() << \" unique text blobs, got \"\n                  << trace.blobs.size() << '\\n';\n        fs::remove_all(root, ec);\n        return 1;\n    }\n\n    for (const Blob& blob : trace.blobs) {\n        const std::string key = blob.filepath + \"|\" +\n            std::string(blob.raw_data.begin(), blob.raw_data.end());\n        const auto found = expected.find(key);\n        if (found == expected.end()) {\n            std::cerr << \"Unexpected or corrupted blob retrieved: \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        if (blob.blob_oid.empty() || blob.occurrences.empty()) {"
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 335,
+              "end_line": 368,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            std::cerr << \"Representative commit is absent from occurrences for \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        const std::string revision_command = prefix + \"log -1 --format=%s \" + blob.sha;\n        if (!run(revision_command + \" > \\\"\" + output_path + \"\\\"\")) {\n            std::cerr << \"Could not resolve commit metadata for \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        std::ifstream subject_file(output_path);\n        std::string subject;\n        std::getline(subject_file, subject);\n        if (subject.empty() || blob.author_name != \"GitTrace Test\" ||\n            blob.author_email != \"gittrace-test@example.invalid\" || blob.time_mod <= 0) {\n            std::cerr << \"Incorrect commit metadata for \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        std::cout << \"Retrieved \" << blob.filepath << \" from '\" << subject\n                  << \"' by \" << blob.author_name << \": \"\n                  << std::string(blob.raw_data.begin(), blob.raw_data.end());\n        expected.erase(found);\n    }\n\n    fs::remove_all(root, ec);\n    if (!expected.empty()) {\n        std::cerr << \"Some expected historical blobs were not retrieved\\n\";\n        return 1;\n    }\n    std::cout << \"GitTrace retrieval test passed (\" << trace.blobs.size()\n              << \" unique historical blobs).\\n\";\n    return 0;\n}"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                        if (dot != std::string::npos && dot + 1 < b.filepath.size() &&\n                            (slash == std::string::npos || dot > slash) && dot > (slash == std::string::npos ? 0 : slash + 1)) {\n                            std::string extension = b.filepath.substr(dot + 1);\n                            std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {\n                                return static_cast<char>(std::tolower(c));\n                            });\n                            wcontext->extensions->insert(std::move(extension));\n                        }\n\n                        const std::size_t index = wcontext->res->size();\n                        wcontext->res->push_back(std::move(b));\n                        wcontext->processed_blobs->emplace(std::move(blob_identity), index);\n                    }\n\n                    git_blob_free(blob);\n                }\n\n                return 0;\n            };\n\n            git_tree_walk(tree, GIT_TREEWALK_PRE, tree_recursive, &context);\n            git_tree_free(tree);\n        }\n        git_commit_free(commit);\n    }\n    git_revwalk_free(walker);\n    metrics.history_walk_ms = std::chrono::duration<double, std::milli>(\n        Clock::now() - history_started).count();\n    metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()\n                                                     : cached_states_seen.size()) + seen_blobs.size();"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-05",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 157,
+              "end_line": 181,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                               &stored_manifest) ||\n        stored_manifest != \"config-v1;head=old-head\") {\n        std::cerr << \"SQLite index did not accept a compatible prior HEAD for refresh\\n\";\n        return false;\n    }\n    loaded.clear();\n    if (gittrace::index::load(path.string(), \"different-config\", loaded, error, true)) {\n        std::cerr << \"SQLite index accepted incompatible settings for incremental refresh\\n\";\n        return false;\n    }\n    if (gittrace::index::load(path.string(), \"different-manifest\", loaded, error)) {\n        std::cerr << \"SQLite index accepted a stale manifest\\n\";\n        return false;\n    }\n    {\n        std::ofstream corrupt(path, std::ios::binary | std::ios::trunc);\n        corrupt << \"not a SQLite database\";\n    }\n    if (!gittrace::index::save(path.string(), \"recovered-manifest\", source, error) ||\n        !gittrace::index::load(path.string(), \"recovered-manifest\", loaded, error)) {\n        std::cerr << \"Atomic index replacement did not recover a corrupt database: \" << error << '\\n';\n        return false;\n    }\n    return true;\n}"
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 128,
+              "end_line": 156,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    source.push_back(chunk);\n\n    std::string error;\n    if (!gittrace::index::save(path.string(), \"config-v1;head=old-head\", source, error)) {\n        std::cerr << \"Could not save SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    const auto status = gittrace::index::inspect(path.string(), \"config-v1;head=old-head\");\n    const auto stale_status = gittrace::index::inspect(path.string(), \"different-manifest\");\n    if (!status.exists || !status.compatible || status.chunks != 1 || stale_status.compatible) {\n        std::cerr << \"SQLite index status did not report compatibility correctly\\n\";\n        return false;\n    }\n    std::vector<Chunk> loaded;\n    if (!gittrace::index::load(path.string(), \"config-v1;head=old-head\", loaded, error)) {\n        std::cerr << \"Could not load SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    if (loaded.size() != 1 || loaded[0].id != 7 || loaded[0].embedding != chunk.embedding ||\n        loaded[0].input != chunk.input || loaded[0].filepath != chunk.filepath ||\n        loaded[0].occurrences.size() != 1 ||\n        loaded[0].occurrences[0].tree_sha != occurrence.tree_sha ||\n        loaded[0].occurrences[0].blob_oid != occurrence.blob_oid) {\n        std::cerr << \"SQLite index round trip changed chunk or occurrence data\\n\";\n        return false;\n    }\n    loaded.clear();\n    std::string stored_manifest;\n    if (!gittrace::index::load(path.string(), \"config-v1\", loaded, error, true,"
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "Status inspect(const std::string& path, const std::string& manifest)\n{\n    Status status;\n    status.exists = std::filesystem::exists(path);\n    if (!status.exists) { status.detail = \"index file not found\"; return status; }\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        status.detail = database.handle ? sqlite3_errmsg(database.handle) : \"could not open index\";\n        return status;\n    }\n    sqlite3_stmt* statement = nullptr;\n    std::string error;\n    if (!current_schema(database.handle, error)) { status.detail = error; return status; }\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) { status.detail = error; return status; }\n    const int result = sqlite3_step(statement);\n    status.compatible = result == SQLITE_ROW && manifest == column_text(statement, 0);\n    sqlite3_finalize(statement);\n    if (result != SQLITE_ROW) { status.detail = \"index manifest is missing\"; return status; }\n    if (!prepare(database.handle, \"SELECT count(*) FROM chunks\", &statement, error)) {\n        status.detail = error; return status;\n    }\n    if (sqlite3_step(statement) == SQLITE_ROW)\n        status.chunks = static_cast<std::size_t>(sqlite3_column_int64(statement, 0));\n    sqlite3_finalize(statement);\n    status.detail = status.compatible ? \"compatible with current repository and index settings\""
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 35,
+              "end_line": 47,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool current_schema(sqlite3* db, std::string& error)\n{\n    sqlite3_stmt* statement = nullptr;\n    if (!prepare(db, \"PRAGMA user_version\", &statement, error)) return false;\n    const int result = sqlite3_step(statement);\n    const int version = result == SQLITE_ROW ? sqlite3_column_int(statement, 0) : -1;\n    sqlite3_finalize(statement);\n    if (version != 1) {\n        error = \"unsupported SQLite index schema version \" + std::to_string(version);\n        return false;\n    }\n    return true;\n}"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool load(const std::string& path, const std::string& manifest,\n          std::vector<Chunk>& chunks, std::string& error,\n          bool allow_head_change, std::string* stored_manifest)\n{\n    if (!std::filesystem::exists(path)) return false;\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        error = database.handle ? sqlite3_errmsg(database.handle) : \"could not open SQLite index\";\n        return false;\n    }\n    if (!current_schema(database.handle, error)) return false;\n    sqlite3_stmt* statement = nullptr;\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) return false;\n    const int manifest_result = sqlite3_step(statement);\n    const std::string stored = manifest_result == SQLITE_ROW ? column_text(statement, 0) : \"\";\n    if (stored_manifest && manifest_result == SQLITE_ROW) *stored_manifest = stored;\n    const bool compatible = manifest_result == SQLITE_ROW &&\n        (manifest == stored || (allow_head_change &&\n         stored.compare(0, manifest.size(), manifest) == 0 &&\n         stored.size() > manifest.size() && stored[manifest.size()] == ';'));\n    sqlite3_finalize(statement);\n    if (!compatible) {\n        error = manifest_result == SQLITE_ROW ? \"index configuration fingerprint changed\" :\n                                                \"index manifest is missing\";\n        return false;\n    }"
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-06",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 157,
+              "end_line": 181,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                               &stored_manifest) ||\n        stored_manifest != \"config-v1;head=old-head\") {\n        std::cerr << \"SQLite index did not accept a compatible prior HEAD for refresh\\n\";\n        return false;\n    }\n    loaded.clear();\n    if (gittrace::index::load(path.string(), \"different-config\", loaded, error, true)) {\n        std::cerr << \"SQLite index accepted incompatible settings for incremental refresh\\n\";\n        return false;\n    }\n    if (gittrace::index::load(path.string(), \"different-manifest\", loaded, error)) {\n        std::cerr << \"SQLite index accepted a stale manifest\\n\";\n        return false;\n    }\n    {\n        std::ofstream corrupt(path, std::ios::binary | std::ios::trunc);\n        corrupt << \"not a SQLite database\";\n    }\n    if (!gittrace::index::save(path.string(), \"recovered-manifest\", source, error) ||\n        !gittrace::index::load(path.string(), \"recovered-manifest\", loaded, error)) {\n        std::cerr << \"Atomic index replacement did not recover a corrupt database: \" << error << '\\n';\n        return false;\n    }\n    return true;\n}"
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 128,
+              "end_line": 156,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    source.push_back(chunk);\n\n    std::string error;\n    if (!gittrace::index::save(path.string(), \"config-v1;head=old-head\", source, error)) {\n        std::cerr << \"Could not save SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    const auto status = gittrace::index::inspect(path.string(), \"config-v1;head=old-head\");\n    const auto stale_status = gittrace::index::inspect(path.string(), \"different-manifest\");\n    if (!status.exists || !status.compatible || status.chunks != 1 || stale_status.compatible) {\n        std::cerr << \"SQLite index status did not report compatibility correctly\\n\";\n        return false;\n    }\n    std::vector<Chunk> loaded;\n    if (!gittrace::index::load(path.string(), \"config-v1;head=old-head\", loaded, error)) {\n        std::cerr << \"Could not load SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    if (loaded.size() != 1 || loaded[0].id != 7 || loaded[0].embedding != chunk.embedding ||\n        loaded[0].input != chunk.input || loaded[0].filepath != chunk.filepath ||\n        loaded[0].occurrences.size() != 1 ||\n        loaded[0].occurrences[0].tree_sha != occurrence.tree_sha ||\n        loaded[0].occurrences[0].blob_oid != occurrence.blob_oid) {\n        std::cerr << \"SQLite index round trip changed chunk or occurrence data\\n\";\n        return false;\n    }\n    loaded.clear();\n    std::string stored_manifest;\n    if (!gittrace::index::load(path.string(), \"config-v1\", loaded, error, true,"
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "Status inspect(const std::string& path, const std::string& manifest)\n{\n    Status status;\n    status.exists = std::filesystem::exists(path);\n    if (!status.exists) { status.detail = \"index file not found\"; return status; }\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        status.detail = database.handle ? sqlite3_errmsg(database.handle) : \"could not open index\";\n        return status;\n    }\n    sqlite3_stmt* statement = nullptr;\n    std::string error;\n    if (!current_schema(database.handle, error)) { status.detail = error; return status; }\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) { status.detail = error; return status; }\n    const int result = sqlite3_step(statement);\n    status.compatible = result == SQLITE_ROW && manifest == column_text(statement, 0);\n    sqlite3_finalize(statement);\n    if (result != SQLITE_ROW) { status.detail = \"index manifest is missing\"; return status; }\n    if (!prepare(database.handle, \"SELECT count(*) FROM chunks\", &statement, error)) {\n        status.detail = error; return status;\n    }\n    if (sqlite3_step(statement) == SQLITE_ROW)\n        status.chunks = static_cast<std::size_t>(sqlite3_column_int64(statement, 0));\n    sqlite3_finalize(statement);\n    status.detail = status.compatible ? \"compatible with current repository and index settings\""
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 91,
+              "end_line": 111,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool WriterLock::acquire(const std::string& index_path, int timeout_ms, std::string& error)\n{\n    const std::filesystem::path lock_path = index_path + \".writer-lock.sqlite\";\n    std::error_code ec;\n    if (!lock_path.parent_path().empty())\n        std::filesystem::create_directories(lock_path.parent_path(), ec);\n    if (ec) { error = ec.message(); return false; }\n    if (sqlite3_open_v2(lock_path.string().c_str(), &handle_,\n                        SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE, nullptr) != SQLITE_OK) {\n        error = handle_ ? sqlite3_errmsg(handle_) : \"could not open writer lock\";\n        if (handle_) { sqlite3_close(handle_); handle_ = nullptr; }\n        return false;\n    }\n    sqlite3_busy_timeout(handle_, timeout_ms);\n    if (!exec(handle_, \"BEGIN IMMEDIATE\", error)) {\n        sqlite3_close(handle_);\n        handle_ = nullptr;\n        return false;\n    }\n    return true;\n}"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool load(const std::string& path, const std::string& manifest,\n          std::vector<Chunk>& chunks, std::string& error,\n          bool allow_head_change, std::string* stored_manifest)\n{\n    if (!std::filesystem::exists(path)) return false;\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        error = database.handle ? sqlite3_errmsg(database.handle) : \"could not open SQLite index\";\n        return false;\n    }\n    if (!current_schema(database.handle, error)) return false;\n    sqlite3_stmt* statement = nullptr;\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) return false;\n    const int manifest_result = sqlite3_step(statement);\n    const std::string stored = manifest_result == SQLITE_ROW ? column_text(statement, 0) : \"\";\n    if (stored_manifest && manifest_result == SQLITE_ROW) *stored_manifest = stored;\n    const bool compatible = manifest_result == SQLITE_ROW &&\n        (manifest == stored || (allow_head_change &&\n         stored.compare(0, manifest.size(), manifest) == 0 &&\n         stored.size() > manifest.size() && stored[manifest.size()] == ';'));\n    sqlite3_finalize(statement);\n    if (!compatible) {\n        error = manifest_result == SQLITE_ROW ? \"index configuration fingerprint changed\" :\n                                                \"index manifest is missing\";\n        return false;\n    }"
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-07",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 315,
+              "end_line": 345,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    // Build a small in-memory BM25 ranking over chunk text and paths, then fuse\n    // it with vector ranks. Reciprocal rank fusion avoids comparing raw cosine\n    // scores directly with BM25 scores.\n    const std::size_t count = matches.size();\n    std::vector<std::size_t> vector_rank(count, 0);\n    if (mode != RetrievalMode::Keyword) {\n        std::vector<std::size_t> vector_order(count);\n        std::iota(vector_order.begin(), vector_order.end(), 0);\n        std::stable_sort(vector_order.begin(), vector_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n            return matches[lhs].similarity > matches[rhs].similarity;\n        });\n        for (std::size_t i = 0; i < count; ++i) vector_rank[vector_order[i]] = i + 1;\n    }\n\n    std::vector<std::string> documents;\n    documents.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        documents.push_back(chunks[i].input + \" \" + chunks[i].filepath);\n    }\n    const std::vector<double> lexical_score =\n        gittrace::retrieval::bm25Scores(query, documents, expand_query_terms);\n\n    std::vector<std::size_t> lexical_rank(count, 0);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_rank[i] = i + 1;\n    }\n    std::vector<std::size_t> lexical_order;\n    lexical_order.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_order.push_back(i);\n    }"
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/retrieval.cpp",
+              "start_line": 116,
+              "end_line": 146,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "std::vector<double> bm25Scores(std::string_view query,\n                               const std::vector<std::string>& documents,\n                               bool expand_query_terms)\n{\n    const std::size_t count = documents.size();\n    std::vector<double> scores(count, 0.0);\n    if (count == 0) return scores;\n\n    const auto query_terms = weightedQueryTerms(query, expand_query_terms);\n    std::vector<std::unordered_map<std::string, std::size_t>> frequencies(count);\n    std::vector<std::size_t> document_lengths(count, 0);\n    std::unordered_map<std::string, std::size_t> document_frequency;\n    std::size_t total_length = 0;\n    for (std::size_t i = 0; i < count; ++i) {\n        for (const std::string& term : tokenize(documents[i])) ++frequencies[i][term];\n        document_lengths[i] = std::accumulate(\n            frequencies[i].begin(), frequencies[i].end(), std::size_t{0},\n            [](std::size_t length, const auto& item) { return length + item.second; });\n        total_length += document_lengths[i];\n        for (const auto& [term, frequency] : frequencies[i]) {\n            (void) frequency;\n            ++document_frequency[term];\n        }\n    }\n\n    const double average_length = static_cast<double>(total_length) / count;\n    constexpr double k1 = 1.2;\n    constexpr double b = 0.75;\n    for (const auto& [term, query_weight] : query_terms) {\n        const auto df_it = document_frequency.find(term);\n        if (df_it == document_frequency.end()) continue;"
+            },
+            {
+              "rank": 3,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 91,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            \"Warning: could not reach the reranker. Showing vector results without reranking.\",\n            false\n        }\n    };\n\n    const std::vector<std::string> distractors = {\n        \"Parse command line arguments, print usage, and initialize the repository scanner.\",\n        \"A generic helper iterates over values and returns the first matching entry.\"\n    };\n    for (const Fixture& fixture : fixtures) {\n        const std::vector<std::string> documents = {fixture.target, distractors[0], distractors[1]};\n        const std::vector<double> baseline =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, false);\n        const std::vector<double> expanded =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, true);\n        if (expanded[0] <= expanded[1] || expanded[0] <= expanded[2]) {\n            std::cerr << \"Keyword fixture failed to rank target first for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n        if (fixture.expect_expansion_gain && expanded[0] <= baseline[0]) {\n            std::cerr << \"Query expansion did not improve its lexical fixture for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n    }\n    return true;\n}"
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/retrieval.h",
+              "start_line": 1,
+              "end_line": 17,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "#ifndef GITTRACE_RETRIEVAL_H\n#define GITTRACE_RETRIEVAL_H\n\n#include <string>\n#include <string_view>\n#include <vector>\n\nnamespace gittrace::retrieval\n{\nstd::vector<std::string> tokenize(std::string_view text);\n\nstd::vector<double> bm25Scores(std::string_view query,\n                               const std::vector<std::string>& documents,\n                               bool expand_query_terms = false);\n}\n\n#endif"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/retrieval.cpp",
+              "start_line": 147,
+              "end_line": 160,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "        const double df = static_cast<double>(df_it->second);\n        const double idf = std::log(1.0 + (static_cast<double>(count) - df + 0.5) / (df + 0.5));\n        for (std::size_t i = 0; i < count; ++i) {\n            const auto tf_it = frequencies[i].find(term);\n            if (tf_it == frequencies[i].end()) continue;\n            const double tf = static_cast<double>(tf_it->second);\n            const double length_ratio = average_length == 0.0\n                ? 0.0 : static_cast<double>(document_lengths[i]) / average_length;\n            scores[i] += query_weight * idf * (tf * (k1 + 1.0)) /\n                (tf + k1 * (1.0 - b + b * length_ratio));\n        }\n    }\n    return scores;\n}"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "first_relevant_rank": 2
+        },
+        {
+          "question_id": "gt-08",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 346,
+              "end_line": 377,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "    std::stable_sort(lexical_order.begin(), lexical_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n        return lexical_score[lhs] > lexical_score[rhs];\n    });\n    std::fill(lexical_rank.begin(), lexical_rank.end(), 0);\n    for (std::size_t i = 0; i < lexical_order.size(); ++i) lexical_rank[lexical_order[i]] = i + 1;\n\n    if (mode == RetrievalMode::Keyword) {\n        for (std::size_t i = 0; i < count; ++i) {\n            matches[i].retrieval_score = static_cast<float>(lexical_score[i]);\n        }\n    } else if (mode == RetrievalMode::Vector) {\n        for (ChunkMatch& match : matches) match.retrieval_score = match.similarity;\n    } else {\n        constexpr double rrf_constant = 60.0;\n        for (std::size_t i = 0; i < count; ++i) {\n            double fused = 1.0 / (rrf_constant + static_cast<double>(vector_rank[i]));\n            if (lexical_rank[i] != 0) {\n                fused += 1.0 / (rrf_constant + static_cast<double>(lexical_rank[i]));\n            }\n            matches[i].retrieval_score = static_cast<float>(fused);\n        }\n    }\n\n    if (mode == RetrievalMode::Keyword) {\n        matches.erase(std::remove_if(matches.begin(), matches.end(), [](const ChunkMatch& match) {\n            return match.retrieval_score <= 0.0f;\n        }), matches.end());\n    }\n\n    std::stable_sort(matches.begin(), matches.end(), [](const ChunkMatch& lhs, const ChunkMatch& rhs) {\n        return lhs.retrieval_score > rhs.retrieval_score;\n    });"
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 315,
+              "end_line": 345,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "    // Build a small in-memory BM25 ranking over chunk text and paths, then fuse\n    // it with vector ranks. Reciprocal rank fusion avoids comparing raw cosine\n    // scores directly with BM25 scores.\n    const std::size_t count = matches.size();\n    std::vector<std::size_t> vector_rank(count, 0);\n    if (mode != RetrievalMode::Keyword) {\n        std::vector<std::size_t> vector_order(count);\n        std::iota(vector_order.begin(), vector_order.end(), 0);\n        std::stable_sort(vector_order.begin(), vector_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n            return matches[lhs].similarity > matches[rhs].similarity;\n        });\n        for (std::size_t i = 0; i < count; ++i) vector_rank[vector_order[i]] = i + 1;\n    }\n\n    std::vector<std::string> documents;\n    documents.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        documents.push_back(chunks[i].input + \" \" + chunks[i].filepath);\n    }\n    const std::vector<double> lexical_score =\n        gittrace::retrieval::bm25Scores(query, documents, expand_query_terms);\n\n    std::vector<std::size_t> lexical_rank(count, 0);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_rank[i] = i + 1;\n    }\n    std::vector<std::size_t> lexical_order;\n    lexical_order.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_order.push_back(i);\n    }"
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 287,
+              "end_line": 314,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,\n                                        bool use_retrieval_instruction,\n                                        RetrievalMode mode,\n                                        bool expand_query_terms)\n{\n    static constexpr char retrieval_instruction[] =\n        \"Given a question about a software repository, retrieve code snippets that are appropriate responses to the question.\";\n    std::vector<float> query_embedding;\n    if (mode != RetrievalMode::Keyword) {\n        const std::string embedding_input = use_retrieval_instruction\n            ? \"<instruct>\" + std::string(retrieval_instruction) + \"\\n<query>\" + query\n            : query;\n        query_embedding = embed(embedding_input, true, false);\n        if (query_embedding.empty()) return {};\n    }\n    if (k == 0) return {};\n\n    std::vector<ChunkMatch> matches;\n    matches.reserve(chunks.size());\n    for (const Chunk& chunk : chunks) {\n        const float decay = mode == RetrievalMode::Keyword\n            ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));\n        const float raw_cosine_similarity = mode == RetrievalMode::Keyword\n            ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);\n        const float adjusted_similarity = raw_cosine_similarity * decay;\n        matches.push_back({&chunk, raw_cosine_similarity, adjusted_similarity, 0.0f});\n    }"
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 153,
+              "end_line": 185,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,\n               bool use_laya, const std::string& laya_url,\n               bool use_retrieval_instruction, RetrievalMode retrieval_mode,\n               bool expand_query_terms, LayaClient& laya)\n{\n    QueryTimer query_timer;\n    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? \"keyword\"\n        : retrieval_mode == RetrievalMode::Vector ? \"vector\" : \"hybrid\";\n    const std::size_t candidate_k = use_laya\n        ? (top_k >= 16 ? 32 : top_k * 2)\n        : top_k;\n    const std::vector<ChunkMatch> matches = trace.searchChunks(\n        query, candidate_k, use_retrieval_instruction, retrieval_mode,\n        expand_query_terms);\n    if (matches.empty()) {\n        std::cout << \"No matching chunks found.\\n\";\n        return;\n    }\n\n    if (use_laya) {\n        std::vector<LayaMatch> reranked;\n        std::string error;\n        std::cout << \"Reranker assessing \" << matches.size() << \" candidates...\\n\";\n        if (laya.rerank(query, matches, reranked, error)) {\n            std::size_t accepted = 0;\n            for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;\n            std::cout << \"Reranker accepted \" << accepted << '/' << reranked.size()\n                      << \" candidates as relevant.\\n\";\n            if (accepted == 0) {\n                std::cout << \"No chunks passed the relevance filter.\\n\";\n                return;\n            }\n            std::size_t rank = 0;"
+            },
+            {
+              "rank": 5,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 91,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            \"Warning: could not reach the reranker. Showing vector results without reranking.\",\n            false\n        }\n    };\n\n    const std::vector<std::string> distractors = {\n        \"Parse command line arguments, print usage, and initialize the repository scanner.\",\n        \"A generic helper iterates over values and returns the first matching entry.\"\n    };\n    for (const Fixture& fixture : fixtures) {\n        const std::vector<std::string> documents = {fixture.target, distractors[0], distractors[1]};\n        const std::vector<double> baseline =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, false);\n        const std::vector<double> expanded =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, true);\n        if (expanded[0] <= expanded[1] || expanded[0] <= expanded[2]) {\n            std::cerr << \"Keyword fixture failed to rank target first for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n        if (fixture.expect_expansion_gain && expanded[0] <= baseline[0]) {\n            std::cerr << \"Query expansion did not improve its lexical fixture for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n    }\n    return true;\n}"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-09",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 91,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            \"Warning: could not reach the reranker. Showing vector results without reranking.\",\n            false\n        }\n    };\n\n    const std::vector<std::string> distractors = {\n        \"Parse command line arguments, print usage, and initialize the repository scanner.\",\n        \"A generic helper iterates over values and returns the first matching entry.\"\n    };\n    for (const Fixture& fixture : fixtures) {\n        const std::vector<std::string> documents = {fixture.target, distractors[0], distractors[1]};\n        const std::vector<double> baseline =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, false);\n        const std::vector<double> expanded =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, true);\n        if (expanded[0] <= expanded[1] || expanded[0] <= expanded[2]) {\n            std::cerr << \"Keyword fixture failed to rank target first for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n        if (fixture.expect_expansion_gain && expanded[0] <= baseline[0]) {\n            std::cerr << \"Query expansion did not improve its lexical fixture for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n    }\n    return true;\n}"
+            },
+            {
+              "rank": 2,
+              "path": "laya_service.py",
+              "start_line": 205,
+              "end_line": 241,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        logger.exception(\"%s reranking failed\", request.app.state.backend)\n        raise HTTPException(status_code=502, detail=\"Reranking failed\") from exc\n\n    min_rank = {\"direct\": 0, \"related\": 1, \"any\": 2}[body.min_relevance]\n    results = []\n    for candidate, answer in zip(body.candidates, choices):\n        decision = str(answer.get(\"choice\", answer.get(\"relevance\", \"irrelevant\"))).lower()\n        if decision not in DECISION_ORDER:\n            decision = \"irrelevant\"\n        confidence = answer.get(\"answer_confidence\", answer.get(\"confidence\", 0.0))\n        try:\n            confidence = float(confidence)\n        except (TypeError, ValueError):\n            confidence = 0.0\n\n        results.append({\n            \"id\": candidate.id,\n            \"path\": candidate.path,\n            \"commit_sha\": candidate.commit_sha,\n            \"start_line\": candidate.start_line,\n            \"end_line\": candidate.end_line,\n            \"similarity\": candidate.similarity,\n            \"relevance\": decision,\n            \"confidence\": confidence,\n            \"accepted\": DECISION_ORDER[decision] <= min_rank,\n        })\n\n    results.sort(key=lambda item: (\n        DECISION_ORDER[item[\"relevance\"]],\n        -item[\"confidence\"],\n        -(item[\"similarity\"] if item[\"similarity\"] is not None else -1.0),\n    ))\n    return {\n        \"query\": body.query,\n        \"candidate_count\": len(body.candidates),\n        \"accepted_count\": sum(1 for item in results if item[\"accepted\"]),\n        \"results\": results,"
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 85,
+              "end_line": 102,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "void print_usage(const char* program)\n{\n    std::cout << \"Usage: \" << program << \" [options] [repository-path]\\n\"\n              << \"\\nOptions:\\n\"\n              << \"  -r, --repo PATH      Repository to scan (default: current directory)\\n\"\n              << \"      --no-embeddings  Skip model loading and embedding generation\\n\"\n              << \"      --list           Print each unique file version found\\n\"\n              << \"      --top-k N        Number of similar chunks per query (default: 5)\\n\"\n              << \"      --query-format F Embedding format: instructed (default) or raw\\n\"\n              << \"      --retrieval-mode M Search with vector, keyword, or hybrid (default)\\n\"\n              << \"      --query-expansion  Add weighted code-search synonyms (default: off)\\n\"\n              << \"      --query TEXT     Run one query after indexing; may be repeated\\n\"\n              << \"      --profile PATH   Write indexing counts and stage timings as JSON\\n\"\n              << \"      --rebuild-index  Ignore and replace the local cached index\\n\"\n              << \"      --index-status   Show whether the local index matches current inputs\\n\"\n              << \"      --index PATH     Set SQLite index file (default: REPO/.gittrace/index.sqlite)\\n\"\n              << \"      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\\n\"\n              << \"      --no-laya        Show retrieval results without reranking\\n\""
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 186,
+              "end_line": 201,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "            for (const LayaMatch& match : reranked) {\n                if (!match.accepted) continue;\n                print_match(match.match, ++rank, &match);\n                if (rank == top_k) break;\n            }\n            return;\n        }\n        std::cerr << \"Warning: could not reach the reranker at \" << laya_url\n                  << \" (\" << error << \"). Showing \" << mode_name\n                  << \" results without reranking.\\n\";\n    }\n\n    for (std::size_t i = 0; i < std::min(top_k, matches.size()); ++i) {\n        print_match(matches[i], i + 1);\n    }\n}"
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/laya_client.cpp",
+              "start_line": 111,
+              "end_line": 142,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        const json document = json::parse(response);\n        if (!document.contains(\"results\") || !document[\"results\"].is_array()) {\n            error = \"Laya response has no results array\";\n            return false;\n        }\n\n        results.reserve(document[\"results\"].size());\n        for (const json& item : document[\"results\"]) {\n            const std::string id = item.at(\"id\").get<std::string>();\n            const auto candidate = by_id.find(id);\n            if (candidate == by_id.end()) continue;\n\n            LayaMatch match;\n            match.match = candidate->second;\n            match.relevance = item.value(\"relevance\", std::string(\"irrelevant\"));\n            match.confidence = item.value(\"confidence\", 0.0f);\n            match.accepted = item.value(\"accepted\", false);\n            results.push_back(std::move(match));\n        }\n    } catch (const std::exception& exception) {\n        error = std::string(\"could not parse Laya response: \") + exception.what();\n        results.clear();\n        return false;\n    }\n\n    if (results.size() != by_id.size()) {\n        error = \"Laya response did not include every submitted candidate\";\n        results.clear();\n        return false;\n    }\n    return true;\n}"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.25,
+          "first_relevant_rank": 4
+        }
+      ]
+    },
+    "pairwise": {
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.17777777777777778,
+        "recall_at_5": 0.6666666666666666,
+        "mrr": 0.6666666666666666
+      },
+      "questions": [
+        {
+          "question_id": "gt-01",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 287,
+              "end_line": 314,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,\n                                        bool use_retrieval_instruction,\n                                        RetrievalMode mode,\n                                        bool expand_query_terms)\n{\n    static constexpr char retrieval_instruction[] =\n        \"Given a question about a software repository, retrieve code snippets that are appropriate responses to the question.\";\n    std::vector<float> query_embedding;\n    if (mode != RetrievalMode::Keyword) {\n        const std::string embedding_input = use_retrieval_instruction\n            ? \"<instruct>\" + std::string(retrieval_instruction) + \"\\n<query>\" + query\n            : query;\n        query_embedding = embed(embedding_input, true, false);\n        if (query_embedding.empty()) return {};\n    }\n    if (k == 0) return {};\n\n    std::vector<ChunkMatch> matches;\n    matches.reserve(chunks.size());\n    for (const Chunk& chunk : chunks) {\n        const float decay = mode == RetrievalMode::Keyword\n            ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));\n        const float raw_cosine_similarity = mode == RetrievalMode::Keyword\n            ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);\n        const float adjusted_similarity = raw_cosine_similarity * decay;\n        matches.push_back({&chunk, raw_cosine_similarity, adjusted_similarity, 0.0f});\n    }",
+              "original_rank": 5,
+              "pairwise_score": 4.0
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunk.h",
+              "start_line": 46,
+              "end_line": 52,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "struct ChunkMatch\n{\n    const Chunk* chunk;\n    float raw_cosine_similarity = 0.0f;\n    float similarity = 0.0f; // Cosine multiplied by the lineage-depth adjustment.\n    float retrieval_score = 0.0f;\n}",
+              "original_rank": 1,
+              "pairwise_score": 3.0
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 134,
+              "end_line": 151,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "void print_match(const ChunkMatch& match, std::size_t rank,\n                 const LayaMatch* laya_match = nullptr)\n{\n    const Chunk& chunk = *match.chunk;\n    std::cout << '\\n' << rank << \". \" << chunk.filepath\n              << \":\" << chunk.start_line << \"-\" << chunk.end_line\n              << \"  score=\" << std::fixed << std::setprecision(4)\n              << match.retrieval_score\n              << \"  cosine=\" << match.raw_cosine_similarity\n              << \"  lineage-adjusted=\" << match.similarity;\n    if (laya_match) {\n        std::cout << \"  relevance=\" << laya_match->relevance\n                  << \" (confidence=\" << std::setprecision(3) << laya_match->confidence << ')';\n    }\n    std::cout << \"  commit=\" << chunk.commit_sha << '\\n';\n    std::cout << chunk.input;\n    if (chunk.input.empty() || chunk.input.back() != '\\n') std::cout << '\\n';\n}",
+              "original_rank": 3,
+              "pairwise_score": 2.0
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 315,
+              "end_line": 345,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    // Build a small in-memory BM25 ranking over chunk text and paths, then fuse\n    // it with vector ranks. Reciprocal rank fusion avoids comparing raw cosine\n    // scores directly with BM25 scores.\n    const std::size_t count = matches.size();\n    std::vector<std::size_t> vector_rank(count, 0);\n    if (mode != RetrievalMode::Keyword) {\n        std::vector<std::size_t> vector_order(count);\n        std::iota(vector_order.begin(), vector_order.end(), 0);\n        std::stable_sort(vector_order.begin(), vector_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n            return matches[lhs].similarity > matches[rhs].similarity;\n        });\n        for (std::size_t i = 0; i < count; ++i) vector_rank[vector_order[i]] = i + 1;\n    }\n\n    std::vector<std::string> documents;\n    documents.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        documents.push_back(chunks[i].input + \" \" + chunks[i].filepath);\n    }\n    const std::vector<double> lexical_score =\n        gittrace::retrieval::bm25Scores(query, documents, expand_query_terms);\n\n    std::vector<std::size_t> lexical_rank(count, 0);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_rank[i] = i + 1;\n    }\n    std::vector<std::size_t> lexical_order;\n    lexical_order.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_order.push_back(i);\n    }",
+              "original_rank": 2,
+              "pairwise_score": 0.5
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 346,
+              "end_line": 377,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    std::stable_sort(lexical_order.begin(), lexical_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n        return lexical_score[lhs] > lexical_score[rhs];\n    });\n    std::fill(lexical_rank.begin(), lexical_rank.end(), 0);\n    for (std::size_t i = 0; i < lexical_order.size(); ++i) lexical_rank[lexical_order[i]] = i + 1;\n\n    if (mode == RetrievalMode::Keyword) {\n        for (std::size_t i = 0; i < count; ++i) {\n            matches[i].retrieval_score = static_cast<float>(lexical_score[i]);\n        }\n    } else if (mode == RetrievalMode::Vector) {\n        for (ChunkMatch& match : matches) match.retrieval_score = match.similarity;\n    } else {\n        constexpr double rrf_constant = 60.0;\n        for (std::size_t i = 0; i < count; ++i) {\n            double fused = 1.0 / (rrf_constant + static_cast<double>(vector_rank[i]));\n            if (lexical_rank[i] != 0) {\n                fused += 1.0 / (rrf_constant + static_cast<double>(lexical_rank[i]));\n            }\n            matches[i].retrieval_score = static_cast<float>(fused);\n        }\n    }\n\n    if (mode == RetrievalMode::Keyword) {\n        matches.erase(std::remove_if(matches.begin(), matches.end(), [](const ChunkMatch& match) {\n            return match.retrieval_score <= 0.0f;\n        }), matches.end());\n    }\n\n    std::stable_sort(matches.begin(), matches.end(), [](const ChunkMatch& lhs, const ChunkMatch& rhs) {\n        return lhs.retrieval_score > rhs.retrieval_score;\n    });",
+              "original_rank": 4,
+              "pairwise_score": 0.5
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-02",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 243,
+              "end_line": 279,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)\n{\n    if(initialized) return true;\n\n    if((!path || strlen(path) < 1)) \n    {\n        std::cerr << \"No path provided.\\n\";\n        return false;\n    }\n    repo_path = new char[strlen(path) + 1];\n    strcpy(repo_path, path);\n    this->activate_chunkdb = activate_chunkdb;\n\n    git_libgit2_init();\n    error = git_repository_open(&repo, repo_path);\n    if(error < 0)\n    {\n        const git_error* e = git_error_last();\n        std::cerr << \"Error opening repo: \" << repo_path << \"\\n\";\n        return false;\n    }\n    const char* workdir = git_repository_workdir(repo);\n    const std::filesystem::path repository_root = workdir && *workdir\n        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);\n    const std::filesystem::path ignore_path = repository_root / \".gittraceignore\";\n    std::ifstream ignore_file(ignore_path, std::ios::binary);\n    if (ignore_file) {\n        std::string rules((std::istreambuf_iterator<char>(ignore_file)),\n                          std::istreambuf_iterator<char>());\n        if (!rules.empty() && rules.back() != '\\n') rules.push_back('\\n');\n        if (!rules.empty() && git_ignore_add_rule(repo, rules.c_str()) < 0) {\n            const git_error* e = git_error_last();\n            std::cerr << \"Could not load \" << ignore_path << \": \"\n                      << (e ? e->message : \"invalid ignore rule\") << '\\n';\n            return false;\n        }\n    }",
+              "original_rank": 1,
+              "pairwise_score": 4.0
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 37,
+              "end_line": 67,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "std::string ignore_fingerprint(git_repository* repo, const std::filesystem::path& root)\n{\n    std::vector<std::pair<std::string, std::string>> rule_files;\n    std::error_code ec;\n    std::filesystem::recursive_directory_iterator it(\n        root, std::filesystem::directory_options::skip_permission_denied, ec), end;\n    while (!ec && it != end) {\n        const auto path = it->path();\n        const std::string name = path.filename().string();\n        if (it->is_directory(ec)) {\n            if (name == \".git\" || name == \".gittrace\") {\n                it.disable_recursion_pending();\n            } else if (path != root) {\n                std::string relative = std::filesystem::relative(path, root, ec).generic_string();\n                if (!relative.empty()) {\n                    relative.push_back('/');\n                    int ignored = 0;\n                    if (git_ignore_path_is_ignored(&ignored, repo, relative.c_str()) == 0 && ignored)\n                        it.disable_recursion_pending();\n                }\n            }\n        } else if (!ec && name == \".gitignore\") {\n            const auto relative = std::filesystem::relative(path, root, ec).generic_string();\n            if (!ec) rule_files.emplace_back(relative, read_file(path));\n        }\n        it.increment(ec);\n        if (ec) ec.clear();\n    }\n    rule_files.emplace_back(\".gittraceignore\", read_file(root / \".gittraceignore\"));\n\n    const char* gitdir = git_repository_path(repo);",
+              "original_rank": 2,
+              "pairwise_score": 2.5
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    if (gitdir) rule_files.emplace_back(\".git/info/exclude\", read_file(std::filesystem::path(gitdir) / \"info\" / \"exclude\"));\n\n    git_config* config = nullptr;\n    if (git_repository_config(&config, repo) == 0) {\n        const char* configured_excludes = nullptr;\n        if (git_config_get_string(&configured_excludes, config, \"core.excludesfile\") == 0 && configured_excludes) {\n            std::filesystem::path path(configured_excludes);\n            const char* home = std::getenv(\"HOME\");\n            if (path.string().rfind(\"~/\", 0) == 0) {\n                if (home) path = std::filesystem::path(home) / path.string().substr(2);\n            }\n            rule_files.emplace_back(\"core.excludesfile=\" + path.string(), read_file(path));\n            if (!path.is_absolute() && home)\n                rule_files.emplace_back(\"core.excludesfile-home=\" +\n                    (std::filesystem::path(home) / path).string(),\n                    read_file(std::filesystem::path(home) / path));\n        } else {\n            const char* home = std::getenv(\"HOME\");\n            const char* xdg = std::getenv(\"XDG_CONFIG_HOME\");\n            if (xdg && *xdg)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(xdg) / \"git\" / \"ignore\"));\n            else if (home)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(home) / \".config\" / \"git\" / \"ignore\"));\n        }\n        int ignore_case = 0;",
+              "original_rank": 3,
+              "pairwise_score": 2.5
+            },
+            {
+              "rank": 4,
+              "path": ".gitignore",
+              "start_line": 1,
+              "end_line": 10,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "llama.cpp/\nGitTrace/chunkdb/embedder/\nGitTrace/rsc/grammars/\nbuild/\n/build-release/\ndev.log\n.vscode/\n.vgittrace/\n.gittraceignore\n.gittrace/",
+              "original_rank": 4,
+              "pairwise_score": 1.0
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 286,
+              "end_line": 319,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)\n{\n    using Clock = std::chrono::steady_clock;\n    if (!repo) {\n        std::cerr << \"Cannot read commits before initializing GitTrace\\n\";\n        return false;\n    }\n\n    const char* workdir = git_repository_workdir(repo);\n    const std::filesystem::path repository_root = workdir && *workdir\n        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);\n    const std::filesystem::path index_path = index_path_override.empty()\n        ? repository_root / \".gittrace\" / \"index.sqlite\"\n        : std::filesystem::absolute(index_path_override);\n    gittrace::index::WriterLock writer_lock;\n    if (activate_chunkdb && use_index_cache) {\n        std::string lock_error;\n        if (!writer_lock.acquire(index_path.string(), 30000, lock_error)) {\n            std::cerr << \"Could not acquire index writer lock: \" << lock_error << '\\n';\n            return false;\n        }\n    }\n    std::string manifest;\n    std::string config_manifest;\n    if (activate_chunkdb && use_index_cache) {\n        const auto manifest_started = Clock::now();\n        manifest = cache_manifest(repo, repository_root, true);\n        config_manifest = cache_config(manifest);\n        metrics.manifest_ms += std::chrono::duration<double, std::milli>(\n            Clock::now() - manifest_started).count();\n    }\n    bool cached_seed_loaded = false;\n    bool incremental_walk = false;\n    std::string prior_head;",
+              "original_rank": 5,
+              "pairwise_score": 0.0
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-03",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 37,
+              "end_line": 67,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "std::string ignore_fingerprint(git_repository* repo, const std::filesystem::path& root)\n{\n    std::vector<std::pair<std::string, std::string>> rule_files;\n    std::error_code ec;\n    std::filesystem::recursive_directory_iterator it(\n        root, std::filesystem::directory_options::skip_permission_denied, ec), end;\n    while (!ec && it != end) {\n        const auto path = it->path();\n        const std::string name = path.filename().string();\n        if (it->is_directory(ec)) {\n            if (name == \".git\" || name == \".gittrace\") {\n                it.disable_recursion_pending();\n            } else if (path != root) {\n                std::string relative = std::filesystem::relative(path, root, ec).generic_string();\n                if (!relative.empty()) {\n                    relative.push_back('/');\n                    int ignored = 0;\n                    if (git_ignore_path_is_ignored(&ignored, repo, relative.c_str()) == 0 && ignored)\n                        it.disable_recursion_pending();\n                }\n            }\n        } else if (!ec && name == \".gitignore\") {\n            const auto relative = std::filesystem::relative(path, root, ec).generic_string();\n            if (!ec) rule_files.emplace_back(relative, read_file(path));\n        }\n        it.increment(ec);\n        if (ec) ec.clear();\n    }\n    rule_files.emplace_back(\".gittraceignore\", read_file(root / \".gittraceignore\"));\n\n    const char* gitdir = git_repository_path(repo);",
+              "original_rank": 1,
+              "pairwise_score": 3.5
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 243,
+              "end_line": 279,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)\n{\n    if(initialized) return true;\n\n    if((!path || strlen(path) < 1)) \n    {\n        std::cerr << \"No path provided.\\n\";\n        return false;\n    }\n    repo_path = new char[strlen(path) + 1];\n    strcpy(repo_path, path);\n    this->activate_chunkdb = activate_chunkdb;\n\n    git_libgit2_init();\n    error = git_repository_open(&repo, repo_path);\n    if(error < 0)\n    {\n        const git_error* e = git_error_last();\n        std::cerr << \"Error opening repo: \" << repo_path << \"\\n\";\n        return false;\n    }\n    const char* workdir = git_repository_workdir(repo);\n    const std::filesystem::path repository_root = workdir && *workdir\n        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);\n    const std::filesystem::path ignore_path = repository_root / \".gittraceignore\";\n    std::ifstream ignore_file(ignore_path, std::ios::binary);\n    if (ignore_file) {\n        std::string rules((std::istreambuf_iterator<char>(ignore_file)),\n                          std::istreambuf_iterator<char>());\n        if (!rules.empty() && rules.back() != '\\n') rules.push_back('\\n');\n        if (!rules.empty() && git_ignore_add_rule(repo, rules.c_str()) < 0) {\n            const git_error* e = git_error_last();\n            std::cerr << \"Could not load \" << ignore_path << \": \"\n                      << (e ? e->message : \"invalid ignore rule\") << '\\n';\n            return false;\n        }\n    }",
+              "original_rank": 2,
+              "pairwise_score": 3.5
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    if (gitdir) rule_files.emplace_back(\".git/info/exclude\", read_file(std::filesystem::path(gitdir) / \"info\" / \"exclude\"));\n\n    git_config* config = nullptr;\n    if (git_repository_config(&config, repo) == 0) {\n        const char* configured_excludes = nullptr;\n        if (git_config_get_string(&configured_excludes, config, \"core.excludesfile\") == 0 && configured_excludes) {\n            std::filesystem::path path(configured_excludes);\n            const char* home = std::getenv(\"HOME\");\n            if (path.string().rfind(\"~/\", 0) == 0) {\n                if (home) path = std::filesystem::path(home) / path.string().substr(2);\n            }\n            rule_files.emplace_back(\"core.excludesfile=\" + path.string(), read_file(path));\n            if (!path.is_absolute() && home)\n                rule_files.emplace_back(\"core.excludesfile-home=\" +\n                    (std::filesystem::path(home) / path).string(),\n                    read_file(std::filesystem::path(home) / path));\n        } else {\n            const char* home = std::getenv(\"HOME\");\n            const char* xdg = std::getenv(\"XDG_CONFIG_HOME\");\n            if (xdg && *xdg)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(xdg) / \"git\" / \"ignore\"));\n            else if (home)\n                rule_files.emplace_back(\"xdg-ignore\", read_file(std::filesystem::path(home) / \".config\" / \"git\" / \"ignore\"));\n        }\n        int ignore_case = 0;",
+              "original_rank": 3,
+              "pairwise_score": 2.0
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 222,
+              "end_line": 248,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        !writeFile(repo / \".gitignore\", \"gitignored.txt\\n\") ||\n        !writeFile(repo / \".gittraceignore\", \"traceignored.txt\\n\") ||\n        !writeFile(repo / \"gitignored.txt\", \"tracked despite gitignore\\n\") ||\n        !writeFile(repo / \"traceignored.txt\", \"excluded by gittraceignore\\n\") ||\n        !run(prefix + \"add .\") || !run(prefix + \"add -f gitignored.txt\") ||\n        !run(prefix + \"commit -q -m first\") || !run(prefix + \"checkout -q -b feature\") ||\n        !run(prefix + \"checkout -q main\") ||\n        !writeFile(repo / \"alpha.txt\", \"alpha version two\\n\") ||\n        !run(prefix + \"mv beta.txt renamed-beta.txt\") ||\n        !writeFile(repo / \"new-file.txt\", \"new file in second commit\\n\") ||\n        !run(prefix + \"add .\") || !run(prefix + \"commit -q -m second\")) {\n        std::cerr << \"Failed to create test history\\n\";\n        fs::remove_all(root, ec);\n        return 1;\n    }\n    if (!run(prefix + \"checkout -q feature\") ||\n        !writeFile(repo / \"feature-only.txt\", \"reachable through merge\\n\") ||\n        !run(prefix + \"add feature-only.txt\") || !run(prefix + \"commit -q -m feature\") ||\n        !run(prefix + \"checkout -q main\") || !run(prefix + \"merge --no-ff -q feature -m merge\")) {\n        std::cerr << \"Failed to create branch and merge history\\n\";\n        fs::remove_all(root, ec);\n        return 1;\n    }\n\n    GitTrace trace;\n    if (!trace.init(repo.string().c_str(), false)) {\n        std::cerr << \"GitTrace could not open the test repository\\n\";",
+              "original_rank": 4,
+              "pairwise_score": 0.5
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                        if (dot != std::string::npos && dot + 1 < b.filepath.size() &&\n                            (slash == std::string::npos || dot > slash) && dot > (slash == std::string::npos ? 0 : slash + 1)) {\n                            std::string extension = b.filepath.substr(dot + 1);\n                            std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {\n                                return static_cast<char>(std::tolower(c));\n                            });\n                            wcontext->extensions->insert(std::move(extension));\n                        }\n\n                        const std::size_t index = wcontext->res->size();\n                        wcontext->res->push_back(std::move(b));\n                        wcontext->processed_blobs->emplace(std::move(blob_identity), index);\n                    }\n\n                    git_blob_free(blob);\n                }\n\n                return 0;\n            };\n\n            git_tree_walk(tree, GIT_TREEWALK_PRE, tree_recursive, &context);\n            git_tree_free(tree);\n        }\n        git_commit_free(commit);\n    }\n    git_revwalk_free(walker);\n    metrics.history_walk_ms = std::chrono::duration<double, std::milli>(\n        Clock::now() - history_started).count();\n    metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()\n                                                     : cached_states_seen.size()) + seen_blobs.size();",
+              "original_rank": 5,
+              "pairwise_score": 0.5
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-04",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 499,
+              "end_line": 527,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "                }\n\n                // Reuse content but retain every path/commit occurrence.\n                const auto existing = wcontext->processed_blobs->find(blob_identity);\n                if (existing != wcontext->processed_blobs->end()) {\n                    wcontext->res->at(existing->second).occurrences.push_back(std::move(occurrence));\n                    return 0;\n                }\n\n                git_blob* blob = nullptr;\n                if(git_blob_lookup(&blob, wcontext->repo, entry_oid) == 0)\n                {\n                    if(!git_blob_is_binary(blob))\n                    {\n                        Blob b;\n                        b.sha = wcontext->curr_sha;\n                        b.blob_oid = blob_hash;\n                        b.filepath = filepath;\n                        b.time_mod = wcontext->timestamp;\n                        b.author_name = wcontext->a_name;\n                        b.author_email = wcontext->a_email;\n                        b.occurrences.push_back(std::move(occurrence));\n\n                        const unsigned char* content = static_cast<const unsigned char*>(git_blob_rawcontent(blob));\n                        git_object_size_t size = git_blob_rawsize(blob);\n                        b.raw_data.assign(content, content + size);\n\n                        const auto dot = b.filepath.find_last_of('.');\n                        const auto slash = b.filepath.find_last_of(\"/\\\\\");",
+              "original_rank": 1,
+              "pairwise_score": 4.0
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 249,
+              "end_line": 282,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        fs::remove_all(root, ec);\n        return 1;\n    }\n    trace.beginGitTrace();\n\n    std::map<std::string, std::string> expected = {\n        {\"alpha.txt|alpha version one\\n\", \"first\"},\n        {\"alpha.txt|alpha version two\\n\", \"merge\"},\n        {\"beta.txt|beta version one\\n\", \"first\"},\n        {\"renamed-beta.txt|beta version one\\n\", \"merge\"},\n        {\"new-file.txt|new file in second commit\\n\", \"merge\"},\n        {\"feature-only.txt|reachable through merge\\n\", \"merge\"},\n        {\"unchanged.txt|kept across commits\\n\", \"merge\"},\n        {\"duplicate-content.txt|kept across commits\\n\", \"merge\"},\n        {\".gitignore|gitignored.txt\\n\", \"merge\"},\n        {\".gittraceignore|traceignored.txt\\n\", \"merge\"}\n    };\n    if (trace.blobs.size() != expected.size()) {\n        std::cerr << \"Expected \" << expected.size() << \" unique text blobs, got \"\n                  << trace.blobs.size() << '\\n';\n        fs::remove_all(root, ec);\n        return 1;\n    }\n\n    for (const Blob& blob : trace.blobs) {\n        const std::string key = blob.filepath + \"|\" +\n            std::string(blob.raw_data.begin(), blob.raw_data.end());\n        const auto found = expected.find(key);\n        if (found == expected.end()) {\n            std::cerr << \"Unexpected or corrupted blob retrieved: \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        if (blob.blob_oid.empty() || blob.occurrences.empty()) {",
+              "original_rank": 3,
+              "pairwise_score": 3.0
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 509,
+              "end_line": 537,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "             << \" | \" << std::fixed << std::setprecision(1) << chunks_per_second\n             << \" chunks/s | \" << std::setprecision(1) << elapsed_seconds << \" s\";\n        if (progress.complete) line << '\\n';\n        const std::string message = line.str();\n        gittrace_write(saved_stdout_fd, message.data(),\n                       static_cast<unsigned int>(message.size()));\n    });\n    if (!trace.beginGitTrace(!list_blobs, rebuild_index)) {\n        restore_console_output();\n        std::cerr << \"GitTrace could not build or load the index; see dev.log for details.\\n\";\n        return 1;\n    }\n    const GitTraceMetrics& metrics = trace.getMetrics();\n\n    if (list_blobs) {\n        std::cout << \"\\nUnique historical file versions:\\n\";\n        for (const Blob& blob : trace.blobs) print_blob(blob);\n    }\n    std::cout << \"GitTrace finished. Indexed \" << trace.getMetrics().unique_file_versions\n              << \" unique text file state(s).\";\n    if (trace.getMetrics().incremental_update)\n        std::cout << \" Updated from new commits without re-embedding known states.\";\n    if (trace.getMetrics().cache_hit)\n        std::cout << \" Reused \" << trace.getMetrics().chunks_created << \" cached chunks.\";\n    if (!embeddings_enabled) std::cout << \" Embeddings were skipped.\";\n    std::cout << '\\n';\n    restore_console_output();\n    if (embeddings_enabled && !queries.empty()) {\n        run_one_shot_queries(trace, queries, top_k, use_laya, laya_url,",
+              "original_rank": 2,
+              "pairwise_score": 1.0
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 335,
+              "end_line": 368,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            std::cerr << \"Representative commit is absent from occurrences for \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        const std::string revision_command = prefix + \"log -1 --format=%s \" + blob.sha;\n        if (!run(revision_command + \" > \\\"\" + output_path + \"\\\"\")) {\n            std::cerr << \"Could not resolve commit metadata for \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        std::ifstream subject_file(output_path);\n        std::string subject;\n        std::getline(subject_file, subject);\n        if (subject.empty() || blob.author_name != \"GitTrace Test\" ||\n            blob.author_email != \"gittrace-test@example.invalid\" || blob.time_mod <= 0) {\n            std::cerr << \"Incorrect commit metadata for \" << blob.filepath << '\\n';\n            fs::remove_all(root, ec);\n            return 1;\n        }\n        std::cout << \"Retrieved \" << blob.filepath << \" from '\" << subject\n                  << \"' by \" << blob.author_name << \": \"\n                  << std::string(blob.raw_data.begin(), blob.raw_data.end());\n        expected.erase(found);\n    }\n\n    fs::remove_all(root, ec);\n    if (!expected.empty()) {\n        std::cerr << \"Some expected historical blobs were not retrieved\\n\";\n        return 1;\n    }\n    std::cout << \"GitTrace retrieval test passed (\" << trace.blobs.size()\n              << \" unique historical blobs).\\n\";\n    return 0;\n}",
+              "original_rank": 4,
+              "pairwise_score": 1.0
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                        if (dot != std::string::npos && dot + 1 < b.filepath.size() &&\n                            (slash == std::string::npos || dot > slash) && dot > (slash == std::string::npos ? 0 : slash + 1)) {\n                            std::string extension = b.filepath.substr(dot + 1);\n                            std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {\n                                return static_cast<char>(std::tolower(c));\n                            });\n                            wcontext->extensions->insert(std::move(extension));\n                        }\n\n                        const std::size_t index = wcontext->res->size();\n                        wcontext->res->push_back(std::move(b));\n                        wcontext->processed_blobs->emplace(std::move(blob_identity), index);\n                    }\n\n                    git_blob_free(blob);\n                }\n\n                return 0;\n            };\n\n            git_tree_walk(tree, GIT_TREEWALK_PRE, tree_recursive, &context);\n            git_tree_free(tree);\n        }\n        git_commit_free(commit);\n    }\n    git_revwalk_free(walker);\n    metrics.history_walk_ms = std::chrono::duration<double, std::milli>(\n        Clock::now() - history_started).count();\n    metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()\n                                                     : cached_states_seen.size()) + seen_blobs.size();",
+              "original_rank": 5,
+              "pairwise_score": 1.0
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-05",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "Status inspect(const std::string& path, const std::string& manifest)\n{\n    Status status;\n    status.exists = std::filesystem::exists(path);\n    if (!status.exists) { status.detail = \"index file not found\"; return status; }\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        status.detail = database.handle ? sqlite3_errmsg(database.handle) : \"could not open index\";\n        return status;\n    }\n    sqlite3_stmt* statement = nullptr;\n    std::string error;\n    if (!current_schema(database.handle, error)) { status.detail = error; return status; }\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) { status.detail = error; return status; }\n    const int result = sqlite3_step(statement);\n    status.compatible = result == SQLITE_ROW && manifest == column_text(statement, 0);\n    sqlite3_finalize(statement);\n    if (result != SQLITE_ROW) { status.detail = \"index manifest is missing\"; return status; }\n    if (!prepare(database.handle, \"SELECT count(*) FROM chunks\", &statement, error)) {\n        status.detail = error; return status;\n    }\n    if (sqlite3_step(statement) == SQLITE_ROW)\n        status.chunks = static_cast<std::size_t>(sqlite3_column_int64(statement, 0));\n    sqlite3_finalize(statement);\n    status.detail = status.compatible ? \"compatible with current repository and index settings\"",
+              "original_rank": 3,
+              "pairwise_score": 3.5
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool load(const std::string& path, const std::string& manifest,\n          std::vector<Chunk>& chunks, std::string& error,\n          bool allow_head_change, std::string* stored_manifest)\n{\n    if (!std::filesystem::exists(path)) return false;\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        error = database.handle ? sqlite3_errmsg(database.handle) : \"could not open SQLite index\";\n        return false;\n    }\n    if (!current_schema(database.handle, error)) return false;\n    sqlite3_stmt* statement = nullptr;\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) return false;\n    const int manifest_result = sqlite3_step(statement);\n    const std::string stored = manifest_result == SQLITE_ROW ? column_text(statement, 0) : \"\";\n    if (stored_manifest && manifest_result == SQLITE_ROW) *stored_manifest = stored;\n    const bool compatible = manifest_result == SQLITE_ROW &&\n        (manifest == stored || (allow_head_change &&\n         stored.compare(0, manifest.size(), manifest) == 0 &&\n         stored.size() > manifest.size() && stored[manifest.size()] == ';'));\n    sqlite3_finalize(statement);\n    if (!compatible) {\n        error = manifest_result == SQLITE_ROW ? \"index configuration fingerprint changed\" :\n                                                \"index manifest is missing\";\n        return false;\n    }",
+              "original_rank": 5,
+              "pairwise_score": 3.5
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 35,
+              "end_line": 47,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool current_schema(sqlite3* db, std::string& error)\n{\n    sqlite3_stmt* statement = nullptr;\n    if (!prepare(db, \"PRAGMA user_version\", &statement, error)) return false;\n    const int result = sqlite3_step(statement);\n    const int version = result == SQLITE_ROW ? sqlite3_column_int(statement, 0) : -1;\n    sqlite3_finalize(statement);\n    if (version != 1) {\n        error = \"unsupported SQLite index schema version \" + std::to_string(version);\n        return false;\n    }\n    return true;\n}",
+              "original_rank": 4,
+              "pairwise_score": 2.0
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 157,
+              "end_line": 181,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                               &stored_manifest) ||\n        stored_manifest != \"config-v1;head=old-head\") {\n        std::cerr << \"SQLite index did not accept a compatible prior HEAD for refresh\\n\";\n        return false;\n    }\n    loaded.clear();\n    if (gittrace::index::load(path.string(), \"different-config\", loaded, error, true)) {\n        std::cerr << \"SQLite index accepted incompatible settings for incremental refresh\\n\";\n        return false;\n    }\n    if (gittrace::index::load(path.string(), \"different-manifest\", loaded, error)) {\n        std::cerr << \"SQLite index accepted a stale manifest\\n\";\n        return false;\n    }\n    {\n        std::ofstream corrupt(path, std::ios::binary | std::ios::trunc);\n        corrupt << \"not a SQLite database\";\n    }\n    if (!gittrace::index::save(path.string(), \"recovered-manifest\", source, error) ||\n        !gittrace::index::load(path.string(), \"recovered-manifest\", loaded, error)) {\n        std::cerr << \"Atomic index replacement did not recover a corrupt database: \" << error << '\\n';\n        return false;\n    }\n    return true;\n}",
+              "original_rank": 1,
+              "pairwise_score": 0.5
+            },
+            {
+              "rank": 5,
+              "path": "test.cpp",
+              "start_line": 128,
+              "end_line": 156,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    source.push_back(chunk);\n\n    std::string error;\n    if (!gittrace::index::save(path.string(), \"config-v1;head=old-head\", source, error)) {\n        std::cerr << \"Could not save SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    const auto status = gittrace::index::inspect(path.string(), \"config-v1;head=old-head\");\n    const auto stale_status = gittrace::index::inspect(path.string(), \"different-manifest\");\n    if (!status.exists || !status.compatible || status.chunks != 1 || stale_status.compatible) {\n        std::cerr << \"SQLite index status did not report compatibility correctly\\n\";\n        return false;\n    }\n    std::vector<Chunk> loaded;\n    if (!gittrace::index::load(path.string(), \"config-v1;head=old-head\", loaded, error)) {\n        std::cerr << \"Could not load SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    if (loaded.size() != 1 || loaded[0].id != 7 || loaded[0].embedding != chunk.embedding ||\n        loaded[0].input != chunk.input || loaded[0].filepath != chunk.filepath ||\n        loaded[0].occurrences.size() != 1 ||\n        loaded[0].occurrences[0].tree_sha != occurrence.tree_sha ||\n        loaded[0].occurrences[0].blob_oid != occurrence.blob_oid) {\n        std::cerr << \"SQLite index round trip changed chunk or occurrence data\\n\";\n        return false;\n    }\n    loaded.clear();\n    std::string stored_manifest;\n    if (!gittrace::index::load(path.string(), \"config-v1\", loaded, error, true,",
+              "original_rank": 2,
+              "pairwise_score": 0.5
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-06",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool load(const std::string& path, const std::string& manifest,\n          std::vector<Chunk>& chunks, std::string& error,\n          bool allow_head_change, std::string* stored_manifest)\n{\n    if (!std::filesystem::exists(path)) return false;\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        error = database.handle ? sqlite3_errmsg(database.handle) : \"could not open SQLite index\";\n        return false;\n    }\n    if (!current_schema(database.handle, error)) return false;\n    sqlite3_stmt* statement = nullptr;\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) return false;\n    const int manifest_result = sqlite3_step(statement);\n    const std::string stored = manifest_result == SQLITE_ROW ? column_text(statement, 0) : \"\";\n    if (stored_manifest && manifest_result == SQLITE_ROW) *stored_manifest = stored;\n    const bool compatible = manifest_result == SQLITE_ROW &&\n        (manifest == stored || (allow_head_change &&\n         stored.compare(0, manifest.size(), manifest) == 0 &&\n         stored.size() > manifest.size() && stored[manifest.size()] == ';'));\n    sqlite3_finalize(statement);\n    if (!compatible) {\n        error = manifest_result == SQLITE_ROW ? \"index configuration fingerprint changed\" :\n                                                \"index manifest is missing\";\n        return false;\n    }",
+              "original_rank": 5,
+              "pairwise_score": 3.0
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 157,
+              "end_line": 181,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "                               &stored_manifest) ||\n        stored_manifest != \"config-v1;head=old-head\") {\n        std::cerr << \"SQLite index did not accept a compatible prior HEAD for refresh\\n\";\n        return false;\n    }\n    loaded.clear();\n    if (gittrace::index::load(path.string(), \"different-config\", loaded, error, true)) {\n        std::cerr << \"SQLite index accepted incompatible settings for incremental refresh\\n\";\n        return false;\n    }\n    if (gittrace::index::load(path.string(), \"different-manifest\", loaded, error)) {\n        std::cerr << \"SQLite index accepted a stale manifest\\n\";\n        return false;\n    }\n    {\n        std::ofstream corrupt(path, std::ios::binary | std::ios::trunc);\n        corrupt << \"not a SQLite database\";\n    }\n    if (!gittrace::index::save(path.string(), \"recovered-manifest\", source, error) ||\n        !gittrace::index::load(path.string(), \"recovered-manifest\", loaded, error)) {\n        std::cerr << \"Atomic index replacement did not recover a corrupt database: \" << error << '\\n';\n        return false;\n    }\n    return true;\n}",
+              "original_rank": 1,
+              "pairwise_score": 2.5
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 91,
+              "end_line": 111,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "bool WriterLock::acquire(const std::string& index_path, int timeout_ms, std::string& error)\n{\n    const std::filesystem::path lock_path = index_path + \".writer-lock.sqlite\";\n    std::error_code ec;\n    if (!lock_path.parent_path().empty())\n        std::filesystem::create_directories(lock_path.parent_path(), ec);\n    if (ec) { error = ec.message(); return false; }\n    if (sqlite3_open_v2(lock_path.string().c_str(), &handle_,\n                        SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE, nullptr) != SQLITE_OK) {\n        error = handle_ ? sqlite3_errmsg(handle_) : \"could not open writer lock\";\n        if (handle_) { sqlite3_close(handle_); handle_ = nullptr; }\n        return false;\n    }\n    sqlite3_busy_timeout(handle_, timeout_ms);\n    if (!exec(handle_, \"BEGIN IMMEDIATE\", error)) {\n        sqlite3_close(handle_);\n        handle_ = nullptr;\n        return false;\n    }\n    return true;\n}",
+              "original_rank": 4,
+              "pairwise_score": 2.5
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 128,
+              "end_line": 156,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    source.push_back(chunk);\n\n    std::string error;\n    if (!gittrace::index::save(path.string(), \"config-v1;head=old-head\", source, error)) {\n        std::cerr << \"Could not save SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    const auto status = gittrace::index::inspect(path.string(), \"config-v1;head=old-head\");\n    const auto stale_status = gittrace::index::inspect(path.string(), \"different-manifest\");\n    if (!status.exists || !status.compatible || status.chunks != 1 || stale_status.compatible) {\n        std::cerr << \"SQLite index status did not report compatibility correctly\\n\";\n        return false;\n    }\n    std::vector<Chunk> loaded;\n    if (!gittrace::index::load(path.string(), \"config-v1;head=old-head\", loaded, error)) {\n        std::cerr << \"Could not load SQLite index fixture: \" << error << '\\n';\n        return false;\n    }\n    if (loaded.size() != 1 || loaded[0].id != 7 || loaded[0].embedding != chunk.embedding ||\n        loaded[0].input != chunk.input || loaded[0].filepath != chunk.filepath ||\n        loaded[0].occurrences.size() != 1 ||\n        loaded[0].occurrences[0].tree_sha != occurrence.tree_sha ||\n        loaded[0].occurrences[0].blob_oid != occurrence.blob_oid) {\n        std::cerr << \"SQLite index round trip changed chunk or occurrence data\\n\";\n        return false;\n    }\n    loaded.clear();\n    std::string stored_manifest;\n    if (!gittrace::index::load(path.string(), \"config-v1\", loaded, error, true,",
+              "original_rank": 2,
+              "pairwise_score": 1.0
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "Status inspect(const std::string& path, const std::string& manifest)\n{\n    Status status;\n    status.exists = std::filesystem::exists(path);\n    if (!status.exists) { status.detail = \"index file not found\"; return status; }\n    Database database;\n    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {\n        status.detail = database.handle ? sqlite3_errmsg(database.handle) : \"could not open index\";\n        return status;\n    }\n    sqlite3_stmt* statement = nullptr;\n    std::string error;\n    if (!current_schema(database.handle, error)) { status.detail = error; return status; }\n    if (!prepare(database.handle, \"SELECT value FROM manifest WHERE key='fingerprint'\",\n                 &statement, error)) { status.detail = error; return status; }\n    const int result = sqlite3_step(statement);\n    status.compatible = result == SQLITE_ROW && manifest == column_text(statement, 0);\n    sqlite3_finalize(statement);\n    if (result != SQLITE_ROW) { status.detail = \"index manifest is missing\"; return status; }\n    if (!prepare(database.handle, \"SELECT count(*) FROM chunks\", &statement, error)) {\n        status.detail = error; return status;\n    }\n    if (sqlite3_step(statement) == SQLITE_ROW)\n        status.chunks = static_cast<std::size_t>(sqlite3_column_int64(statement, 0));\n    sqlite3_finalize(statement);\n    status.detail = status.compatible ? \"compatible with current repository and index settings\"",
+              "original_rank": 3,
+              "pairwise_score": 1.0
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-07",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/retrieval.cpp",
+              "start_line": 147,
+              "end_line": 160,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "        const double df = static_cast<double>(df_it->second);\n        const double idf = std::log(1.0 + (static_cast<double>(count) - df + 0.5) / (df + 0.5));\n        for (std::size_t i = 0; i < count; ++i) {\n            const auto tf_it = frequencies[i].find(term);\n            if (tf_it == frequencies[i].end()) continue;\n            const double tf = static_cast<double>(tf_it->second);\n            const double length_ratio = average_length == 0.0\n                ? 0.0 : static_cast<double>(document_lengths[i]) / average_length;\n            scores[i] += query_weight * idf * (tf * (k1 + 1.0)) /\n                (tf + k1 * (1.0 - b + b * length_ratio));\n        }\n    }\n    return scores;\n}",
+              "original_rank": 5,
+              "pairwise_score": 4.0
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/retrieval.cpp",
+              "start_line": 116,
+              "end_line": 146,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "std::vector<double> bm25Scores(std::string_view query,\n                               const std::vector<std::string>& documents,\n                               bool expand_query_terms)\n{\n    const std::size_t count = documents.size();\n    std::vector<double> scores(count, 0.0);\n    if (count == 0) return scores;\n\n    const auto query_terms = weightedQueryTerms(query, expand_query_terms);\n    std::vector<std::unordered_map<std::string, std::size_t>> frequencies(count);\n    std::vector<std::size_t> document_lengths(count, 0);\n    std::unordered_map<std::string, std::size_t> document_frequency;\n    std::size_t total_length = 0;\n    for (std::size_t i = 0; i < count; ++i) {\n        for (const std::string& term : tokenize(documents[i])) ++frequencies[i][term];\n        document_lengths[i] = std::accumulate(\n            frequencies[i].begin(), frequencies[i].end(), std::size_t{0},\n            [](std::size_t length, const auto& item) { return length + item.second; });\n        total_length += document_lengths[i];\n        for (const auto& [term, frequency] : frequencies[i]) {\n            (void) frequency;\n            ++document_frequency[term];\n        }\n    }\n\n    const double average_length = static_cast<double>(total_length) / count;\n    constexpr double k1 = 1.2;\n    constexpr double b = 0.75;\n    for (const auto& [term, query_weight] : query_terms) {\n        const auto df_it = document_frequency.find(term);\n        if (df_it == document_frequency.end()) continue;",
+              "original_rank": 2,
+              "pairwise_score": 2.5
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/retrieval.h",
+              "start_line": 1,
+              "end_line": 17,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "#ifndef GITTRACE_RETRIEVAL_H\n#define GITTRACE_RETRIEVAL_H\n\n#include <string>\n#include <string_view>\n#include <vector>\n\nnamespace gittrace::retrieval\n{\nstd::vector<std::string> tokenize(std::string_view text);\n\nstd::vector<double> bm25Scores(std::string_view query,\n                               const std::vector<std::string>& documents,\n                               bool expand_query_terms = false);\n}\n\n#endif",
+              "original_rank": 4,
+              "pairwise_score": 2.0
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 315,
+              "end_line": 345,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "    // Build a small in-memory BM25 ranking over chunk text and paths, then fuse\n    // it with vector ranks. Reciprocal rank fusion avoids comparing raw cosine\n    // scores directly with BM25 scores.\n    const std::size_t count = matches.size();\n    std::vector<std::size_t> vector_rank(count, 0);\n    if (mode != RetrievalMode::Keyword) {\n        std::vector<std::size_t> vector_order(count);\n        std::iota(vector_order.begin(), vector_order.end(), 0);\n        std::stable_sort(vector_order.begin(), vector_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n            return matches[lhs].similarity > matches[rhs].similarity;\n        });\n        for (std::size_t i = 0; i < count; ++i) vector_rank[vector_order[i]] = i + 1;\n    }\n\n    std::vector<std::string> documents;\n    documents.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        documents.push_back(chunks[i].input + \" \" + chunks[i].filepath);\n    }\n    const std::vector<double> lexical_score =\n        gittrace::retrieval::bm25Scores(query, documents, expand_query_terms);\n\n    std::vector<std::size_t> lexical_rank(count, 0);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_rank[i] = i + 1;\n    }\n    std::vector<std::size_t> lexical_order;\n    lexical_order.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_order.push_back(i);\n    }",
+              "original_rank": 1,
+              "pairwise_score": 1.5
+            },
+            {
+              "rank": 5,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 91,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            \"Warning: could not reach the reranker. Showing vector results without reranking.\",\n            false\n        }\n    };\n\n    const std::vector<std::string> distractors = {\n        \"Parse command line arguments, print usage, and initialize the repository scanner.\",\n        \"A generic helper iterates over values and returns the first matching entry.\"\n    };\n    for (const Fixture& fixture : fixtures) {\n        const std::vector<std::string> documents = {fixture.target, distractors[0], distractors[1]};\n        const std::vector<double> baseline =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, false);\n        const std::vector<double> expanded =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, true);\n        if (expanded[0] <= expanded[1] || expanded[0] <= expanded[2]) {\n            std::cerr << \"Keyword fixture failed to rank target first for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n        if (fixture.expect_expansion_gain && expanded[0] <= baseline[0]) {\n            std::cerr << \"Query expansion did not improve its lexical fixture for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n    }\n    return true;\n}",
+              "original_rank": 3,
+              "pairwise_score": 0.0
+            }
+          ],
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-08",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 346,
+              "end_line": 377,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "    std::stable_sort(lexical_order.begin(), lexical_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n        return lexical_score[lhs] > lexical_score[rhs];\n    });\n    std::fill(lexical_rank.begin(), lexical_rank.end(), 0);\n    for (std::size_t i = 0; i < lexical_order.size(); ++i) lexical_rank[lexical_order[i]] = i + 1;\n\n    if (mode == RetrievalMode::Keyword) {\n        for (std::size_t i = 0; i < count; ++i) {\n            matches[i].retrieval_score = static_cast<float>(lexical_score[i]);\n        }\n    } else if (mode == RetrievalMode::Vector) {\n        for (ChunkMatch& match : matches) match.retrieval_score = match.similarity;\n    } else {\n        constexpr double rrf_constant = 60.0;\n        for (std::size_t i = 0; i < count; ++i) {\n            double fused = 1.0 / (rrf_constant + static_cast<double>(vector_rank[i]));\n            if (lexical_rank[i] != 0) {\n                fused += 1.0 / (rrf_constant + static_cast<double>(lexical_rank[i]));\n            }\n            matches[i].retrieval_score = static_cast<float>(fused);\n        }\n    }\n\n    if (mode == RetrievalMode::Keyword) {\n        matches.erase(std::remove_if(matches.begin(), matches.end(), [](const ChunkMatch& match) {\n            return match.retrieval_score <= 0.0f;\n        }), matches.end());\n    }\n\n    std::stable_sort(matches.begin(), matches.end(), [](const ChunkMatch& lhs, const ChunkMatch& rhs) {\n        return lhs.retrieval_score > rhs.retrieval_score;\n    });",
+              "original_rank": 1,
+              "pairwise_score": 4.0
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 315,
+              "end_line": 345,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "    // Build a small in-memory BM25 ranking over chunk text and paths, then fuse\n    // it with vector ranks. Reciprocal rank fusion avoids comparing raw cosine\n    // scores directly with BM25 scores.\n    const std::size_t count = matches.size();\n    std::vector<std::size_t> vector_rank(count, 0);\n    if (mode != RetrievalMode::Keyword) {\n        std::vector<std::size_t> vector_order(count);\n        std::iota(vector_order.begin(), vector_order.end(), 0);\n        std::stable_sort(vector_order.begin(), vector_order.end(), [&](std::size_t lhs, std::size_t rhs) {\n            return matches[lhs].similarity > matches[rhs].similarity;\n        });\n        for (std::size_t i = 0; i < count; ++i) vector_rank[vector_order[i]] = i + 1;\n    }\n\n    std::vector<std::string> documents;\n    documents.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        documents.push_back(chunks[i].input + \" \" + chunks[i].filepath);\n    }\n    const std::vector<double> lexical_score =\n        gittrace::retrieval::bm25Scores(query, documents, expand_query_terms);\n\n    std::vector<std::size_t> lexical_rank(count, 0);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_rank[i] = i + 1;\n    }\n    std::vector<std::size_t> lexical_order;\n    lexical_order.reserve(count);\n    for (std::size_t i = 0; i < count; ++i) {\n        if (lexical_score[i] > 0.0) lexical_order.push_back(i);\n    }",
+              "original_rank": 2,
+              "pairwise_score": 3.0
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 287,
+              "end_line": 314,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,\n                                        bool use_retrieval_instruction,\n                                        RetrievalMode mode,\n                                        bool expand_query_terms)\n{\n    static constexpr char retrieval_instruction[] =\n        \"Given a question about a software repository, retrieve code snippets that are appropriate responses to the question.\";\n    std::vector<float> query_embedding;\n    if (mode != RetrievalMode::Keyword) {\n        const std::string embedding_input = use_retrieval_instruction\n            ? \"<instruct>\" + std::string(retrieval_instruction) + \"\\n<query>\" + query\n            : query;\n        query_embedding = embed(embedding_input, true, false);\n        if (query_embedding.empty()) return {};\n    }\n    if (k == 0) return {};\n\n    std::vector<ChunkMatch> matches;\n    matches.reserve(chunks.size());\n    for (const Chunk& chunk : chunks) {\n        const float decay = mode == RetrievalMode::Keyword\n            ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));\n        const float raw_cosine_similarity = mode == RetrievalMode::Keyword\n            ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);\n        const float adjusted_similarity = raw_cosine_similarity * decay;\n        matches.push_back({&chunk, raw_cosine_similarity, adjusted_similarity, 0.0f});\n    }",
+              "original_rank": 3,
+              "pairwise_score": 1.5
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 153,
+              "end_line": 185,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,\n               bool use_laya, const std::string& laya_url,\n               bool use_retrieval_instruction, RetrievalMode retrieval_mode,\n               bool expand_query_terms, LayaClient& laya)\n{\n    QueryTimer query_timer;\n    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? \"keyword\"\n        : retrieval_mode == RetrievalMode::Vector ? \"vector\" : \"hybrid\";\n    const std::size_t candidate_k = use_laya\n        ? (top_k >= 16 ? 32 : top_k * 2)\n        : top_k;\n    const std::vector<ChunkMatch> matches = trace.searchChunks(\n        query, candidate_k, use_retrieval_instruction, retrieval_mode,\n        expand_query_terms);\n    if (matches.empty()) {\n        std::cout << \"No matching chunks found.\\n\";\n        return;\n    }\n\n    if (use_laya) {\n        std::vector<LayaMatch> reranked;\n        std::string error;\n        std::cout << \"Reranker assessing \" << matches.size() << \" candidates...\\n\";\n        if (laya.rerank(query, matches, reranked, error)) {\n            std::size_t accepted = 0;\n            for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;\n            std::cout << \"Reranker accepted \" << accepted << '/' << reranked.size()\n                      << \" candidates as relevant.\\n\";\n            if (accepted == 0) {\n                std::cout << \"No chunks passed the relevance filter.\\n\";\n                return;\n            }\n            std::size_t rank = 0;",
+              "original_rank": 4,
+              "pairwise_score": 1.5
+            },
+            {
+              "rank": 5,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 91,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            \"Warning: could not reach the reranker. Showing vector results without reranking.\",\n            false\n        }\n    };\n\n    const std::vector<std::string> distractors = {\n        \"Parse command line arguments, print usage, and initialize the repository scanner.\",\n        \"A generic helper iterates over values and returns the first matching entry.\"\n    };\n    for (const Fixture& fixture : fixtures) {\n        const std::vector<std::string> documents = {fixture.target, distractors[0], distractors[1]};\n        const std::vector<double> baseline =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, false);\n        const std::vector<double> expanded =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, true);\n        if (expanded[0] <= expanded[1] || expanded[0] <= expanded[2]) {\n            std::cerr << \"Keyword fixture failed to rank target first for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n        if (fixture.expect_expansion_gain && expanded[0] <= baseline[0]) {\n            std::cerr << \"Query expansion did not improve its lexical fixture for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n    }\n    return true;\n}",
+              "original_rank": 5,
+              "pairwise_score": 0.0
+            }
+          ],
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "question_id": "gt-09",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 186,
+              "end_line": 201,
+              "commit": "WORKTREE",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ],
+              "code": "            for (const LayaMatch& match : reranked) {\n                if (!match.accepted) continue;\n                print_match(match.match, ++rank, &match);\n                if (rank == top_k) break;\n            }\n            return;\n        }\n        std::cerr << \"Warning: could not reach the reranker at \" << laya_url\n                  << \" (\" << error << \"). Showing \" << mode_name\n                  << \" results without reranking.\\n\";\n    }\n\n    for (std::size_t i = 0; i < std::min(top_k, matches.size()); ++i) {\n        print_match(matches[i], i + 1);\n    }\n}",
+              "original_rank": 4,
+              "pairwise_score": 4.0
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 91,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "            \"Warning: could not reach the reranker. Showing vector results without reranking.\",\n            false\n        }\n    };\n\n    const std::vector<std::string> distractors = {\n        \"Parse command line arguments, print usage, and initialize the repository scanner.\",\n        \"A generic helper iterates over values and returns the first matching entry.\"\n    };\n    for (const Fixture& fixture : fixtures) {\n        const std::vector<std::string> documents = {fixture.target, distractors[0], distractors[1]};\n        const std::vector<double> baseline =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, false);\n        const std::vector<double> expanded =\n            gittrace::retrieval::bm25Scores(fixture.query, documents, true);\n        if (expanded[0] <= expanded[1] || expanded[0] <= expanded[2]) {\n            std::cerr << \"Keyword fixture failed to rank target first for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n        if (fixture.expect_expansion_gain && expanded[0] <= baseline[0]) {\n            std::cerr << \"Query expansion did not improve its lexical fixture for query: \"\n                      << fixture.query << '\\n';\n            return false;\n        }\n    }\n    return true;\n}",
+              "original_rank": 1,
+              "pairwise_score": 2.5
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 85,
+              "end_line": 102,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "void print_usage(const char* program)\n{\n    std::cout << \"Usage: \" << program << \" [options] [repository-path]\\n\"\n              << \"\\nOptions:\\n\"\n              << \"  -r, --repo PATH      Repository to scan (default: current directory)\\n\"\n              << \"      --no-embeddings  Skip model loading and embedding generation\\n\"\n              << \"      --list           Print each unique file version found\\n\"\n              << \"      --top-k N        Number of similar chunks per query (default: 5)\\n\"\n              << \"      --query-format F Embedding format: instructed (default) or raw\\n\"\n              << \"      --retrieval-mode M Search with vector, keyword, or hybrid (default)\\n\"\n              << \"      --query-expansion  Add weighted code-search synonyms (default: off)\\n\"\n              << \"      --query TEXT     Run one query after indexing; may be repeated\\n\"\n              << \"      --profile PATH   Write indexing counts and stage timings as JSON\\n\"\n              << \"      --rebuild-index  Ignore and replace the local cached index\\n\"\n              << \"      --index-status   Show whether the local index matches current inputs\\n\"\n              << \"      --index PATH     Set SQLite index file (default: REPO/.gittrace/index.sqlite)\\n\"\n              << \"      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\\n\"\n              << \"      --no-laya        Show retrieval results without reranking\\n\"",
+              "original_rank": 3,
+              "pairwise_score": 2.0
+            },
+            {
+              "rank": 4,
+              "path": "laya_service.py",
+              "start_line": 205,
+              "end_line": 241,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        logger.exception(\"%s reranking failed\", request.app.state.backend)\n        raise HTTPException(status_code=502, detail=\"Reranking failed\") from exc\n\n    min_rank = {\"direct\": 0, \"related\": 1, \"any\": 2}[body.min_relevance]\n    results = []\n    for candidate, answer in zip(body.candidates, choices):\n        decision = str(answer.get(\"choice\", answer.get(\"relevance\", \"irrelevant\"))).lower()\n        if decision not in DECISION_ORDER:\n            decision = \"irrelevant\"\n        confidence = answer.get(\"answer_confidence\", answer.get(\"confidence\", 0.0))\n        try:\n            confidence = float(confidence)\n        except (TypeError, ValueError):\n            confidence = 0.0\n\n        results.append({\n            \"id\": candidate.id,\n            \"path\": candidate.path,\n            \"commit_sha\": candidate.commit_sha,\n            \"start_line\": candidate.start_line,\n            \"end_line\": candidate.end_line,\n            \"similarity\": candidate.similarity,\n            \"relevance\": decision,\n            \"confidence\": confidence,\n            \"accepted\": DECISION_ORDER[decision] <= min_rank,\n        })\n\n    results.sort(key=lambda item: (\n        DECISION_ORDER[item[\"relevance\"]],\n        -item[\"confidence\"],\n        -(item[\"similarity\"] if item[\"similarity\"] is not None else -1.0),\n    ))\n    return {\n        \"query\": body.query,\n        \"candidate_count\": len(body.candidates),\n        \"accepted_count\": sum(1 for item in results if item[\"accepted\"]),\n        \"results\": results,",
+              "original_rank": 2,
+              "pairwise_score": 1.0
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/laya_client.cpp",
+              "start_line": 111,
+              "end_line": 142,
+              "commit": "WORKTREE",
+              "relevant": false,
+              "matched_qrels": [],
+              "code": "        const json document = json::parse(response);\n        if (!document.contains(\"results\") || !document[\"results\"].is_array()) {\n            error = \"Laya response has no results array\";\n            return false;\n        }\n\n        results.reserve(document[\"results\"].size());\n        for (const json& item : document[\"results\"]) {\n            const std::string id = item.at(\"id\").get<std::string>();\n            const auto candidate = by_id.find(id);\n            if (candidate == by_id.end()) continue;\n\n            LayaMatch match;\n            match.match = candidate->second;\n            match.relevance = item.value(\"relevance\", std::string(\"irrelevant\"));\n            match.confidence = item.value(\"confidence\", 0.0f);\n            match.accepted = item.value(\"accepted\", false);\n            results.push_back(std::move(match));\n        }\n    } catch (const std::exception& exception) {\n        error = std::string(\"could not parse Laya response: \") + exception.what();\n        results.clear();\n        return false;\n    }\n\n    if (results.size() != by_id.size()) {\n        error = \"Laya response did not include every submitted candidate\";\n        results.clear();\n        return false;\n    }\n    return true;\n}",
+              "original_rank": 5,
+              "pairwise_score": 0.5
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "first_relevant_rank": 1
+        }
+      ]
+    }
+  }
+}

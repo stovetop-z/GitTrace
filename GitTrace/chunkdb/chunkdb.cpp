@@ -117,12 +117,7 @@ std::vector<llama_token> ChunkDB::tokenize(const std::string& input, bool add_sp
     return tokens;
 }
 
-std::vector<float> ChunkDB::embed(const std::string& input, bool add_special, bool store,
-                                  const std::string& commit_sha, const std::string& filepath,
-                                  uint32_t start_line, uint32_t end_line, int64_t commit_time,
-                                  const std::string& syntax_type, uint32_t lineage_depth,
-                                  uint32_t syntax_ordinal,
-                                  const std::vector<GitOccurrence>& occurrences)
+std::vector<float> ChunkDB::embed(const std::string& input, bool add_special)
 {
     if ((ctx == nullptr || model == nullptr || vcb == nullptr) && !init()) return {};
     if(ctx == nullptr || model == nullptr || vcb == nullptr)
@@ -161,13 +156,7 @@ std::vector<float> ChunkDB::embed(const std::string& input, bool add_special, bo
     }
 
     const int32_t dimension = llama_model_n_embd(model);
-    std::vector<float> embedding(values, values + dimension);
-    if(store)
-    {
-        chunkify(embedding, input, commit_sha, filepath, start_line, end_line,
-                 commit_time, syntax_type, lineage_depth, syntax_ordinal, occurrences);
-    }
-    return embedding;
+    return std::vector<float>(values, values + dimension);
 }
 
 ChunkBatchResult ChunkDB::embedBatch(const std::vector<ChunkEmbeddingInput>& inputs)
@@ -177,11 +166,14 @@ ChunkBatchResult ChunkDB::embedBatch(const std::vector<ChunkEmbeddingInput>& inp
     if ((ctx == nullptr || model == nullptr || vcb == nullptr) && !init()) return result;
     auto embed_individually = [&](const ChunkEmbeddingInput& input) {
         ++result.model_calls;
-        const auto embedding = embed(input.input, true, true, input.commit_sha,
-            input.filepath, input.start_line, input.end_line, input.commit_time,
-            input.syntax_type, input.lineage_depth, input.syntax_ordinal,
-            input.occurrences);
-        if (!embedding.empty()) ++result.embedded_chunks;
+        const auto embedding = embed(input.input);
+        if (!embedding.empty()) {
+            chunkify(embedding, input.input, input.commit_sha, input.filepath,
+                     input.start_line, input.end_line, input.commit_time,
+                     input.syntax_type, input.lineage_depth, input.syntax_ordinal,
+                     input.occurrences);
+            ++result.embedded_chunks;
+        }
         else ++result.failed_chunks;
     };
 
@@ -331,7 +323,7 @@ void ChunkDB::inferLineages()
     }
 }
 
-void ChunkDB::alignHistoricalChunks()
+void ChunkDB::alignHistoricalChunks(bool infer_history)
 {
     for (Chunk& chunk : chunks) {
         std::stable_sort(chunk.occurrences.begin(), chunk.occurrences.end(),
@@ -345,7 +337,7 @@ void ChunkDB::alignHistoricalChunks()
             chunk.commit_time = chunk.occurrences.front().commit_time;
         }
     }
-    inferLineages();
+    if (infer_history) inferLineages();
     std::stable_sort(chunks.begin(), chunks.end(), [](const Chunk& lhs, const Chunk& rhs) {
         return std::tie(lhs.filepath, lhs.commit_sha, lhs.start_line, lhs.end_line,
                         lhs.syntax_type, lhs.syntax_ordinal, lhs.input) <
@@ -400,47 +392,18 @@ float ChunkDB::cosineSimilarity(const std::vector<float>& v1, const std::vector<
     return denominator == 0.0f ? 0.0f : dot / denominator;
 }
 
-std::vector<Chunk*> ChunkDB::getSimilarChunks(const std::vector<float>& embedding, uint8_t k)
-{
-    struct ScoredChunk
-    {
-        Chunk* chunk;
-        float score;
-    };
-
-    std::vector<ScoredChunk> scored;
-    scored.reserve(chunks.size());
-    for(Chunk& chunk : chunks)
-    {
-        scored.push_back({&chunk, cosineSimilarity(embedding, chunk.embedding)});
-    }
-
-    std::sort(scored.begin(), scored.end(), [](const ScoredChunk& lhs, const ScoredChunk& rhs)
-    {
-        return lhs.score > rhs.score;
-    });
-
-    const std::size_t count = std::min<std::size_t>(k, scored.size());
-    std::vector<Chunk*> results;
-    results.reserve(count);
-    for(std::size_t i = 0; i < count; ++i)
-    {
-        results.push_back(scored[i].chunk);
-    }
-    return results;
-}
-
 std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,
                                         bool use_retrieval_instruction,
                                         RetrievalMode mode,
-                                        bool expand_query_terms)
+                                        bool expand_query_terms,
+                                        bool apply_lineage_decay)
 {
     std::vector<float> query_embedding;
     if (mode != RetrievalMode::Keyword) {
         const std::string embedding_input = use_retrieval_instruction
             ? "<instruct>Given a question about a software repository, retrieve code snippets that are appropriate responses to the question.\n<query>" + query
             : query;
-        query_embedding = embed(embedding_input, true, false);
+        query_embedding = embed(embedding_input);
         if (query_embedding.empty()) return {};
     }
     if (k == 0) return {};
@@ -448,7 +411,7 @@ std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,
     std::vector<ChunkMatch> matches;
     matches.reserve(chunks.size());
     for (const Chunk& chunk : chunks) {
-        const float decay = mode == RetrievalMode::Keyword
+        const float decay = mode == RetrievalMode::Keyword || !apply_lineage_decay
             ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));
         const float raw_cosine_similarity = mode == RetrievalMode::Keyword
             ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);

@@ -4,6 +4,7 @@
 #include <tree_sitter/api.h>
 #include <cstring>
 #include <unordered_map>
+#include <unordered_set>
 #include <iostream>
 #include <set>
 #include <algorithm>
@@ -184,8 +185,146 @@ std::string grammar_fingerprint()
     return hash_text(contents);
 }
 
+const char* scope_name(RepositoryScope scope)
+{
+    return scope == RepositoryScope::History ? "history"
+        : scope == RepositoryScope::Head ? "head" : "current";
+}
+
+std::string index_name(RepositoryScope scope, FileType file_type)
+{
+    std::string name = scope == RepositoryScope::History ? "index"
+        : scope == RepositoryScope::Head ? "index-head" : "index-current";
+    if (file_type == FileType::Code) name += "-code";
+    return name + ".sqlite";
+}
+
+// A conservative filename policy, not a classifier of the text within a file.
+bool is_code_path(const std::string& relative)
+{
+    static const std::unordered_set<std::string> extensions = {
+        ".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".hxx",
+        ".m", ".mm", ".py", ".pyi", ".js", ".jsx", ".mjs", ".cjs",
+        ".ts", ".tsx", ".vue", ".css", ".scss", ".sass", ".less",
+        ".java", ".kt", ".kts", ".scala", ".cs", ".fs", ".fsx",
+        ".go", ".rs", ".swift", ".rb", ".php", ".lua", ".pl", ".pm",
+        ".sh", ".bash", ".zsh", ".fish", ".ps1", ".bat", ".cmd",
+        ".sql", ".r", ".jl", ".ex", ".exs", ".erl", ".hrl", ".hs",
+        ".clj", ".cljs", ".cljc", ".dart", ".zig", ".sol", ".asm",
+        ".s", ".v", ".sv", ".vhd", ".vhdl", ".glsl", ".vert", ".frag"
+    };
+    const std::filesystem::path path(relative);
+    auto lower = [](std::string value) {
+        std::transform(value.begin(), value.end(), value.begin(), [](unsigned char c) {
+            return static_cast<char>(std::tolower(c));
+        });
+        return value;
+    };
+    for (const auto& part : path.parent_path()) {
+        const std::string name = lower(part.string());
+        if (name == "doc" || name == "docs" || name == "documentation") return false;
+    }
+    const std::string filename = lower(path.filename().string());
+    for (const char* prefix : {"readme", "changelog", "contributing", "license", "authors"}) {
+        const std::string base(prefix);
+        if (filename == base || filename.rfind(base + ".", 0) == 0) return false;
+    }
+    if (filename == "makefile" || filename == "gnumakefile" || filename == "cmakelists.txt" ||
+        filename == "dockerfile") return true;
+    return extensions.count(lower(path.extension().string())) != 0;
+}
+
+// Capture the actual bytes once so the fingerprint and indexed content describe
+// the same working-tree snapshot. Never follow symlinks outside the repository.
+bool scan_worktree(git_repository* repo, const std::filesystem::path& root,
+                   std::vector<Blob>& files, std::string& fingerprint, std::string& error,
+                   const std::filesystem::path& index_path, FileType file_type)
+{
+    files.clear();
+    const std::string index = std::filesystem::absolute(index_path).lexically_normal().string();
+    const std::string log = std::filesystem::absolute("dev.log").lexically_normal().string();
+    std::error_code ec;
+    std::filesystem::recursive_directory_iterator it(root, std::filesystem::directory_options::none, ec), end;
+    if (ec) { error = "cannot scan working tree: " + ec.message(); return false; }
+    for (; it != end; it.increment(ec)) {
+        if (ec) { error = "cannot scan working tree: " + ec.message(); return false; }
+        const auto path = it->path();
+        const std::string candidate = std::filesystem::absolute(path).lexically_normal().string();
+        // The CLI appends to this file while scanning. Including it would make
+        // every scan of the current directory invalidate itself.
+        if (candidate == log) continue;
+        if (candidate == index || candidate == index + "-wal" || candidate == index + "-shm" ||
+            candidate == index + "-journal" || candidate == index + ".writer-lock.sqlite" ||
+            candidate == index + ".writer-lock.sqlite-journal" ||
+            candidate == index + ".writer-lock.sqlite-wal" || candidate == index + ".writer-lock.sqlite-shm") continue;
+        const auto name = path.filename().string();
+        const auto status = it->symlink_status(ec);
+        if (ec) { error = "cannot inspect " + path.string() + ": " + ec.message(); return false; }
+        if (name == ".git" || name == ".gittrace") {
+            if (std::filesystem::is_directory(status)) it.disable_recursion_pending();
+            continue;
+        }
+        if (std::filesystem::is_symlink(status)) continue;
+        const std::string relative = path.lexically_relative(root).generic_string();
+        int ignored = 0;
+        std::string ignore_path = relative;
+        if (std::filesystem::is_directory(status)) ignore_path += '/';
+        if (git_ignore_path_is_ignored(&ignored, repo, ignore_path.c_str()) < 0) {
+            error = "cannot evaluate ignore rules for " + relative;
+            return false;
+        }
+        if (ignored) {
+            if (std::filesystem::is_directory(status)) it.disable_recursion_pending();
+            continue;
+        }
+        if (!std::filesystem::is_regular_file(status)) continue;
+        if (file_type == FileType::Code && !is_code_path(relative)) continue;
+        std::ifstream input(path, std::ios::binary);
+        if (!input) { error = "cannot read working-tree file " + relative; return false; }
+        char sample[8000];
+        input.read(sample, sizeof(sample));
+        const auto sample_size = static_cast<std::size_t>(input.gcount());
+        if (std::find(sample, sample + sample_size, '\0') != sample + sample_size) continue;
+        std::vector<unsigned char> content(sample, sample + sample_size);
+        if (input.eof()) input.clear();
+        content.insert(content.end(), std::istreambuf_iterator<char>(input), std::istreambuf_iterator<char>());
+        if (input.bad()) { error = "cannot read working-tree file " + relative; return false; }
+        git_oid oid{};
+        if (git_odb_hash(&oid, content.data(), content.size(), GIT_OBJECT_BLOB) < 0) {
+            error = "cannot fingerprint working-tree file " + relative;
+            return false;
+        }
+        char oid_text[GIT_OID_HEXSZ + 1] = {};
+        git_oid_tostr(oid_text, sizeof(oid_text), &oid);
+        Blob file{};
+        file.sha = "WORKTREE";
+        file.filepath = relative;
+        file.blob_oid = oid_text;
+        file.raw_data = std::move(content);
+        GitOccurrence occurrence{};
+        occurrence.commit_sha = "WORKTREE";
+        occurrence.tree_sha = "WORKTREE";
+        occurrence.filepath = relative;
+        occurrence.blob_oid = file.blob_oid;
+        file.occurrences.push_back(std::move(occurrence));
+        files.push_back(std::move(file));
+    }
+    if (ec) { error = "cannot scan working tree: " + ec.message(); return false; }
+    std::sort(files.begin(), files.end(), [](const Blob& a, const Blob& b) { return a.filepath < b.filepath; });
+    std::string serialized;
+    for (const Blob& file : files) {
+        serialized += file.filepath;
+        serialized.push_back('\0');
+        serialized += file.blob_oid;
+        serialized.push_back('\0');
+    }
+    fingerprint = hash_text(serialized);
+    return true;
+}
+
 std::string cache_manifest(git_repository* repo, const std::filesystem::path& root,
-                           const std::string& model_path, bool include_head = true)
+                           const std::string& model_path, RepositoryScope scope, FileType file_type,
+                           const std::string& worktree_fingerprint = {}, bool include_head = true)
 {
 #if defined(__APPLE__) && defined(__aarch64__)
     constexpr char platform[] = "macos-arm64";
@@ -199,11 +338,15 @@ std::string cache_manifest(git_repository* repo, const std::filesystem::path& ro
     constexpr char platform[] = "other";
 #endif
     git_reference* head = nullptr;
-    if (git_repository_head(&head, repo) < 0) return {};
-    const git_oid* target = git_reference_target(head);
     char head_sha[41] = {0};
-    if (target) git_oid_tostr(head_sha, sizeof(head_sha), target);
-    git_reference_free(head);
+    if (git_repository_head(&head, repo) < 0) {
+        if (scope != RepositoryScope::Worktree) return {};
+        std::copy_n("UNBORN", 6, head_sha);
+    } else {
+        const git_oid* target = git_reference_target(head);
+        if (target) git_oid_tostr(head_sha, sizeof(head_sha), target);
+        git_reference_free(head);
+    }
 
     const std::filesystem::path model = std::filesystem::absolute(model_path);
     std::error_code ec;
@@ -218,6 +361,11 @@ std::string cache_manifest(git_repository* repo, const std::filesystem::path& ro
            ";platform=" + platform + ";embedding=float32-native" +
            ";chunker=1500-v1;embed-input=source-v1;pooling=model-native;query=raw" +
            ";embed-batch=seq4-token-budget-v1";
+    if (scope != RepositoryScope::History) {
+        manifest += ";retrieval_scope=" + std::string(scope_name(scope));
+        if (scope == RepositoryScope::Worktree) manifest += ";worktree=" + worktree_fingerprint;
+    }
+    if (file_type == FileType::Code) manifest += ";file_filter=code-v1";
     if (include_head) manifest += ";head=" + std::string(head_sha);
     return manifest;
 }
@@ -229,7 +377,7 @@ std::string cache_config(const std::string& manifest)
 }
 }
 
-GitTrace::GitTrace() : repo(nullptr), repo_path(nullptr), error(0), initialized(false), activate_chunkdb(true)
+GitTrace::GitTrace() : repo(nullptr), repo_path(nullptr), initialized(false), activate_chunkdb(true)
 {
 }
 
@@ -254,10 +402,8 @@ bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)
     this->activate_chunkdb = activate_chunkdb;
 
     git_libgit2_init();
-    error = git_repository_open(&repo, repo_path);
-    if(error < 0)
+    if (git_repository_open(&repo, repo_path) < 0)
     {
-        const git_error* e = git_error_last();
         std::cerr << "Error opening repo: " << repo_path << "\n";
         return false;
     }
@@ -294,8 +440,12 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
     const char* workdir = git_repository_workdir(repo);
     const std::filesystem::path repository_root = workdir && *workdir
         ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
+    if (scope == RepositoryScope::Worktree && (!workdir || !*workdir)) {
+        std::cerr << "Current-code mode requires a working tree, not a bare repository.\n";
+        return false;
+    }
     const std::filesystem::path index_path = index_path_override.empty()
-        ? repository_root / ".gittrace" / "index.sqlite"
+        ? repository_root / ".gittrace" / index_name(scope, file_type)
         : std::filesystem::absolute(index_path_override);
     gittrace::index::WriterLock writer_lock;
     if (activate_chunkdb && use_index_cache) {
@@ -305,11 +455,20 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
             return false;
         }
     }
+    std::vector<Blob> working_files;
+    std::string worktree_fingerprint;
+    if (scope == RepositoryScope::Worktree) {
+        std::string scan_error;
+        if (!scan_worktree(repo, repository_root, working_files, worktree_fingerprint, scan_error, index_path, file_type)) {
+            std::cerr << scan_error << '\n';
+            return false;
+        }
+    }
     std::string manifest;
     std::string config_manifest;
     if (activate_chunkdb && use_index_cache) {
         const auto manifest_started = Clock::now();
-        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), true);
+        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, file_type, worktree_fingerprint);
         config_manifest = cache_config(manifest);
         metrics.manifest_ms += std::chrono::duration<double, std::milli>(
             Clock::now() - manifest_started).count();
@@ -323,6 +482,16 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
         std::string cache_error;
         const auto cache_started = std::chrono::steady_clock::now();
         if (gittrace::index::load(index_path.string(), manifest, cached_chunks, cache_error)) {
+            if (scope == RepositoryScope::Worktree) {
+                std::vector<Blob> check_files;
+                std::string check_fingerprint, scan_error;
+                if (!scan_worktree(repo, repository_root, check_files, check_fingerprint, scan_error, index_path, file_type) ||
+                    check_fingerprint != worktree_fingerprint ||
+                    cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, file_type, check_fingerprint) != manifest) {
+                    std::cerr << "Working tree changed while loading its index; retry the search. " << scan_error << '\n';
+                    return false;
+                }
+            }
             chunkdb.replaceChunks(std::move(cached_chunks));
             metrics.cache_load_ms = std::chrono::duration<double, std::milli>(
                 std::chrono::steady_clock::now() - cache_started).count();
@@ -343,6 +512,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
             return true;
         }
         const std::string exact_error = cache_error;
+        if (scope == RepositoryScope::History) {
         std::string stored_manifest;
         cache_error.clear();
         if (gittrace::index::load(index_path.string(), config_manifest, cached_chunks,
@@ -382,11 +552,31 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
         } else if (!exact_error.empty()) {
             std::cout << "Index cache miss: " << exact_error << '\n';
         }
+        } else if (!exact_error.empty()) {
+            std::cout << "Index cache miss: " << exact_error << '\n';
+        }
         metrics.cache_load_ms = std::chrono::duration<double, std::milli>(
             std::chrono::steady_clock::now() - cache_started).count();
     }
 
     const auto history_started = Clock::now();
+    std::set<std::string> extensions;
+    if (scope == RepositoryScope::Worktree) {
+        blobs = std::move(working_files);
+        metrics.unique_file_versions = blobs.size();
+        for (const Blob& file : blobs) {
+            const auto dot = file.filepath.find_last_of('.');
+            const auto slash = file.filepath.find_last_of('/');
+            if (dot != std::string::npos && dot + 1 < file.filepath.size() &&
+                (slash == std::string::npos || dot > slash)) {
+                std::string extension = file.filepath.substr(dot + 1);
+                std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {
+                    return static_cast<char>(std::tolower(c));
+                });
+                extensions.insert(std::move(extension));
+            }
+        }
+    } else {
     git_revwalk* walker = nullptr;
     if (git_revwalk_new(&walker, repo) < 0) {
         std::cerr << "Could not create commit walker\n";
@@ -401,8 +591,6 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
             for (Chunk& chunk : chunkdb.getMutableChunks()) chunk.occurrences.clear();
         }
     }
-    std::set<std::string> extensions;
-
     git_oid oid;
     std::unordered_map<std::string, std::size_t> seen_blobs;
     std::set<std::string> cached_states_seen;
@@ -441,6 +629,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
                 std::vector<Chunk>* existing_chunks;
                 std::set<std::string>* cached_states_seen;
                 std::string current_head_sha;
+                FileType file_type;
             };
 
             Context context {repo, sha, tree_sha_buf,
@@ -448,7 +637,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
                              auth && auth->email ? auth->email : "",
                              static_cast<int64_t>(commit_time), &blobs, &seen_blobs, &extensions,
                              &cached_chunk_indexes, &existing_chunks, &cached_states_seen,
-                             current_head_sha};
+                             current_head_sha, file_type};
 
             auto tree_recursive = [](const char* root, const git_tree_entry* entry, void* payload) -> int 
             {
@@ -466,6 +655,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
                 std::string blob_hash(blob_sha);
 
                 const std::string filepath = std::string(root) + git_tree_entry_name(entry);
+                if (wcontext->file_type == FileType::Code && !is_code_path(filepath)) return 0;
                 std::string blob_identity = blob_hash;
                 blob_identity.push_back('\0');
                 blob_identity += filepath;
@@ -549,6 +739,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
             git_tree_free(tree);
         }
         git_commit_free(commit);
+        if (scope == RepositoryScope::Head) break;
     }
     git_revwalk_free(walker);
     metrics.history_walk_ms = std::chrono::duration<double, std::milli>(
@@ -556,6 +747,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
     metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()
                                                      : cached_states_seen.size()) + seen_blobs.size();
     if (cached_seed_loaded) chunkdb.pruneChunksWithoutOccurrences();
+    }
 
     std::vector<std::string> extension_list(extensions.begin(), extensions.end());
     TreeSitter tree_sitter("GitTrace/rsc");
@@ -565,7 +757,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
         Clock::now() - grammar_started).count();
     if (activate_chunkdb && use_index_cache) {
         const auto manifest_started = Clock::now();
-        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), true);
+        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, file_type, worktree_fingerprint);
         config_manifest = cache_config(manifest);
         metrics.manifest_ms += std::chrono::duration<double, std::milli>(
             Clock::now() - manifest_started).count();
@@ -611,6 +803,16 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
                       << " chunk(s); refusing to save or use an incomplete index.\n";
             return false;
         }
+        if (scope == RepositoryScope::Worktree) {
+            std::vector<Blob> check_files;
+            std::string check_fingerprint, scan_error;
+            if (!scan_worktree(repo, repository_root, check_files, check_fingerprint, scan_error, index_path, file_type) ||
+                check_fingerprint != worktree_fingerprint ||
+                (use_index_cache && cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, file_type, check_fingerprint) != manifest)) {
+                std::cerr << "Working tree changed while indexing; refusing to use or save the index. " << scan_error << '\n';
+                return false;
+            }
+        }
         if (use_index_cache && !manifest.empty()) {
             std::string store_error;
             const auto save_started = Clock::now();
@@ -634,7 +836,8 @@ std::vector<ChunkMatch> GitTrace::searchChunks(const std::string& query, std::si
         return {};
     }
     const auto started = std::chrono::steady_clock::now();
-    auto results = chunkdb.search(query, k, use_retrieval_instruction, mode, expand_query_terms);
+    auto results = chunkdb.search(query, k, use_retrieval_instruction, mode, expand_query_terms,
+                                  scope == RepositoryScope::History);
     metrics.embedding_backend = chunkdb.backendName();
     metrics.embedding_threads = chunkdb.embeddingThreads();
     ++metrics.search_calls;
@@ -650,10 +853,17 @@ std::string GitTrace::indexStatus() const
     const std::filesystem::path root = workdir && *workdir
         ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
     const std::filesystem::path path = index_path_override.empty()
-        ? root / ".gittrace" / "index.sqlite"
+        ? root / ".gittrace" / index_name(scope, file_type)
         : std::filesystem::absolute(index_path_override);
+    std::string fingerprint;
+    if (scope == RepositoryScope::Worktree) {
+        if (!workdir || !*workdir) return "Current-code mode requires a working tree";
+        std::vector<Blob> files;
+        std::string error;
+        if (!scan_worktree(repo, root, files, fingerprint, error, path, file_type)) return error;
+    }
     const auto status = gittrace::index::inspect(path.string(),
-        cache_manifest(repo, root, chunkdb.modelPath()));
+        cache_manifest(repo, root, chunkdb.modelPath(), scope, file_type, fingerprint));
     if (!status.exists) return "No local index at " + path.string() + " (" + status.detail + ")";
     return std::string(status.compatible ? "Index ready" : "Index stale") + ": " +
            std::to_string(status.chunks) + " chunks at " + path.string() +
@@ -756,7 +966,7 @@ void GitTrace::chunkify(const TreeSitter& tree_sitter)
         Clock::now() - chunking_started).count() -
         (metrics.chunk_embedding_ms - embedding_ms_before));
     const auto lineage_started = Clock::now();
-    chunkdb.alignHistoricalChunks();
+    chunkdb.alignHistoricalChunks(scope == RepositoryScope::History);
     metrics.lineage_alignment_ms = std::chrono::duration<double, std::milli>(
         Clock::now() - lineage_started).count();
     metrics.chunks_created = chunkdb.getChunks().size();

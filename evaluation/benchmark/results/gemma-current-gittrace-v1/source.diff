@@ -1,0 +1,646 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 1a10aa6..b07ce27 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -57,6 +57,7 @@ add_subdirectory(llama.cpp)
+ add_executable(GitTrace
+     main.cc
+     GitTrace/laya_client.cpp
++    GitTrace/gemma_client.cpp
+     GitTrace/chunkdb/chunkdb.cpp
+     GitTrace/chunkdb/retrieval.cpp
+     GitTrace/chunkdb/index_store.cpp
+diff --git a/GitTrace/chunkdb/chunkdb.cpp b/GitTrace/chunkdb/chunkdb.cpp
+index ead551a..48e826a 100644
+--- a/GitTrace/chunkdb/chunkdb.cpp
++++ b/GitTrace/chunkdb/chunkdb.cpp
+@@ -433,7 +433,8 @@ std::vector<Chunk*> ChunkDB::getSimilarChunks(const std::vector<float>& embeddin
+ std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,
+                                         bool use_retrieval_instruction,
+                                         RetrievalMode mode,
+-                                        bool expand_query_terms)
++                                        bool expand_query_terms,
++                                        bool apply_lineage_decay)
+ {
+     std::vector<float> query_embedding;
+     if (mode != RetrievalMode::Keyword) {
+@@ -448,7 +449,7 @@ std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,
+     std::vector<ChunkMatch> matches;
+     matches.reserve(chunks.size());
+     for (const Chunk& chunk : chunks) {
+-        const float decay = mode == RetrievalMode::Keyword
++        const float decay = mode == RetrievalMode::Keyword || !apply_lineage_decay
+             ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));
+         const float raw_cosine_similarity = mode == RetrievalMode::Keyword
+             ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);
+diff --git a/GitTrace/chunkdb/chunkdb.h b/GitTrace/chunkdb/chunkdb.h
+index 7e69be6..7eaee80 100644
+--- a/GitTrace/chunkdb/chunkdb.h
++++ b/GitTrace/chunkdb/chunkdb.h
+@@ -86,7 +86,8 @@ public:
+     std::vector<ChunkMatch> search(const std::string& query, std::size_t k = 5,
+                                    bool use_retrieval_instruction = false,
+                                    RetrievalMode mode = RetrievalMode::Hybrid,
+-                                   bool expand_query_terms = false);
++                                   bool expand_query_terms = false,
++                                   bool apply_lineage_decay = true);
+ };
+ 
+ #endif
+diff --git a/GitTrace/chunkdb/retrieval.cpp b/GitTrace/chunkdb/retrieval.cpp
+index 575fe1e..7dfd12e 100644
+--- a/GitTrace/chunkdb/retrieval.cpp
++++ b/GitTrace/chunkdb/retrieval.cpp
+@@ -37,7 +37,7 @@ std::string normalizeSearchTerm(std::string term)
+                                     endsWith(term, "zes"))) {
+         term.resize(term.size() - 2);
+     } else if (term.size() > 3 && term.back() == 's') {
+-        term.pop_back();
++        term.pop_back(); // Pippity poppity 
+     }
+     return term;
+ }
+diff --git a/GitTrace/gittrace.cpp b/GitTrace/gittrace.cpp
+index 49c5ef7..267e273 100644
+--- a/GitTrace/gittrace.cpp
++++ b/GitTrace/gittrace.cpp
+@@ -184,8 +184,108 @@ std::string grammar_fingerprint()
+     return hash_text(contents);
+ }
+ 
++const char* scope_name(RepositoryScope scope)
++{
++    return scope == RepositoryScope::History ? "history"
++        : scope == RepositoryScope::Head ? "head" : "current";
++}
++
++const char* index_name(RepositoryScope scope)
++{
++    return scope == RepositoryScope::History ? "index.sqlite"
++        : scope == RepositoryScope::Head ? "index-head.sqlite" : "index-current.sqlite";
++}
++
++// Capture the actual bytes once so the fingerprint and indexed content describe
++// the same working-tree snapshot. Never follow symlinks outside the repository.
++bool scan_worktree(git_repository* repo, const std::filesystem::path& root,
++                   std::vector<Blob>& files, std::string& fingerprint, std::string& error,
++                   const std::filesystem::path& index_path)
++{
++    files.clear();
++    std::error_code ec;
++    std::filesystem::recursive_directory_iterator it(root, std::filesystem::directory_options::none, ec), end;
++    if (ec) { error = "cannot scan working tree: " + ec.message(); return false; }
++    for (; it != end; it.increment(ec)) {
++        if (ec) { error = "cannot scan working tree: " + ec.message(); return false; }
++        const auto path = it->path();
++        const std::string candidate = std::filesystem::absolute(path).lexically_normal().string();
++        const std::string index = std::filesystem::absolute(index_path).lexically_normal().string();
++        // The CLI appends to this file while scanning. Including it would make
++        // every scan of the current directory invalidate itself.
++        const std::string log = std::filesystem::absolute("dev.log").lexically_normal().string();
++        if (candidate == log) continue;
++        if (candidate == index || candidate == index + "-wal" || candidate == index + "-shm" ||
++            candidate == index + "-journal" || candidate == index + ".writer-lock.sqlite" ||
++            candidate == index + ".writer-lock.sqlite-journal" ||
++            candidate == index + ".writer-lock.sqlite-wal" || candidate == index + ".writer-lock.sqlite-shm") continue;
++        const auto name = path.filename().string();
++        const auto status = it->symlink_status(ec);
++        if (ec) { error = "cannot inspect " + path.string() + ": " + ec.message(); return false; }
++        if (name == ".git" || name == ".gittrace") {
++            if (std::filesystem::is_directory(status)) it.disable_recursion_pending();
++            continue;
++        }
++        if (std::filesystem::is_symlink(status)) continue;
++        const std::string relative = path.lexically_relative(root).generic_string();
++        int ignored = 0;
++        std::string ignore_path = relative;
++        if (std::filesystem::is_directory(status)) ignore_path += '/';
++        if (git_ignore_path_is_ignored(&ignored, repo, ignore_path.c_str()) < 0) {
++            error = "cannot evaluate ignore rules for " + relative;
++            return false;
++        }
++        if (ignored) {
++            if (std::filesystem::is_directory(status)) it.disable_recursion_pending();
++            continue;
++        }
++        if (!std::filesystem::is_regular_file(status)) continue;
++        std::ifstream input(path, std::ios::binary);
++        if (!input) { error = "cannot read working-tree file " + relative; return false; }
++        char sample[8000];
++        input.read(sample, sizeof(sample));
++        const auto sample_size = static_cast<std::size_t>(input.gcount());
++        if (std::find(sample, sample + sample_size, '\0') != sample + sample_size) continue;
++        std::vector<unsigned char> content(sample, sample + sample_size);
++        if (input.eof()) input.clear();
++        content.insert(content.end(), std::istreambuf_iterator<char>(input), std::istreambuf_iterator<char>());
++        if (input.bad()) { error = "cannot read working-tree file " + relative; return false; }
++        git_oid oid{};
++        if (git_odb_hash(&oid, content.data(), content.size(), GIT_OBJECT_BLOB) < 0) {
++            error = "cannot fingerprint working-tree file " + relative;
++            return false;
++        }
++        char oid_text[GIT_OID_HEXSZ + 1] = {};
++        git_oid_tostr(oid_text, sizeof(oid_text), &oid);
++        Blob file{};
++        file.sha = "WORKTREE";
++        file.filepath = relative;
++        file.blob_oid = oid_text;
++        file.raw_data = std::move(content);
++        GitOccurrence occurrence{};
++        occurrence.commit_sha = "WORKTREE";
++        occurrence.tree_sha = "WORKTREE";
++        occurrence.filepath = relative;
++        occurrence.blob_oid = file.blob_oid;
++        file.occurrences.push_back(std::move(occurrence));
++        files.push_back(std::move(file));
++    }
++    if (ec) { error = "cannot scan working tree: " + ec.message(); return false; }
++    std::sort(files.begin(), files.end(), [](const Blob& a, const Blob& b) { return a.filepath < b.filepath; });
++    std::string serialized;
++    for (const Blob& file : files) {
++        serialized += file.filepath;
++        serialized.push_back('\0');
++        serialized += file.blob_oid;
++        serialized.push_back('\0');
++    }
++    fingerprint = hash_text(serialized);
++    return true;
++}
++
+ std::string cache_manifest(git_repository* repo, const std::filesystem::path& root,
+-                           const std::string& model_path, bool include_head = true)
++                           const std::string& model_path, RepositoryScope scope,
++                           const std::string& worktree_fingerprint = {}, bool include_head = true)
+ {
+ #if defined(__APPLE__) && defined(__aarch64__)
+     constexpr char platform[] = "macos-arm64";
+@@ -199,11 +299,15 @@ std::string cache_manifest(git_repository* repo, const std::filesystem::path& ro
+     constexpr char platform[] = "other";
+ #endif
+     git_reference* head = nullptr;
+-    if (git_repository_head(&head, repo) < 0) return {};
+-    const git_oid* target = git_reference_target(head);
+     char head_sha[41] = {0};
+-    if (target) git_oid_tostr(head_sha, sizeof(head_sha), target);
+-    git_reference_free(head);
++    if (git_repository_head(&head, repo) < 0) {
++        if (scope != RepositoryScope::Worktree) return {};
++        std::copy_n("UNBORN", 6, head_sha);
++    } else {
++        const git_oid* target = git_reference_target(head);
++        if (target) git_oid_tostr(head_sha, sizeof(head_sha), target);
++        git_reference_free(head);
++    }
+ 
+     const std::filesystem::path model = std::filesystem::absolute(model_path);
+     std::error_code ec;
+@@ -218,6 +322,10 @@ std::string cache_manifest(git_repository* repo, const std::filesystem::path& ro
+            ";platform=" + platform + ";embedding=float32-native" +
+            ";chunker=1500-v1;embed-input=source-v1;pooling=model-native;query=raw" +
+            ";embed-batch=seq4-token-budget-v1";
++    if (scope != RepositoryScope::History) {
++        manifest += ";retrieval_scope=" + std::string(scope_name(scope));
++        if (scope == RepositoryScope::Worktree) manifest += ";worktree=" + worktree_fingerprint;
++    }
+     if (include_head) manifest += ";head=" + std::string(head_sha);
+     return manifest;
+ }
+@@ -294,8 +402,12 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+     const char* workdir = git_repository_workdir(repo);
+     const std::filesystem::path repository_root = workdir && *workdir
+         ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
++    if (scope == RepositoryScope::Worktree && (!workdir || !*workdir)) {
++        std::cerr << "Current-code mode requires a working tree, not a bare repository.\n";
++        return false;
++    }
+     const std::filesystem::path index_path = index_path_override.empty()
+-        ? repository_root / ".gittrace" / "index.sqlite"
++        ? repository_root / ".gittrace" / index_name(scope)
+         : std::filesystem::absolute(index_path_override);
+     gittrace::index::WriterLock writer_lock;
+     if (activate_chunkdb && use_index_cache) {
+@@ -305,11 +417,20 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+             return false;
+         }
+     }
++    std::vector<Blob> working_files;
++    std::string worktree_fingerprint;
++    if (scope == RepositoryScope::Worktree) {
++        std::string scan_error;
++        if (!scan_worktree(repo, repository_root, working_files, worktree_fingerprint, scan_error, index_path)) {
++            std::cerr << scan_error << '\n';
++            return false;
++        }
++    }
+     std::string manifest;
+     std::string config_manifest;
+     if (activate_chunkdb && use_index_cache) {
+         const auto manifest_started = Clock::now();
+-        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), true);
++        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, worktree_fingerprint);
+         config_manifest = cache_config(manifest);
+         metrics.manifest_ms += std::chrono::duration<double, std::milli>(
+             Clock::now() - manifest_started).count();
+@@ -323,6 +444,16 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+         std::string cache_error;
+         const auto cache_started = std::chrono::steady_clock::now();
+         if (gittrace::index::load(index_path.string(), manifest, cached_chunks, cache_error)) {
++            if (scope == RepositoryScope::Worktree) {
++                std::vector<Blob> check_files;
++                std::string check_fingerprint, scan_error;
++                if (!scan_worktree(repo, repository_root, check_files, check_fingerprint, scan_error, index_path) ||
++                    check_fingerprint != worktree_fingerprint ||
++                    cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, check_fingerprint) != manifest) {
++                    std::cerr << "Working tree changed while loading its index; retry the search. " << scan_error << '\n';
++                    return false;
++                }
++            }
+             chunkdb.replaceChunks(std::move(cached_chunks));
+             metrics.cache_load_ms = std::chrono::duration<double, std::milli>(
+                 std::chrono::steady_clock::now() - cache_started).count();
+@@ -343,6 +474,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+             return true;
+         }
+         const std::string exact_error = cache_error;
++        if (scope == RepositoryScope::History) {
+         std::string stored_manifest;
+         cache_error.clear();
+         if (gittrace::index::load(index_path.string(), config_manifest, cached_chunks,
+@@ -382,11 +514,31 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+         } else if (!exact_error.empty()) {
+             std::cout << "Index cache miss: " << exact_error << '\n';
+         }
++        } else if (!exact_error.empty()) {
++            std::cout << "Index cache miss: " << exact_error << '\n';
++        }
+         metrics.cache_load_ms = std::chrono::duration<double, std::milli>(
+             std::chrono::steady_clock::now() - cache_started).count();
+     }
+ 
+     const auto history_started = Clock::now();
++    std::set<std::string> extensions;
++    if (scope == RepositoryScope::Worktree) {
++        blobs = std::move(working_files);
++        metrics.unique_file_versions = blobs.size();
++        for (const Blob& file : blobs) {
++            const auto dot = file.filepath.find_last_of('.');
++            const auto slash = file.filepath.find_last_of('/');
++            if (dot != std::string::npos && dot + 1 < file.filepath.size() &&
++                (slash == std::string::npos || dot > slash)) {
++                std::string extension = file.filepath.substr(dot + 1);
++                std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {
++                    return static_cast<char>(std::tolower(c));
++                });
++                extensions.insert(std::move(extension));
++            }
++        }
++    } else {
+     git_revwalk* walker = nullptr;
+     if (git_revwalk_new(&walker, repo) < 0) {
+         std::cerr << "Could not create commit walker\n";
+@@ -401,8 +553,6 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+             for (Chunk& chunk : chunkdb.getMutableChunks()) chunk.occurrences.clear();
+         }
+     }
+-    std::set<std::string> extensions;
+-
+     git_oid oid;
+     std::unordered_map<std::string, std::size_t> seen_blobs;
+     std::set<std::string> cached_states_seen;
+@@ -549,6 +699,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+             git_tree_free(tree);
+         }
+         git_commit_free(commit);
++        if (scope == RepositoryScope::Head) break;
+     }
+     git_revwalk_free(walker);
+     metrics.history_walk_ms = std::chrono::duration<double, std::milli>(
+@@ -556,6 +707,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+     metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()
+                                                      : cached_states_seen.size()) + seen_blobs.size();
+     if (cached_seed_loaded) chunkdb.pruneChunksWithoutOccurrences();
++    }
+ 
+     std::vector<std::string> extension_list(extensions.begin(), extensions.end());
+     TreeSitter tree_sitter("GitTrace/rsc");
+@@ -565,7 +717,7 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+         Clock::now() - grammar_started).count();
+     if (activate_chunkdb && use_index_cache) {
+         const auto manifest_started = Clock::now();
+-        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), true);
++        manifest = cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, worktree_fingerprint);
+         config_manifest = cache_config(manifest);
+         metrics.manifest_ms += std::chrono::duration<double, std::milli>(
+             Clock::now() - manifest_started).count();
+@@ -611,6 +763,16 @@ bool GitTrace::beginGitTrace(bool use_index_cache, bool force_rebuild)
+                       << " chunk(s); refusing to save or use an incomplete index.\n";
+             return false;
+         }
++        if (scope == RepositoryScope::Worktree) {
++            std::vector<Blob> check_files;
++            std::string check_fingerprint, scan_error;
++            if (!scan_worktree(repo, repository_root, check_files, check_fingerprint, scan_error, index_path) ||
++                check_fingerprint != worktree_fingerprint ||
++                (use_index_cache && cache_manifest(repo, repository_root, chunkdb.modelPath(), scope, check_fingerprint) != manifest)) {
++                std::cerr << "Working tree changed while indexing; refusing to use or save the index. " << scan_error << '\n';
++                return false;
++            }
++        }
+         if (use_index_cache && !manifest.empty()) {
+             std::string store_error;
+             const auto save_started = Clock::now();
+@@ -634,7 +796,8 @@ std::vector<ChunkMatch> GitTrace::searchChunks(const std::string& query, std::si
+         return {};
+     }
+     const auto started = std::chrono::steady_clock::now();
+-    auto results = chunkdb.search(query, k, use_retrieval_instruction, mode, expand_query_terms);
++    auto results = chunkdb.search(query, k, use_retrieval_instruction, mode, expand_query_terms,
++                                  scope == RepositoryScope::History);
+     metrics.embedding_backend = chunkdb.backendName();
+     metrics.embedding_threads = chunkdb.embeddingThreads();
+     ++metrics.search_calls;
+@@ -650,10 +813,17 @@ std::string GitTrace::indexStatus() const
+     const std::filesystem::path root = workdir && *workdir
+         ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
+     const std::filesystem::path path = index_path_override.empty()
+-        ? root / ".gittrace" / "index.sqlite"
++        ? root / ".gittrace" / index_name(scope)
+         : std::filesystem::absolute(index_path_override);
++    std::string fingerprint;
++    if (scope == RepositoryScope::Worktree) {
++        if (!workdir || !*workdir) return "Current-code mode requires a working tree";
++        std::vector<Blob> files;
++        std::string error;
++        if (!scan_worktree(repo, root, files, fingerprint, error, path)) return error;
++    }
+     const auto status = gittrace::index::inspect(path.string(),
+-        cache_manifest(repo, root, chunkdb.modelPath()));
++        cache_manifest(repo, root, chunkdb.modelPath(), scope, fingerprint));
+     if (!status.exists) return "No local index at " + path.string() + " (" + status.detail + ")";
+     return std::string(status.compatible ? "Index ready" : "Index stale") + ": " +
+            std::to_string(status.chunks) + " chunks at " + path.string() +
+diff --git a/GitTrace/gittrace.h b/GitTrace/gittrace.h
+index 6ee3e86..0006984 100644
+--- a/GitTrace/gittrace.h
++++ b/GitTrace/gittrace.h
+@@ -22,8 +22,11 @@ struct GitTraceProgress
+ 
+ class TreeSitter;
+ 
++enum class RepositoryScope { History, Head, Worktree };
++
+ struct GitTraceMetrics
+ {
++    std::string repository_scope = "history";
+     uint64_t commits_visited = 0;
+     uint64_t unique_file_versions = 0;
+     uint64_t parsed_files = 0;
+@@ -62,6 +65,7 @@ private:
+     bool initialized;
+     bool activate_chunkdb;
+     std::string index_path_override;
++    RepositoryScope scope = RepositoryScope::History;
+     GitTraceMetrics metrics;
+     std::function<void(const GitTraceProgress&)> progress_callback;
+ 
+@@ -84,6 +88,11 @@ public:
+     const GitTraceMetrics& getMetrics() const { return metrics; }
+     std::string indexStatus() const;
+     void setIndexPath(const std::string& path) { index_path_override = path; }
++    void setScope(RepositoryScope value) {
++        scope = value;
++        metrics.repository_scope = value == RepositoryScope::History ? "history"
++            : value == RepositoryScope::Head ? "head" : "current";
++    }
+     void setEmbeddingModel(const std::string& path) {
+         chunkdb.setModelPath(path);
+         metrics.embedding_model_path = path;
+diff --git a/main.cc b/main.cc
+index 67071a0..c1da62a 100644
+--- a/main.cc
++++ b/main.cc
+@@ -1,5 +1,6 @@
+ #include "GitTrace/gittrace.h"
+ #include "GitTrace/laya_client.h"
++#include "GitTrace/gemma_client.h"
+ 
+ #include <cstdint>
+ #include <algorithm>
+@@ -11,6 +12,7 @@
+ #include <iomanip>
+ #include <iostream>
+ #include <limits>
++#include <memory>
+ #include <sstream>
+ #include <string>
+ #include <chrono>
+@@ -87,17 +89,21 @@ void print_usage(const char* program)
+     std::cout << "Usage: " << program << " [options] [repository-path]\n"
+               << "\nOptions:\n"
+               << "  -r, --repo PATH      Repository to scan (default: current directory)\n"
++              << "      --scope S        Search current working tree, head, or history (default)\n"
+               << "      --no-embeddings  Skip model loading and embedding generation\n"
+               << "      --list           Print each unique file version found\n"
+               << "      --top-k N        Number of similar chunks per query (default: 5)\n"
+               << "      --query-format F Embedding format: raw (default) or instructed\n"
+               << "      --retrieval-mode M Search with vector, keyword, or hybrid (default)\n"
+               << "      --query-expansion  Add weighted code-search synonyms (default: off)\n"
++              << "      --gemma-query    Transform natural language into a code-like search query\n"
++              << "      --gemma-url URL  Ollama chat endpoint (default: http://127.0.0.1:11434/api/chat)\n"
++              << "      --gemma-model ID Ollama model name for query transformation\n"
+               << "      --query TEXT     Run one query after indexing; may be repeated\n"
+               << "      --profile PATH   Write indexing counts and stage timings as JSON\n"
+               << "      --rebuild-index  Ignore and replace the local cached index\n"
+               << "      --index-status   Show whether the local index matches current inputs\n"
+-              << "      --index PATH     Set SQLite index file (default: REPO/.gittrace/index.sqlite)\n"
++              << "      --index PATH     Set SQLite index file (default: scope-specific in .gittrace)\n"
+               << "      --embedding-model PATH  Select GGUF embedding model\n"
+               << "      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\n"
+               << "      --no-laya        Show retrieval results without reranking\n"
+@@ -154,16 +160,27 @@ void print_match(const ChunkMatch& match, std::size_t rank,
+ void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,
+                bool use_laya, const std::string& laya_url,
+                bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+-               bool expand_query_terms, LayaClient& laya)
++               bool expand_query_terms, LayaClient& laya, const GemmaClient* gemma)
+ {
+     QueryTimer query_timer;
++    std::string retrieval_query = query;
++    if (gemma) {
++        std::string transformed, error;
++        if (gemma->transform(query, transformed, error)) {
++            retrieval_query = std::move(transformed);
++            std::cout << "Generated search query:\n" << retrieval_query << '\n';
++        } else {
++            std::cerr << "Warning: Gemma query transformation failed (" << error
++                      << "); searching the original query.\n";
++        }
++    }
+     const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+         : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+     const std::size_t candidate_k = use_laya
+         ? (top_k >= 16 ? 32 : top_k * 2)
+         : top_k;
+     const std::vector<ChunkMatch> matches = trace.searchChunks(
+-        query, candidate_k, use_retrieval_instruction, retrieval_mode,
++        retrieval_query, candidate_k, use_retrieval_instruction, retrieval_mode,
+         expand_query_terms);
+     if (matches.empty()) {
+         std::cout << "No matching chunks found.\n";
+@@ -204,7 +221,7 @@ void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,
+ void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                       bool use_laya, const std::string& laya_url,
+                       bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+-                      bool expand_query_terms)
++                      bool expand_query_terms, const GemmaClient* gemma)
+ {
+     LayaClient laya(laya_url);
+     const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+@@ -222,14 +239,14 @@ void run_query_prompt(GitTrace& trace, std::size_t top_k,
+         }
+         if (query.empty()) continue;
+         run_query(trace, query, top_k, use_laya, laya_url,
+-                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
++                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya, gemma);
+     }
+ }
+ 
+ void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queries,
+                           std::size_t top_k, bool use_laya, const std::string& laya_url,
+                           bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+-                          bool expand_query_terms)
++                          bool expand_query_terms, const GemmaClient* gemma)
+ {
+     LayaClient laya(laya_url);
+     const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+@@ -239,7 +256,7 @@ void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queri
+     for (const std::string& query : queries) {
+         std::cout << "\nQuery: " << query << '\n';
+         run_query(trace, query, top_k, use_laya, laya_url,
+-                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
++                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya, gemma);
+     }
+ }
+ 
+@@ -276,6 +293,7 @@ bool write_profile(const std::string& path, const std::string& repository,
+     if (!out) return false;
+     out << "{\n"
+         << "  \"repository\": \"" << json_escape(repository) << "\",\n"
++        << "  \"repository_scope\": \"" << metrics.repository_scope << "\",\n"
+         << "  \"init_ms\": " << init_ms << ",\n"
+         << "  \"history_walk_ms\": " << metrics.history_walk_ms << ",\n"
+         << "  \"embedding_model_load_ms\": " << metrics.embedding_model_load_ms << ",\n"
+@@ -324,8 +342,12 @@ int main(int argc, char* argv[])
+     bool use_retrieval_instruction = false;
+     bool rebuild_index = false;
+     bool index_status_requested = false;
++    RepositoryScope repository_scope = RepositoryScope::History;
+     RetrievalMode retrieval_mode = RetrievalMode::Hybrid;
+     bool expand_query_terms = false;
++    bool use_gemma_query = false;
++    std::string gemma_url = "http://127.0.0.1:11434/api/chat";
++    std::string gemma_model = "hf.co/axteam/gemma-4-E2B-it-GGUF:Q4_K_M";
+     std::size_t top_k = 5;
+     std::vector<std::string> queries;
+     std::string profile_path;
+@@ -370,6 +392,21 @@ int main(int argc, char* argv[])
+             embeddings_enabled = false;
+             continue;
+         }
++        if (arg == "--scope") {
++            if (i + 1 >= argc) {
++                std::cerr << "Error: --scope must be current, head, or history.\n";
++                return 2;
++            }
++            const std::string value = argv[++i];
++            if (value == "current") repository_scope = RepositoryScope::Worktree;
++            else if (value == "head") repository_scope = RepositoryScope::Head;
++            else if (value == "history") repository_scope = RepositoryScope::History;
++            else {
++                std::cerr << "Error: --scope must be current, head, or history.\n";
++                return 2;
++            }
++            continue;
++        }
+         if (arg == "--list") {
+             list_blobs = true;
+             continue;
+@@ -430,6 +467,19 @@ int main(int argc, char* argv[])
+             }
+             continue;
+         }
++        if (arg == "--gemma-query") {
++            use_gemma_query = true;
++            continue;
++        }
++        if (arg == "--gemma-url" || arg == "--gemma-model") {
++            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
++                std::cerr << "Error: " << arg << " requires a non-empty value.\n";
++                return 2;
++            }
++            if (arg == "--gemma-url") gemma_url = argv[++i];
++            else gemma_model = argv[++i];
++            continue;
++        }
+         if (arg == "--query-expansion") {
+             expand_query_terms = true;
+             continue;
+@@ -479,6 +529,11 @@ int main(int argc, char* argv[])
+         repo_was_set = true;
+     }
+ 
++    if (use_gemma_query && !embeddings_enabled) {
++        std::cerr << "Error: --gemma-query requires embeddings to be enabled.\n";
++        return 2;
++    }
++
+     if (!queries.empty() && !embeddings_enabled) {
+         std::cerr << "Error: --query requires embeddings to be enabled.\n";
+         return 2;
+@@ -493,6 +548,7 @@ int main(int argc, char* argv[])
+     std::cout << "Opening repository: " << normalized_path.string() << '\n';
+ 
+     GitTrace trace;
++    trace.setScope(repository_scope);
+     trace.setEmbeddingModel(embedding_model_path);
+     const auto init_started = std::chrono::steady_clock::now();
+     if (!trace.init(normalized_path.string().c_str(), embeddings_enabled)) {
+@@ -514,7 +570,8 @@ int main(int argc, char* argv[])
+     const double init_ms = std::chrono::duration<double, std::milli>(
+         std::chrono::steady_clock::now() - init_started).count();
+ 
+-    std::cout << "Reading Git history and parsing supported files...\n";
++    std::cout << "Reading " << (repository_scope == RepositoryScope::Worktree ? "working tree" :
++        repository_scope == RepositoryScope::Head ? "HEAD" : "Git history") << " and parsing supported files...\n";
+     trace.setProgressCallback([](const GitTraceProgress& progress) {
+         if (saved_stdout_fd < 0) return;
+         const double elapsed_seconds = progress.elapsed_ms / 1000.0;
+@@ -546,7 +603,7 @@ int main(int argc, char* argv[])
+     const GitTraceMetrics& metrics = trace.getMetrics();
+ 
+     if (list_blobs) {
+-        std::cout << "\nUnique historical file versions:\n";
++        std::cout << "\nFile versions in selected scope:\n";
+         for (const Blob& blob : trace.blobs) print_blob(blob);
+     }
+     std::cout << "GitTrace finished. Indexed " << trace.getMetrics().unique_file_versions
+@@ -558,13 +615,17 @@ int main(int argc, char* argv[])
+     if (!embeddings_enabled) std::cout << " Embeddings were skipped.";
+     std::cout << '\n';
+     restore_console_output();
++    std::cout << "Search scope: " << (repository_scope == RepositoryScope::Worktree ? "current working tree" :
++        repository_scope == RepositoryScope::Head ? "HEAD" : "history") << '\n';
++    std::unique_ptr<GemmaClient> gemma;
++    if (use_gemma_query) gemma = std::make_unique<GemmaClient>(gemma_url, gemma_model);
+     if (embeddings_enabled && !queries.empty()) {
+         run_one_shot_queries(trace, queries, top_k, use_laya, laya_url,
+                              use_retrieval_instruction, retrieval_mode,
+-                             expand_query_terms);
++                             expand_query_terms, gemma.get());
+     } else if (embeddings_enabled && interactive_enabled) {
+         run_query_prompt(trace, top_k, use_laya, laya_url, use_retrieval_instruction,
+-                         retrieval_mode, expand_query_terms);
++                         retrieval_mode, expand_query_terms, gemma.get());
+     } else {
+         std::cout << "Loading complete. See dev.log for details.\n";
+     }

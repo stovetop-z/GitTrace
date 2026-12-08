@@ -37,7 +37,7 @@ std::string normalizeSearchTerm(std::string term)
                                     endsWith(term, "zes"))) {
         term.resize(term.size() - 2);
     } else if (term.size() > 3 && term.back() == 's') {
-        term.pop_back();
+        term.pop_back(); // Pippity poppity 
     }
     return term;
 }

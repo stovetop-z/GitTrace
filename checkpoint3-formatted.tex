@@ -1,0 +1,254 @@
+\documentclass[manuscript,screen,authordraft]{acmart}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{graphicx}
+
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true,
+  showstringspaces=false
+}
+
+\title{Final Project Checkpoint \#3}
+\author{Steven Zinn}
+\affiliation{%
+  \institution{Clemson University}
+  \city{Clemson}
+  \state{South Carolina}
+  \country{USA}
+}
+\email{szinn@clemson.edu}
+
+\begin{document}
+
+\begin{abstract}
+GitTrace is a local code-search prototype that helps developers find
+implementation evidence across a Git repository's history using
+natural-language queries. It divides source files into syntax-based
+chunks, encodes them with \texttt{BGE-Code-v1}, and supports vector,
+keyword, and hybrid retrieval. Optional Laya or Gemini reranking
+classifies retrieved chunks by relevance, while a persistent local index
+reduces repeated encoding. In a four-question test on a 224-chunk index,
+hybrid search found the intended evidence for three questions within its
+top five results; the fourth target was excluded by a local ignore rule.
+These preliminary results illustrate both the potential and the
+limitations of AI-assisted code search. GitTrace supports human-centered
+AI principles by giving users control over retrieval, offering local
+execution, and providing file and commit information for verification.
+A participant survey has been prepared but has not yet received
+responses. Further work is needed to simplify installation, improve cold
+indexing, evaluate reranker accuracy, and assess usefulness with
+developers.
+\end{abstract}
+
+\maketitle
+
+\section{Current State of Human Feedback}
+From checkpoint 2 to now, I have reached out to a few software engineers that I personally knew and posted a link to Google Forms for users to evaluate the proof of concept of \href{https://docs.google.com/forms/d/e/1FAIpQLSfz_gHeeWW-RlJQVG1ZMPiVTB_7O0V_9bLPg67KIqEGVAWsjg/viewform?usp=dialog}{GitTrace} on \href{https://www.linkedin.com/posts/steven-zinn_softwareengineering-developertools-codesearch-share-7525674478350061568-0_uE/?utm_source=share\&utm_medium=member_desktop\&rcm=ACoAABvrF0YBJkI6ViSQv0PB0RU0MuZGXr6YBX8}{LinkedIn} and on \href{https://www.surveycircle.com/5RN3C8/}{SurveyCircle}. However, after being posted for a few weeks, I have yet to receive anyone participating in the survey. The engineers I reached out to are hardware engineers who this tool does not apply to. 
+
+Moving forward, the most impactful approach will be to post the survey to additional survey sites and cold message distant LinkedIn connections. Receiving meaningful human feedback will be critical in evaluating: the usefulness of GitTrace and what features should be considered to improve the product.
+
+\section{Current State of the Interface}
+To maintain the integrity of the software developer's workspace, and provide a similar experience to git, GitTrace uses the terminal interface. There are a couple ways of working with the software, one can either run the query as a command on the command line:
+\begin{lstlisting}
+./build/GitTrace --repo . --top-k 5 \
+  --query "How does GitTrace reuse its cached index?"
+\end{lstlisting}
+  \begin{figure}[H]
+      \centering
+      \includegraphics[width=1\linewidth]{gittrace_currr.png}
+      \caption{GitTrace command line query}
+      \label{fig:command-line-query}
+  \end{figure}
+Or one can simply type \texttt{GitTrace} and then a query bar will pop up for continuous search.
+  \begin{figure}[H]
+      \centering
+      \includegraphics[width=1\linewidth]{gittrace_query.png}
+      \caption{GitTrace query}
+      \label{fig:interactive-query}
+  \end{figure}
+
+  Either way, the user can perform a query that loads the top-k results in under a second. This concept has not changed since checkpoint 2, as it follows HCAI principles and maintains a simple interface that developers are already familiar with if they work with git.
+
+\section{Evolution of AI Solution}
+
+There were two critical requirements for this project:
+\begin{enumerate}
+    \item It must be available to run on local hardware.
+    \item Code from Git commits must be retrieved semantically.
+\end{enumerate}
+
+To meet these requirements, I started with a local semantic-search baseline and added optional AI reranking. I also introduced keyword and hybrid retrieval so that I could compare semantic search against other approaches.
+
+\subsection{Simple Baseline}
+
+The first phase uses an encoding model to represent code and queries. I use \texttt{BGE-Code-v1}, running locally through \texttt{llama.cpp}. GitTrace walks the repository's commit history and uses Tree-sitter to divide supported source files into syntax-based chunks. The model converts each chunk into a vector, which GitTrace stores along with its source and history information in a local SQLite database.
+
+When the user submits a query, the same model encodes it as a vector. GitTrace then applies the following heuristics to retrieve candidates:
+
+\begin{itemize}
+    \item Compare the query vector with code-chunk vectors using cosine similarity.
+    \item Adjust similarity using a lineage-depth decay so that older revisions have less influence.
+    \item Rank the candidates and return the requested number of results, including their file and commit information.
+\end{itemize}
+
+This baseline can find code whose meaning resembles the user's question even when the words do not match exactly. However, it always returns the highest-ranked candidates, even if none answers the question. A similarity score therefore indicates relative ranking, not a probability that a result is relevant.
+
+\subsection{Improving Retrieval}
+
+I tested two changes to the baseline. First, I changed the query input from raw text to the instruction format recommended for \texttt{BGE-Code-v1}. On a small fixture with ten chunks and four questions, this moved the target for one question from outside the top three to rank one, while the other three targets remained at rank one. This was encouraging, but the fixture was too small to establish performance on a full repository.
+
+Second, I added keyword and hybrid search. Keyword search uses BM25 to find matching terms in code and file paths; hybrid search combines keyword and vector rankings. In a four-question test on a 224-chunk index, hybrid search retrieved the intended evidence for three questions within its top five results. The fourth target was initially missing because a local ignore rule excluded the Python file containing it. After I added an exception and rebuilt the index, the target ranked first in hybrid search. Because the indexed content changed, this result cannot be attributed to ranking alone.
+
+\subsection{Optional Relevance Reranking}
+
+To address irrelevant results returned by the baseline, I added a relevance-classification step using either the local Laya model or the Gemini API. The classifier receives the user's question and the retrieved code candidates, then labels each candidate as \texttt{direct}, \texttt{related}, or \texttt{irrelevant}. Its instructions emphasize evidence and intent rather than keyword overlap. The Gemini prompt also treats retrieved code as untrusted data and requests a structured JSON response.
+
+This step is optional: users can bypass it with \texttt{--no-laya}, and GitTrace falls back to retrieval results if the reranking service is unavailable. The repository contains hand-labeled relevance examples for future evaluation or training, but these examples have not been used to fine-tune the model. Further evaluation with held-out labeled examples is needed to measure reranker accuracy.
+
+\subsection{Instructed Query Encoding}
+
+The first improvement was to change how user queries are presented to
+\texttt{BGE-Code-v1}. Instead of encoding the raw question alone, GitTrace
+wraps it in an instruction that describes the retrieval task:
+
+\begin{verbatim}
+<instruct>{retrieval task}
+<query>{user question}
+\end{verbatim}
+
+I compared raw and instructed queries on a small fixture containing ten
+code chunks. For the question ``What calculation downweights chunks from
+older revisions during search?'', the raw query did not retrieve the
+target in the top three results, while the instructed query ranked it
+first. The other three questions retained their rank-one targets. This
+result supported using the instruction format, although the small fixture
+does not establish performance across other repositories.
+
+\subsection{Keyword and Hybrid Retrieval}
+
+Semantic similarity can miss code when the query and implementation use
+different terminology. To investigate this, I added keyword search and
+hybrid search. Keyword search uses BM25 to rank chunks based on terms in
+their text and file paths. Hybrid search combines the keyword and vector
+rankings using reciprocal rank fusion.
+
+I compared all three modes using four questions against the same
+224-chunk repository index. With reranking disabled, hybrid search found
+the intended evidence for three of the four questions within its top five
+results. The remaining question asked whether a retrieved snippet could
+override Gemini's instructions. Investigation showed that the file
+containing the answer had been excluded by a local ignore rule. After I
+added an exception and rebuilt the index, the relevant chunk ranked first
+in hybrid search. Since the indexed content changed, this was a corpus
+correction rather than a ranking-only improvement.
+
+I also tested optional query expansion, which adds weighted synonyms to
+keyword search. It improved some results but pushed another target outside
+the top three. For that reason, query expansion remains opt-in.
+
+\subsection{First AI Add-On: Local Laya Reranking}
+
+The first optional AI add-on uses Laya (which is a system one model) to test the relevance of the
+retrieved candidates. Laya can run locally, thus supporting the first critical infrastructure choice.
+
+For each candidate, Laya receives the user's question and a relevance
+rubric. It assigns one of three labels:
+
+\begin{itemize}
+    \item \texttt{direct}: the chunk contains the requested implementation,
+    definition, configuration, or historical evidence.
+    \item \texttt{related}: the chunk provides useful context, but does
+    not establish the answer.
+    \item \texttt{irrelevant}: the chunk only shares keywords or concerns
+    unrelated behavior.
+\end{itemize}
+
+The rubric essentially asks Laya to judge the given chunk and to match the
+intent of the question instead of relying only on shared words. This
+add-on addresses a limitation of the baseline: a highly ranked vector result
+may still be unrelated to the user's question. However, it is a relevance judgment
+ and does not prove that a chunk is factually correct.
+
+\subsection{Second AI Add-On: Gemini Reranking}
+
+The second optional AI add-on uses the Gemini API for the same relevance
+classification task. GitTrace sends the query and small batches of
+candidates, including their paths, line ranges, and text. The prompt
+instructs Gemini to classify each candidate as \texttt{direct},
+\texttt{related}, or \texttt{irrelevant}, and to treat candidate text as
+untrusted data rather than instructions.
+
+Gemini is asked to return structured JSON containing a decision and
+confidence for every candidate. For example, the requested output has the
+following form:
+
+\begin{verbatim}
+{
+  "decisions": [
+    {"index": 0, "relevance": "direct", "confidence": 0.9}
+  ]
+}
+\end{verbatim}
+
+This is an example of the response format, not a recorded model response.
+Unlike Laya, Gemini requires an API key and an external service. Both
+rerankers use the same client interface, and users can disable reranking
+with \texttt{--no-laya}. If the service cannot be reached, GitTrace warns
+the user and displays the retrieval results without reranking.
+
+\subsection{Persistent and Incremental Indexing}
+
+Encoding every historical code chunk is expensive, so I added a local
+SQLite index to save chunks and embeddings between runs. When the
+repository has not changed, GitTrace can load the existing index instead
+of repeating the history walk and encoding. When new commits are added,
+it can process the new history and embed unseen file states.
+
+I validated incremental indexing with temporary repositories. In one
+test, adding a file required one embedding call during refresh, compared
+with two calls for a clean rebuild. The resulting chunk and occurrence
+rows matched the clean rebuild. A separate empty commit test required
+zero embedding calls. 
+
+\section{Current State of Deployment}
+GitTrace is a working prototype at the current phase. So, it can be built and run locally. The user can select a git repo, index through its commit history, and use natural-language queries. All-in-all, I am quite pleased with where the project has arrived at this point.
+
+I have example queries and tests for a potential user to verify if it is a useful tool for them. The user could even complete a sample evaluation that I have available so they don't need to test on their own codebase first. The biggest hurdle is guiding the user through the process of downloading a useful embedding model and installing the necessary libraries for their system. I still need to implement an automatic installer for cases of inexperienced developers.
+
+Before a larger user study, I still need to receive participant responses and determine the utility of GitTrace in general and if there are any other features that need to be added (or taken). As I said above, the set up still needs work so that the user doesn't require so much cognitive overhead when installing. One of the largest hurdles is how slow the indexing of the git commit history is on the first round of embedding the code. I need to figure out a faster method of loading large code repositories on the first build of the user's codebase.
+
+Lastly, I need to measure the reranker quality. This requires capturing Laya and Gemini input-outputs and compare their decisions versus labeled examples. The current labeled data is a seed dataset, and is not used for fine-tuning.
+
+\section{Plan for the Final Report}
+
+GitTrace evolved from a local vector-search baseline into a prototype
+with keyword and hybrid search, optional AI reranking, and persistent
+indexing. These changes responded to two findings: semantically similar
+results were not always relevant, and repeatedly encoding repository
+history was slow. Testing also showed that excluded files can cause
+retrieval failures, making index coverage important to explain.
+
+Human-centered AI principles shaped these choices. Users can control
+retrieval and reranking, run the core system locally, and inspect the
+file and commit behind each result. These features support privacy,
+transparency, and human judgment rather than asking users to trust a
+similarity score alone.
+
+During the next two weeks, I will bring the checkpoint results together,
+collect participant feedback if possible, and prepare the report and
+presentation. I will show the system's progress alongside its
+limitations, including the small evaluation set and the need to test
+reranker accuracy. The project may contribute to HCAI by exploring how
+AI code search can provide evidence that developers can inspect and
+verify.
+
+\end{document}

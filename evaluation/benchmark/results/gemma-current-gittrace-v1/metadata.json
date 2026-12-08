@@ -1,0 +1,18 @@
+{
+  "repo": "gittrace",
+  "snapshot": "55aa19664c71ab3f481ad680e4e4a0d255b9c7a6",
+  "scope": "current",
+  "retrieval_mode": "hybrid",
+  "top_k": 5,
+  "query_format": "raw",
+  "query_expansion": false,
+  "reranker": false,
+  "gemma_model": "hf.co/axteam/gemma-4-E2B-it-GGUF:Q4_K_M",
+  "gemma_endpoint": "http://127.0.0.1:11434/api/chat",
+  "embedding_model": "/Users/stovetop/Projects/personal/GitTrace/GitTrace/chunkdb/embedder/jina-embeddings-v2-base-code-Q4_K_M.gguf",
+  "embedding_sha256": "cc1b9c936e806c5b3a4fa437903cd538ff9839e948870cb44be49825fe00fee1",
+  "binary": "/Users/stovetop/Projects/personal/GitTrace/build-release/GitTrace",
+  "binary_sha256": "eab4f4ecd2eb5b28134f58159cae4574232a26aac8e00e283d2c018498efd537",
+  "questions_sha256": "23eab664b8990cbbeec35a8671e7a23c45b018ad17f09f2c488c89136309b8a6",
+  "source_head": "6204209abbe8d79731226acb5de063655303b321"
+}

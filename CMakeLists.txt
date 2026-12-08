@@ -57,6 +57,7 @@ add_subdirectory(llama.cpp)
 add_executable(GitTrace
     main.cc
     GitTrace/laya_client.cpp
+    GitTrace/gemma_client.cpp
     GitTrace/chunkdb/chunkdb.cpp
     GitTrace/chunkdb/retrieval.cpp
     GitTrace/chunkdb/index_store.cpp

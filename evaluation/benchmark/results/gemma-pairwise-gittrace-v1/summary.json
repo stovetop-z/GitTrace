@@ -1,0 +1,60 @@
+{
+  "pairs": 28,
+  "questions_with_pairs": 6,
+  "counts": {
+    "labeled_preferred": 27,
+    "unjudged_preferred": 0,
+    "tie": 0,
+    "inconsistent": 1,
+    "error": 0
+  },
+  "retrieval_rank_prefers_labeled": 17,
+  "retrieval_rank_prefers_labeled_rate": 0.6071428571428571,
+  "gemma_labeled_rate_among_consistent_decisions": 1.0,
+  "retrieval_labeled_rate_on_same_consistent_pairs": 0.6296296296296297,
+  "by_question": {
+    "gt-01": {
+      "labeled_preferred": 4,
+      "unjudged_preferred": 0,
+      "tie": 0,
+      "inconsistent": 0,
+      "error": 0
+    },
+    "gt-02": {
+      "labeled_preferred": 4,
+      "unjudged_preferred": 0,
+      "tie": 0,
+      "inconsistent": 0,
+      "error": 0
+    },
+    "gt-04": {
+      "labeled_preferred": 4,
+      "unjudged_preferred": 0,
+      "tie": 0,
+      "inconsistent": 0,
+      "error": 0
+    },
+    "gt-07": {
+      "labeled_preferred": 5,
+      "unjudged_preferred": 0,
+      "tie": 0,
+      "inconsistent": 1,
+      "error": 0
+    },
+    "gt-08": {
+      "labeled_preferred": 6,
+      "unjudged_preferred": 0,
+      "tie": 0,
+      "inconsistent": 0,
+      "error": 0
+    },
+    "gt-09": {
+      "labeled_preferred": 4,
+      "unjudged_preferred": 0,
+      "tie": 0,
+      "inconsistent": 0,
+      "error": 0
+    }
+  },
+  "note": "Nonmatching chunks are unjudged, not verified negatives. Ties, order disagreements and errors are excluded from the conditional Gemma rate."
+}

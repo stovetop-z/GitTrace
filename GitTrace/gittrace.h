@@ -22,8 +22,13 @@ struct GitTraceProgress
 
 class TreeSitter;
 
+enum class RepositoryScope { History, Head, Worktree };
+enum class FileType { All, Code };
+
 struct GitTraceMetrics
 {
+    std::string repository_scope = "history";
+    std::string file_type = "all";
     uint64_t commits_visited = 0;
     uint64_t unique_file_versions = 0;
     uint64_t parsed_files = 0;
@@ -58,10 +63,11 @@ private:
     git_repository* repo;
     ChunkDB chunkdb;
     char* repo_path;
-    int error;
     bool initialized;
     bool activate_chunkdb;
     std::string index_path_override;
+    RepositoryScope scope = RepositoryScope::History;
+    FileType file_type = FileType::All;
     GitTraceMetrics metrics;
     std::function<void(const GitTraceProgress&)> progress_callback;
 
@@ -80,10 +86,18 @@ public:
                                          RetrievalMode mode = RetrievalMode::Hybrid,
                                          bool expand_query_terms = false);
 
-    std::string lastError();
     const GitTraceMetrics& getMetrics() const { return metrics; }
     std::string indexStatus() const;
     void setIndexPath(const std::string& path) { index_path_override = path; }
+    void setScope(RepositoryScope value) {
+        scope = value;
+        metrics.repository_scope = value == RepositoryScope::History ? "history"
+            : value == RepositoryScope::Head ? "head" : "current";
+    }
+    void setFileType(FileType value) {
+        file_type = value;
+        metrics.file_type = value == FileType::Code ? "code" : "all";
+    }
     void setEmbeddingModel(const std::string& path) {
         chunkdb.setModelPath(path);
         metrics.embedding_model_path = path;

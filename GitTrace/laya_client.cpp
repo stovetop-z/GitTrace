@@ -7,6 +7,7 @@
 #include <memory>
 #include <string>
 #include <unordered_map>
+#include <unordered_set>
 #include <utility>
 
 using nlohmann::json;
@@ -115,10 +116,15 @@ bool LayaClient::rerank(const std::string& query,
         }
 
         results.reserve(document["results"].size());
+        std::unordered_set<std::string> seen_ids;
         for (const json& item : document["results"]) {
             const std::string id = item.at("id").get<std::string>();
             const auto candidate = by_id.find(id);
-            if (candidate == by_id.end()) continue;
+            if (candidate == by_id.end() || !seen_ids.insert(id).second) {
+                error = "Reranker response contained an unknown or duplicate candidate ID";
+                results.clear();
+                return false;
+            }
 
             LayaMatch match;
             match.match = candidate->second;

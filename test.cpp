@@ -180,9 +180,37 @@ static bool indexStoreRoundTripPass(const fs::path& path)
     return true;
 }
 
+static bool singleSnapshotAlignmentPass()
+{
+    std::vector<Chunk> source;
+    source.emplace_back(0, std::vector<float>{1.0f, 0.0f}, "one", "head", "file.cpp", 1, 1, 10, "function", 0, 0);
+    source.emplace_back(1, std::vector<float>{1.0f, 0.0f}, "two", "head", "file.cpp", 3, 3, 10, "function", 0, 1);
+    ChunkDB db;
+    db.replaceChunks(source);
+    db.alignHistoricalChunks(true);
+    const auto historical = db.getChunks();
+    db.replaceChunks(source);
+    db.alignHistoricalChunks(false);
+    const auto& snapshot = db.getChunks();
+    if (snapshot.size() != historical.size()) return false;
+    for (std::size_t i = 0; i < snapshot.size(); ++i) {
+        if (snapshot[i].id != historical[i].id || snapshot[i].input != historical[i].input ||
+            snapshot[i].lineage_depth != historical[i].lineage_depth) return false;
+    }
+    source[1].commit_time = 20;
+    db.replaceChunks(source);
+    db.alignHistoricalChunks(true);
+    if (db.getChunks()[1].lineage_depth != 1) return false;
+    return true;
+}
+
 int main()
 {
     if (!lexicalFixturesPass()) return 1;
+    if (!singleSnapshotAlignmentPass()) {
+        std::cerr << "Single-snapshot alignment differed or historical lineage was lost\n";
+        return 1;
+    }
 
     const auto nonce = std::chrono::steady_clock::now().time_since_epoch().count();
     const fs::path root = fs::temp_directory_path() /

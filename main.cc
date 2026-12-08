@@ -1,5 +1,6 @@
 #include "GitTrace/gittrace.h"
 #include "GitTrace/laya_client.h"
+#include "GitTrace/gemma_client.h"
 
 #include <cstdint>
 #include <algorithm>
@@ -11,6 +12,7 @@
 #include <iomanip>
 #include <iostream>
 #include <limits>
+#include <memory>
 #include <sstream>
 #include <string>
 #include <chrono>
@@ -34,6 +36,7 @@
 namespace
 {
 int saved_stdout_fd = -1;
+int saved_stderr_fd = -1;
 std::vector<double> query_timings_ms;
 
 struct QueryTimer
@@ -54,16 +57,26 @@ bool redirect_startup_output()
 
     saved_stdout_fd = gittrace_dup(gittrace_fileno(stdout));
     if (saved_stdout_fd < 0) return false;
+    saved_stderr_fd = gittrace_dup(gittrace_fileno(stderr));
+    if (saved_stderr_fd < 0) {
+        gittrace_close(saved_stdout_fd);
+        saved_stdout_fd = -1;
+        return false;
+    }
     if (!std::freopen("dev.log", "a", stdout)) {
         gittrace_dup2(saved_stdout_fd, gittrace_fileno(stdout));
         gittrace_close(saved_stdout_fd);
+        gittrace_close(saved_stderr_fd);
         saved_stdout_fd = -1;
+        saved_stderr_fd = -1;
         return false;
     }
     if (gittrace_dup2(gittrace_fileno(stdout), gittrace_fileno(stderr)) < 0) {
         gittrace_dup2(saved_stdout_fd, gittrace_fileno(stdout));
         gittrace_close(saved_stdout_fd);
+        gittrace_close(saved_stderr_fd);
         saved_stdout_fd = -1;
+        saved_stderr_fd = -1;
         return false;
     }
     return true;
@@ -80,6 +93,11 @@ void restore_console_output()
         gittrace_close(saved_stdout_fd);
         saved_stdout_fd = -1;
     }
+    if (saved_stderr_fd >= 0) {
+        gittrace_dup2(saved_stderr_fd, gittrace_fileno(stderr));
+        gittrace_close(saved_stderr_fd);
+        saved_stderr_fd = -1;
+    }
 }
 
 void print_usage(const char* program)
@@ -87,20 +105,26 @@ void print_usage(const char* program)
     std::cout << "Usage: " << program << " [options] [repository-path]\n"
               << "\nOptions:\n"
               << "  -r, --repo PATH      Repository to scan (default: current directory)\n"
+              << "      --scope S        Search current working tree, head, or history (default)\n"
+              << "      --type T         Index all text (default) or code only (alias: file)\n"
               << "      --no-embeddings  Skip model loading and embedding generation\n"
               << "      --list           Print each unique file version found\n"
               << "      --top-k N        Number of similar chunks per query (default: 5)\n"
               << "      --query-format F Embedding format: raw (default) or instructed\n"
               << "      --retrieval-mode M Search with vector, keyword, or hybrid (default)\n"
               << "      --query-expansion  Add weighted code-search synonyms (default: off)\n"
+              << "      --gemma-query    Transform natural language into a code-like search query\n"
+              << "      --gemma-url URL  Ollama chat endpoint (default: http://127.0.0.1:11434/api/chat)\n"
+              << "      --gemma-model ID Ollama model name for query transformation\n"
               << "      --query TEXT     Run one query after indexing; may be repeated\n"
               << "      --profile PATH   Write indexing counts and stage timings as JSON\n"
               << "      --rebuild-index  Ignore and replace the local cached index\n"
               << "      --index-status   Show whether the local index matches current inputs\n"
-              << "      --index PATH     Set SQLite index file (default: REPO/.gittrace/index.sqlite)\n"
+              << "      --index PATH     Set SQLite index file (default: scope-specific in .gittrace)\n"
               << "      --embedding-model PATH  Select GGUF embedding model\n"
-              << "      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\n"
-              << "      --no-laya        Show retrieval results without reranking\n"
+              << "      --rerank         Use the configured Laya or Gemini reranker (default: off)\n"
+              << "      --laya-url URL   Set reranker endpoint and enable reranking\n"
+              << "      --no-laya        Disable reranking (legacy alias)\n"
               << "      --no-interactive  Finish after indexing without starting the query prompt\n"
               << "      --version        Show the build revision\n"
               << "  -h, --help           Show this help\n"
@@ -154,16 +178,27 @@ void print_match(const ChunkMatch& match, std::size_t rank,
 void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,
                bool use_laya, const std::string& laya_url,
                bool use_retrieval_instruction, RetrievalMode retrieval_mode,
-               bool expand_query_terms, LayaClient& laya)
+               bool expand_query_terms, LayaClient& laya, const GemmaClient* gemma)
 {
     QueryTimer query_timer;
+    std::string retrieval_query = query;
+    if (gemma) {
+        std::string transformed, error;
+        if (gemma->transform(query, transformed, error)) {
+            retrieval_query = std::move(transformed);
+            std::cout << "Generated search query:\n" << retrieval_query << '\n';
+        } else {
+            std::cerr << "Warning: Gemma query transformation failed (" << error
+                      << "); searching the original query.\n";
+        }
+    }
     const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
         : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
     const std::size_t candidate_k = use_laya
         ? (top_k >= 16 ? 32 : top_k * 2)
         : top_k;
     const std::vector<ChunkMatch> matches = trace.searchChunks(
-        query, candidate_k, use_retrieval_instruction, retrieval_mode,
+        retrieval_query, candidate_k, use_retrieval_instruction, retrieval_mode,
         expand_query_terms);
     if (matches.empty()) {
         std::cout << "No matching chunks found.\n";
@@ -204,7 +239,7 @@ void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,
 void run_query_prompt(GitTrace& trace, std::size_t top_k,
                       bool use_laya, const std::string& laya_url,
                       bool use_retrieval_instruction, RetrievalMode retrieval_mode,
-                      bool expand_query_terms)
+                      bool expand_query_terms, const GemmaClient* gemma)
 {
     LayaClient laya(laya_url);
     const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
@@ -222,14 +257,14 @@ void run_query_prompt(GitTrace& trace, std::size_t top_k,
         }
         if (query.empty()) continue;
         run_query(trace, query, top_k, use_laya, laya_url,
-                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya, gemma);
     }
 }
 
 void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queries,
                           std::size_t top_k, bool use_laya, const std::string& laya_url,
                           bool use_retrieval_instruction, RetrievalMode retrieval_mode,
-                          bool expand_query_terms)
+                          bool expand_query_terms, const GemmaClient* gemma)
 {
     LayaClient laya(laya_url);
     const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
@@ -239,7 +274,7 @@ void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queri
     for (const std::string& query : queries) {
         std::cout << "\nQuery: " << query << '\n';
         run_query(trace, query, top_k, use_laya, laya_url,
-                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya, gemma);
     }
 }
 
@@ -276,6 +311,8 @@ bool write_profile(const std::string& path, const std::string& repository,
     if (!out) return false;
     out << "{\n"
         << "  \"repository\": \"" << json_escape(repository) << "\",\n"
+        << "  \"repository_scope\": \"" << metrics.repository_scope << "\",\n"
+        << "  \"file_type\": \"" << metrics.file_type << "\",\n"
         << "  \"init_ms\": " << init_ms << ",\n"
         << "  \"history_walk_ms\": " << metrics.history_walk_ms << ",\n"
         << "  \"embedding_model_load_ms\": " << metrics.embedding_model_load_ms << ",\n"
@@ -320,12 +357,17 @@ int main(int argc, char* argv[])
     bool embeddings_enabled = true;
     bool list_blobs = false;
     bool interactive_enabled = true;
-    bool use_laya = true;
+    bool use_laya = false;
     bool use_retrieval_instruction = false;
     bool rebuild_index = false;
     bool index_status_requested = false;
+    RepositoryScope repository_scope = RepositoryScope::History;
+    FileType file_type = FileType::All;
     RetrievalMode retrieval_mode = RetrievalMode::Hybrid;
     bool expand_query_terms = false;
+    bool use_gemma_query = false;
+    std::string gemma_url = "http://127.0.0.1:11434/api/chat";
+    std::string gemma_model = "hf.co/axteam/gemma-4-E2B-it-GGUF:Q4_K_M";
     std::size_t top_k = 5;
     std::vector<std::string> queries;
     std::string profile_path;
@@ -370,6 +412,36 @@ int main(int argc, char* argv[])
             embeddings_enabled = false;
             continue;
         }
+        if (arg == "--scope") {
+            if (i + 1 >= argc) {
+                std::cerr << "Error: --scope must be current, head, or history.\n";
+                return 2;
+            }
+            const std::string value = argv[++i];
+            if (value == "current") repository_scope = RepositoryScope::Worktree;
+            else if (value == "head") repository_scope = RepositoryScope::Head;
+            else if (value == "history") repository_scope = RepositoryScope::History;
+            else {
+                std::cerr << "Error: --scope must be current, head, or history.\n";
+                return 2;
+            }
+            continue;
+        }
+        if (arg == "--type" || arg.rfind("--type=", 0) == 0) {
+            std::string value;
+            if (arg == "--type") {
+                if (i + 1 < argc) value = argv[++i];
+            } else {
+                value = arg.substr(7);
+            }
+            if (value == "all") file_type = FileType::All;
+            else if (value == "code" || value == "file") file_type = FileType::Code;
+            else {
+                std::cerr << "Error: --type must be all, code, or file.\n";
+                return 2;
+            }
+            continue;
+        }
         if (arg == "--list") {
             list_blobs = true;
             continue;
@@ -406,6 +478,10 @@ int main(int argc, char* argv[])
             use_laya = false;
             continue;
         }
+        if (arg == "--rerank") {
+            use_laya = true;
+            continue;
+        }
         if (arg == "--query-format") {
             if (i + 1 >= argc || (std::string(argv[i + 1]) != "instructed" &&
                                   std::string(argv[i + 1]) != "raw")) {
@@ -428,6 +504,19 @@ int main(int argc, char* argv[])
                 std::cerr << "Error: --retrieval-mode must be vector, keyword, or hybrid.\n";
                 return 2;
             }
+            continue;
+        }
+        if (arg == "--gemma-query") {
+            use_gemma_query = true;
+            continue;
+        }
+        if (arg == "--gemma-url" || arg == "--gemma-model") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: " << arg << " requires a non-empty value.\n";
+                return 2;
+            }
+            if (arg == "--gemma-url") gemma_url = argv[++i];
+            else gemma_model = argv[++i];
             continue;
         }
         if (arg == "--query-expansion") {
@@ -456,6 +545,7 @@ int main(int argc, char* argv[])
                 return 2;
             }
             laya_url = argv[++i];
+            use_laya = true;
             continue;
         }
         if (arg == "--top-k") {
@@ -479,6 +569,11 @@ int main(int argc, char* argv[])
         repo_was_set = true;
     }
 
+    if (use_gemma_query && !embeddings_enabled) {
+        std::cerr << "Error: --gemma-query requires embeddings to be enabled.\n";
+        return 2;
+    }
+
     if (!queries.empty() && !embeddings_enabled) {
         std::cerr << "Error: --query requires embeddings to be enabled.\n";
         return 2;
@@ -490,9 +585,22 @@ int main(int argc, char* argv[])
         std::cerr << "Could not open dev.log for writing.\n";
         return 1;
     }
+    // Model initialization may happen lazily during a query. Keep verbose
+    // llama.cpp/ggml diagnostics in the log while displaying CLI warnings.
+    std::unique_ptr<std::FILE, decltype(&std::fclose)> model_log(std::fopen("dev.log", "a"), std::fclose);
+    if (!model_log) {
+        restore_console_output();
+        std::cerr << "Could not open dev.log for model diagnostics.\n";
+        return 1;
+    }
+    llama_log_set([](ggml_log_level, const char* message, void* context) {
+        std::fputs(message, static_cast<std::FILE*>(context));
+    }, model_log.get());
     std::cout << "Opening repository: " << normalized_path.string() << '\n';
 
     GitTrace trace;
+    trace.setScope(repository_scope);
+    trace.setFileType(file_type);
     trace.setEmbeddingModel(embedding_model_path);
     const auto init_started = std::chrono::steady_clock::now();
     if (!trace.init(normalized_path.string().c_str(), embeddings_enabled)) {
@@ -514,7 +622,8 @@ int main(int argc, char* argv[])
     const double init_ms = std::chrono::duration<double, std::milli>(
         std::chrono::steady_clock::now() - init_started).count();
 
-    std::cout << "Reading Git history and parsing supported files...\n";
+    std::cout << "Reading " << (repository_scope == RepositoryScope::Worktree ? "working tree" :
+        repository_scope == RepositoryScope::Head ? "HEAD" : "Git history") << " and parsing supported files...\n";
     trace.setProgressCallback([](const GitTraceProgress& progress) {
         if (saved_stdout_fd < 0) return;
         const double elapsed_seconds = progress.elapsed_ms / 1000.0;
@@ -546,7 +655,7 @@ int main(int argc, char* argv[])
     const GitTraceMetrics& metrics = trace.getMetrics();
 
     if (list_blobs) {
-        std::cout << "\nUnique historical file versions:\n";
+        std::cout << "\nFile versions in selected scope:\n";
         for (const Blob& blob : trace.blobs) print_blob(blob);
     }
     std::cout << "GitTrace finished. Indexed " << trace.getMetrics().unique_file_versions
@@ -558,13 +667,18 @@ int main(int argc, char* argv[])
     if (!embeddings_enabled) std::cout << " Embeddings were skipped.";
     std::cout << '\n';
     restore_console_output();
+    std::cout << "Search scope: " << (repository_scope == RepositoryScope::Worktree ? "current working tree" :
+        repository_scope == RepositoryScope::Head ? "HEAD" : "history") << '\n';
+    std::cout << "File type: " << (file_type == FileType::Code ? "code" : "all text") << '\n';
+    std::unique_ptr<GemmaClient> gemma;
+    if (use_gemma_query) gemma = std::make_unique<GemmaClient>(gemma_url, gemma_model);
     if (embeddings_enabled && !queries.empty()) {
         run_one_shot_queries(trace, queries, top_k, use_laya, laya_url,
                              use_retrieval_instruction, retrieval_mode,
-                             expand_query_terms);
+                             expand_query_terms, gemma.get());
     } else if (embeddings_enabled && interactive_enabled) {
         run_query_prompt(trace, top_k, use_laya, laya_url, use_retrieval_instruction,
-                         retrieval_mode, expand_query_terms);
+                         retrieval_mode, expand_query_terms, gemma.get());
     } else {
         std::cout << "Loading complete. See dev.log for details.\n";
     }

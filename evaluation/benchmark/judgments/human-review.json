@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "reviewer": "human reviewer",
+  "inputs": {
+    "questions_sha256": "23eab664b8990cbbeec35a8671e7a23c45b018ad17f09f2c488c89136309b8a6",
+    "candidate_capture_sha256": "e8d48182c9013fc3f1d70521086ea53eb932f5acb95ed001010d0870c7194d6f"
+  },
+  "judgments": {
+    "gt-01:47": {
+      "question_id": "gt-01",
+      "id": "47",
+      "label": "direct",
+      "reason": "",
+      "reviewed_at_utc": "2026-12-07T23:50:54.778299+00:00"
+    },
+    "gt-01:310": {
+      "question_id": "gt-01",
+      "id": "310",
+      "label": "related",
+      "reason": "",
+      "reviewed_at_utc": "2026-12-07T23:51:41.013618+00:00"
+    },
+    "gt-01:14": {
+      "question_id": "gt-01",
+      "id": "14",
+      "label": "related",
+      "reason": "",
+      "reviewed_at_utc": "2026-12-07T23:51:57.198732+00:00"
+    },
+    "gt-01:77": {
+      "question_id": "gt-01",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "",
+      "reviewed_at_utc": "2026-12-07T23:52:18.718468+00:00"
+    }
+  }
+}

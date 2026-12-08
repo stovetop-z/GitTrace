@@ -1,0 +1,60 @@
+id,condition,precision_at_5,recall_at_5,rr_at_5,first_relevant_rank,generated_query
+gt-01,original,0.2,1.0,0.2,5,
+gt-02,original,0.2,1.0,1.0,1,
+gt-03,original,0.0,0.0,0.0,,
+gt-04,original,0.2,1.0,1.0,1,
+gt-05,original,0.0,0.0,0.0,,
+gt-06,original,0.0,0.0,0.0,,
+gt-07,original,0.4,1.0,0.5,2,
+gt-08,original,0.4,1.0,1.0,1,
+gt-09,original,0.2,1.0,0.25,4,
+gt-01,gemma,0.0,0.0,0.0,,"function rank_chunks(chunks, lineage_depth):
+    similarity = calculate_cosine_similarity(chunks)
+    adjusted_score = similarity * adjust_by_lineage_depth(similarity, lineage_depth)
+    return sort(chunks, adjusted_score)"
+gt-02,gemma,0.2,1.0,1.0,1,"function GitTraceLoadRule(repoPath):
+  load .gittraceignore from repoPath before scan"
+gt-03,gemma,0.2,1.0,0.25,4,"function GitTraceWalk(tree, ignore_rules) -> path_with_exclusions
+    for current_node in tree
+        if is_excluded(current_node, ignore_rules)
+            continue
+        result.append(current_node)
+        for child in current_node.children
+            GitTraceWalk(child, ignore_rules)
+    return result"
+gt-04,gemma,0.2,1.0,1.0,1,"function GitTrace.distinguish(blob_A, path_A, blob_B, path_B) {
+  if (blob_A.content == blob_B.content && path_A != path_B) {
+    // logic for distinguishing identical content at different paths
+  }
+}"
+gt-05,gemma,0.0,0.0,0.0,,"function startup(db_path) {
+  if exists compatible_index(db_path) {
+    load_saved_index(db_path);
+  }
+}"
+gt-06,gemma,0.0,0.0,0.0,,"function swap_sqlite_index(index_name, new_index_data):
+  allocate_new_location(new_index_data)
+  update_page_pointers(index_name, new_index_location)
+  commit_transaction()"
+gt-07,gemma,0.4,1.0,1.0,1,"function calculate_bm25(query_terms, document_terms, document_lengths, doc_freqs, idf) {
+    for each term in query_terms {
+        score = 0
+        for each document in documents {
+            term_freq = get_term_frequency(document, term)
+            doc_length = document_lengths[document_id]
+            idf_term = idf[term]
+            score += (term_freq * idf_term) / (term_freq + k * (1 - b + b * (doc_length / avg_doc_length)))
+        }
+        return score
+    }
+}"
+gt-08,gemma,0.4,1.0,1.0,1,"FUNCTION hybrid_retrieval(vectors, keywords):
+  score_vector = rank(vectors)
+  score_keyword = rank(keywords)
+  combined_score = combine(score_vector, score_keyword)
+  RETURN combined_score"
+gt-09,gemma,0.2,1.0,0.5,2,"function show_results(service_status)
+  if service_status == UNREACHABLE
+    return display_error_state()
+  else
+    return retrieve_results()"

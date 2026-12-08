@@ -1,0 +1,27 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: In commit f086dc0d275ab2f152d2e81d4398e5a8bcd0d897, how did tm_format_checker change its representation and checks for a missing timezone compared with its parent?
+Reranker assessing 10 candidates...
+Reranker accepted 10/10 candidates as relevant.
+
+1. include/fmt/chrono.h:919-920  score=20.1169  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.364)  commit=40626af88bd7df9a5fb80be7b25ac85b122d6c21
+constexpr explicit tm_format_checker(bool has_timezone)
+      : has_timezone_(has_timezone) {}
+
+2. include/fmt/chrono.h:919-920  score=20.1169  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.364)  commit=7b59df4119bccdbf32374ab100ba42db927cfa5a
+constexpr explicit tm_format_checker(bool has_timezone)
+      : has_timezone_(has_timezone) {}
+
+3. include/fmt/chrono.h:919-920  score=20.1169  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.364)  commit=b8192d233a4015144ba42be201ba15d9af8dfbdb
+constexpr explicit tm_format_checker(bool has_timezone)
+      : has_timezone_(has_timezone) {}
+
+4. include/fmt/chrono.h:919-920  score=20.1169  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.364)  commit=bd9554a29e26106cdc3dd1e1e81e85a4a4bca93e
+constexpr explicit tm_format_checker(bool has_timezone)
+      : has_timezone_(has_timezone) {}
+
+5. include/fmt/chrono.h:919-920  score=20.1169  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.364)  commit=ed0d216f7e3cb238b7651efefed4202cfb548af7
+constexpr explicit tm_format_checker(bool has_timezone)
+      : has_timezone_(has_timezone) {}

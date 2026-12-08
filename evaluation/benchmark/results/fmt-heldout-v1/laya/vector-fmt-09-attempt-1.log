@@ -1,0 +1,50 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How does the range trait exclude types recognized by to_string_view?
+Reranker assessing 10 candidates...
+Reranker accepted 9/10 candidates as relevant.
+
+1. include/fmt/ranges.h:605-617  score=0.4637  cosine=0.4637  lineage-adjusted=0.4637  relevance=direct (confidence=0.458)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto format(range_type& range, FormatContext& ctx) const
+      -> decltype(ctx.out()) {
+    auto out = ctx.out();
+    if (detail::const_check(range_format_kind<R, Char>::value ==
+                            range_format::debug_string))
+      *out++ = '"';
+    out = underlying_.format(
+        string_type{detail::range_begin(range), detail::range_end(range)}, ctx);
+    if (detail::const_check(range_format_kind<R, Char>::value ==
+                            range_format::debug_string))
+      *out++ = '"';
+    return out;
+  }
+
+2. include/fmt/ranges.h:520-523  score=0.4253  cosine=0.4253  lineage-adjusted=0.4253  relevance=direct (confidence=0.453)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto format(range_type& range, FormatContext& ctx) const
+      -> decltype(ctx.out()) {
+    return range_formatter_.format(range, ctx);
+  }
+
+3. include/fmt/ranges.h:607-619  score=0.4174  cosine=0.4706  lineage-adjusted=0.4174  relevance=direct (confidence=0.395)  commit=37e64747189aa75082630ac01404666d7186ba80
+auto format(range_type& range, FormatContext& ctx) const
+      -> decltype(ctx.out()) {
+    auto out = ctx.out();
+    if (detail::const_check(range_format_kind<R, Char>::value ==
+                            range_format::debug_string))
+      *out++ = '"';
+    out = underlying_.format(
+        string_type{detail::range_begin(range), detail::range_end(range)}, ctx);
+    if (detail::const_check(range_format_kind<R, Char>::value ==
+                            range_format::debug_string))
+      *out++ = '"';
+    return out;
+  }
+
+4. include/fmt/ranges.h:372-372  score=0.4383  cosine=0.4383  lineage-adjusted=0.4383  relevance=related (confidence=0.446)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+struct range_formatter
+
+5. include/fmt/ranges.h:406-406  score=0.4265  cosine=0.4265  lineage-adjusted=0.4265  relevance=related (confidence=0.405)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+FMT_CONSTEXPR range_formatter() {}
+Embedding backend: automatic device selection (4 threads).

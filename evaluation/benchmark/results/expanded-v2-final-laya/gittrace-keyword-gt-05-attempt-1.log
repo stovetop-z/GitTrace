@@ -1,0 +1,102 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: What happens when startup finds a compatible saved index in SQLite?
+Reranker assessing 10 candidates...
+Reranker accepted 5/10 candidates as relevant.
+
+1. GitTrace/chunkdb/index_store.cpp:113-140  score=11.8413  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.419)  commit=43a49a5ab34127612f7926a775636172467c401d
+bool load(const std::string& path, const std::string& manifest,
+          std::vector<Chunk>& chunks, std::string& error,
+          bool allow_head_change, std::string* stored_manifest)
+{
+    if (!std::filesystem::exists(path)) return false;
+    Database database;
+    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {
+        error = database.handle ? sqlite3_errmsg(database.handle) : "could not open SQLite index";
+        return false;
+    }
+    if (!current_schema(database.handle, error)) return false;
+    sqlite3_stmt* statement = nullptr;
+    if (!prepare(database.handle, "SELECT value FROM manifest WHERE key='fingerprint'",
+                 &statement, error)) return false;
+    const int manifest_result = sqlite3_step(statement);
+    const std::string stored = manifest_result == SQLITE_ROW ? column_text(statement, 0) : "";
+    if (stored_manifest && manifest_result == SQLITE_ROW) *stored_manifest = stored;
+    const bool compatible = manifest_result == SQLITE_ROW &&
+        (manifest == stored || (allow_head_change &&
+         stored.compare(0, manifest.size(), manifest) == 0 &&
+         stored.size() > manifest.size() && stored[manifest.size()] == ';'));
+    sqlite3_finalize(statement);
+    if (!compatible) {
+        error = manifest_result == SQLITE_ROW ? "index configuration fingerprint changed" :
+                                                "index manifest is missing";
+        return false;
+    }
+
+
+2. GitTrace/gittrace.cpp:640-654  score=9.6951  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.403)  commit=43a49a5ab34127612f7926a775636172467c401d
+std::string GitTrace::indexStatus() const
+{
+    if (!repo || !repo_path) return "Repository is not initialized";
+    const char* workdir = git_repository_workdir(repo);
+    const std::filesystem::path root = workdir && *workdir
+        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
+    const std::filesystem::path path = index_path_override.empty()
+        ? root / ".gittrace" / "index.sqlite"
+        : std::filesystem::absolute(index_path_override);
+    const auto status = gittrace::index::inspect(path.string(), cache_manifest(repo, root));
+    if (!status.exists) return "No local index at " + path.string() + " (" + status.detail + ")";
+    return std::string(status.compatible ? "Index ready" : "Index stale") + ": " +
+           std::to_string(status.chunks) + " chunks at " + path.string() +
+           " (" + status.detail + ")";
+}
+
+3. main.cc:72-83  score=7.7694  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.391)  commit=43a49a5ab34127612f7926a775636172467c401d
+void restore_console_output()
+{
+    std::cout.flush();
+    std::cerr.flush();
+    std::fflush(stdout);
+    std::fflush(stderr);
+    if (saved_stdout_fd >= 0) {
+        gittrace_dup2(saved_stdout_fd, gittrace_fileno(stdout));
+        gittrace_close(saved_stdout_fd);
+        saved_stdout_fd = -1;
+    }
+}
+
+4. GitTrace/chunkdb/index_store.h:24-30  score=8.3095  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.379)  commit=43a49a5ab34127612f7926a775636172467c401d
+struct Status
+{
+    bool exists = false;
+    bool compatible = false;
+    std::size_t chunks = 0;
+    std::string detail;
+}
+
+5. main.cc:33-55  score=12.4329  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.364)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+bool redirect_startup_output()
+{
+    std::cout.flush();
+    std::cerr.flush();
+    std::fflush(stdout);
+    std::fflush(stderr);
+
+    saved_stdout_fd = gittrace_dup(gittrace_fileno(stdout));
+    if (saved_stdout_fd < 0) return false;
+    if (!std::freopen("dev.log", "a", stdout)) {
+        gittrace_dup2(saved_stdout_fd, gittrace_fileno(stdout));
+        gittrace_close(saved_stdout_fd);
+        saved_stdout_fd = -1;
+        return false;
+    }
+    if (gittrace_dup2(gittrace_fileno(stdout), gittrace_fileno(stderr)) < 0) {
+        gittrace_dup2(saved_stdout_fd, gittrace_fileno(stdout));
+        gittrace_close(saved_stdout_fd);
+        saved_stdout_fd = -1;
+        return false;
+    }
+    return true;
+}

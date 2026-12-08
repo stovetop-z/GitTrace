@@ -1,0 +1,331 @@
+
+gittrace: 9 questions at 55aa19664c71ab3f481ad680e4e4a0d255b9c7a6
+  Running gittrace/vector/no_rerank
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+    Query: What happens when startup finds a compatible saved index in SQLite?
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace/vector/no_rerank in 1.6s (exit 0)
+  Running gittrace/keyword/no_rerank
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+    Query: What happens when startup finds a compatible saved index in SQLite?
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace/keyword/no_rerank in 0.0s (exit 0)
+  Running gittrace/hybrid/no_rerank
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+    Query: What happens when startup finds a compatible saved index in SQLite?
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace/hybrid/no_rerank in 0.4s (exit 0)
+
+llama_cpp: 9 questions at e87b864202f4b8158392066364d6804f016e922a
+  Running llama_cpp/vector/no_rerank
+    Embedding: 32 chunks from 32 inputs in 8 model calls | failures 0 | 14.5 chunks/s | 2.2 s
+    Embedding: 64 chunks from 64 inputs in 16 model calls | failures 0 | 9.5 chunks/s | 6.7 s
+    Embedding: 96 chunks from 96 inputs in 24 model calls | failures 0 | 7.2 chunks/s | 13.4 s
+    Embedding: 128 chunks from 128 inputs in 32 model calls | failures 0 | 6.3 chunks/s | 20.5 s
+    Embedding: 160 chunks from 160 inputs in 40 model calls | failures 0 | 5.9 chunks/s | 27.1 s
+    Embedding: 192 chunks from 192 inputs in 48 model calls | failures 0 | 5.9 chunks/s | 32.4 s
+    Embedding: 224 chunks from 224 inputs in 56 model calls | failures 0 | 6.4 chunks/s | 35.1 s
+    Embedding: 256 chunks from 256 inputs in 64 model calls | failures 0 | 6.5 chunks/s | 39.4 s
+    Embedding: 288 chunks from 288 inputs in 72 model calls | failures 0 | 6.9 chunks/s | 41.5 s
+    Embedding: 320 chunks from 320 inputs in 80 model calls | failures 0 | 7.1 chunks/s | 44.8 s
+    Embedding: 352 chunks from 352 inputs in 88 model calls | failures 0 | 6.9 chunks/s | 51.0 s
+    Embedding: 384 chunks from 384 inputs in 96 model calls | failures 0 | 6.9 chunks/s | 55.8 s
+    Embedding: 416 chunks from 416 inputs in 104 model calls | failures 0 | 7.0 chunks/s | 59.8 s
+    Embedding: 448 chunks from 448 inputs in 112 model calls | failures 0 | 7.3 chunks/s | 61.7 s
+    Embedding: 480 chunks from 480 inputs in 120 model calls | failures 0 | 7.3 chunks/s | 65.7 s
+    Embedding: 512 chunks from 512 inputs in 128 model calls | failures 0 | 7.5 chunks/s | 68.3 s
+    Embedding: 544 chunks from 544 inputs in 136 model calls | failures 0 | 7.6 chunks/s | 71.4 s
+    Embedding: 576 chunks from 576 inputs in 144 model calls | failures 0 | 7.9 chunks/s | 72.7 s
+    Embedding: 608 chunks from 608 inputs in 152 model calls | failures 0 | 8.1 chunks/s | 74.7 s
+    Embedding: 640 chunks from 640 inputs in 160 model calls | failures 0 | 8.3 chunks/s | 77.1 s
+    Embedding: 672 chunks from 672 inputs in 168 model calls | failures 0 | 8.2 chunks/s | 81.7 s
+    Embedding: 704 chunks from 704 inputs in 176 model calls | failures 0 | 8.4 chunks/s | 84.0 s
+    Embedding: 736 chunks from 736 inputs in 184 model calls | failures 0 | 8.4 chunks/s | 87.2 s
+    Embedding: 768 chunks from 768 inputs in 192 model calls | failures 0 | 8.6 chunks/s | 89.0 s
+    Embedding: 800 chunks from 800 inputs in 200 model calls | failures 0 | 8.7 chunks/s | 92.0 s
+    Embedding: 832 chunks from 832 inputs in 208 model calls | failures 0 | 9.0 chunks/s | 92.9 s
+    Embedding: 864 chunks from 864 inputs in 216 model calls | failures 0 | 9.1 chunks/s | 95.3 s
+    Embedding: 896 chunks from 896 inputs in 224 model calls | failures 0 | 9.1 chunks/s | 98.2 s
+    Embedding: 928 chunks from 928 inputs in 232 model calls | failures 0 | 9.3 chunks/s | 100.3 s
+    Embedding: 960 chunks from 960 inputs in 240 model calls | failures 0 | 9.3 chunks/s | 103.7 s
+    Embedding: 992 chunks from 992 inputs in 248 model calls | failures 0 | 9.3 chunks/s | 107.1 s
+    Embedding: 1024 chunks from 1024 inputs in 256 model calls | failures 0 | 9.0 chunks/s | 113.6 s
+    Embedding: 1056 chunks from 1056 inputs in 264 model calls | failures 0 | 8.7 chunks/s | 121.4 s
+    Embedding: 1088 chunks from 1088 inputs in 272 model calls | failures 0 | 8.2 chunks/s | 132.7 s
+    Embedding: 1120 chunks from 1120 inputs in 280 model calls | failures 0 | 8.0 chunks/s | 140.4 s
+    Embedding: 1152 chunks from 1152 inputs in 288 model calls | failures 0 | 7.8 chunks/s | 147.7 s
+    Embedding: 1184 chunks from 1184 inputs in 296 model calls | failures 0 | 7.7 chunks/s | 152.8 s
+    Embedding: 1216 chunks from 1216 inputs in 304 model calls | failures 0 | 7.3 chunks/s | 166.7 s
+    Embedding: 1248 chunks from 1248 inputs in 312 model calls | failures 0 | 7.3 chunks/s | 170.2 s
+    Embedding: 1280 chunks from 1280 inputs in 320 model calls | failures 0 | 7.4 chunks/s | 171.9 s
+    Embedding: 1312 chunks from 1312 inputs in 328 model calls | failures 0 | 7.6 chunks/s | 173.4 s
+    Embedding: 1344 chunks from 1344 inputs in 336 model calls | failures 0 | 7.7 chunks/s | 175.4 s
+    Embedding: 1376 chunks from 1376 inputs in 344 model calls | failures 0 | 7.7 chunks/s | 178.7 s
+    Embedding: 1408 chunks from 1408 inputs in 352 model calls | failures 0 | 7.8 chunks/s | 181.2 s
+    Embedding: 1440 chunks from 1440 inputs in 360 model calls | failures 0 | 7.7 chunks/s | 187.2 s
+    Embedding: 1472 chunks from 1472 inputs in 368 model calls | failures 0 | 7.5 chunks/s | 197.1 s
+    Embedding: 1504 chunks from 1504 inputs in 376 model calls | failures 0 | 7.5 chunks/s | 200.3 s
+    Embedding: 1536 chunks from 1536 inputs in 384 model calls | failures 0 | 7.7 chunks/s | 200.7 s
+    Embedding: 1568 chunks from 1568 inputs in 392 model calls | failures 0 | 7.8 chunks/s | 201.9 s
+    Embedding: 1600 chunks from 1600 inputs in 400 model calls | failures 0 | 7.9 chunks/s | 203.1 s
+    Embedding: 1632 chunks from 1632 inputs in 408 model calls | failures 0 | 8.0 chunks/s | 205.0 s
+    Embedding: 1664 chunks from 1664 inputs in 416 model calls | failures 0 | 8.1 chunks/s | 206.3 s
+    Embedding: 1696 chunks from 1696 inputs in 424 model calls | failures 0 | 8.1 chunks/s | 208.8 s
+    Embedding: 1728 chunks from 1728 inputs in 432 model calls | failures 0 | 8.1 chunks/s | 214.0 s
+    Embedding: 1760 chunks from 1760 inputs in 440 model calls | failures 0 | 8.1 chunks/s | 218.0 s
+    Embedding: 1792 chunks from 1792 inputs in 448 model calls | failures 0 | 8.1 chunks/s | 221.8 s
+    Embedding: 1824 chunks from 1824 inputs in 456 model calls | failures 0 | 8.2 chunks/s | 222.8 s
+    Embedding: 1856 chunks from 1856 inputs in 464 model calls | failures 0 | 8.3 chunks/s | 223.6 s
+    Embedding: 1888 chunks from 1888 inputs in 472 model calls | failures 0 | 8.4 chunks/s | 224.2 s
+    Embedding: 1920 chunks from 1920 inputs in 480 model calls | failures 0 | 8.5 chunks/s | 225.2 s
+    Embedding: 1952 chunks from 1952 inputs in 488 model calls | failures 0 | 8.6 chunks/s | 226.9 s
+    Embedding: 1984 chunks from 1984 inputs in 496 model calls | failures 0 | 8.7 chunks/s | 228.6 s
+    Embedding: 2016 chunks from 2016 inputs in 504 model calls | failures 0 | 8.7 chunks/s | 231.6 s
+    Embedding: 2048 chunks from 2048 inputs in 512 model calls | failures 0 | 8.8 chunks/s | 232.1 s
+    Embedding: 2080 chunks from 2080 inputs in 520 model calls | failures 0 | 8.8 chunks/s | 236.5 s
+    Embedding: 2112 chunks from 2112 inputs in 528 model calls | failures 0 | 8.8 chunks/s | 240.2 s
+    Embedding: 2144 chunks from 2144 inputs in 536 model calls | failures 0 | 8.7 chunks/s | 246.1 s
+    Embedding: 2176 chunks from 2176 inputs in 544 model calls | failures 0 | 8.6 chunks/s | 252.4 s
+    Embedding: 2208 chunks from 2208 inputs in 552 model calls | failures 0 | 8.6 chunks/s | 257.4 s
+    Embedding: 2240 chunks from 2240 inputs in 560 model calls | failures 0 | 8.6 chunks/s | 261.6 s
+    Embedding: 2272 chunks from 2272 inputs in 568 model calls | failures 0 | 8.6 chunks/s | 264.8 s
+    Embedding: 2304 chunks from 2304 inputs in 576 model calls | failures 0 | 8.7 chunks/s | 266.3 s
+    Embedding: 2336 chunks from 2336 inputs in 584 model calls | failures 0 | 8.7 chunks/s | 268.6 s
+    Embedding: 2368 chunks from 2368 inputs in 592 model calls | failures 0 | 8.7 chunks/s | 272.2 s
+    Embedding: 2400 chunks from 2400 inputs in 600 model calls | failures 0 | 8.8 chunks/s | 273.2 s
+    Embedding: 2432 chunks from 2432 inputs in 608 model calls | failures 0 | 8.8 chunks/s | 275.1 s
+    Embedding: 2464 chunks from 2464 inputs in 616 model calls | failures 0 | 8.9 chunks/s | 276.0 s
+    Embedding: 2496 chunks from 2496 inputs in 624 model calls | failures 0 | 9.0 chunks/s | 278.7 s
+    Embedding: 2528 chunks from 2528 inputs in 632 model calls | failures 0 | 9.0 chunks/s | 280.0 s
+    Embedding: 2560 chunks from 2560 inputs in 640 model calls | failures 0 | 9.1 chunks/s | 281.7 s
+    Embedding: 2592 chunks from 2592 inputs in 648 model calls | failures 0 | 9.1 chunks/s | 284.6 s
+    Embedding: 2624 chunks from 2624 inputs in 656 model calls | failures 0 | 9.2 chunks/s | 286.0 s
+    Embedding: 2656 chunks from 2656 inputs in 664 model calls | failures 0 | 9.2 chunks/s | 287.6 s
+    Embedding: 2688 chunks from 2688 inputs in 672 model calls | failures 0 | 9.1 chunks/s | 294.0 s
+    Embedding: 2720 chunks from 2720 inputs in 680 model calls | failures 0 | 9.0 chunks/s | 302.1 s
+    Embedding: 2752 chunks from 2752 inputs in 688 model calls | failures 0 | 8.9 chunks/s | 310.8 s
+    Embedding: 2784 chunks from 2784 inputs in 696 model calls | failures 0 | 8.8 chunks/s | 314.8 s
+    Embedding: 2816 chunks from 2816 inputs in 704 model calls | failures 0 | 8.9 chunks/s | 317.9 s
+    Embedding: 2848 chunks from 2848 inputs in 712 model calls | failures 0 | 8.8 chunks/s | 322.7 s
+    Embedding: 2880 chunks from 2880 inputs in 720 model calls | failures 0 | 8.9 chunks/s | 325.0 s
+    Embedding: 2912 chunks from 2912 inputs in 728 model calls | failures 0 | 8.7 chunks/s | 333.0 s
+    Embedding: 2944 chunks from 2944 inputs in 736 model calls | failures 0 | 8.8 chunks/s | 336.0 s
+    Embedding: 2976 chunks from 2976 inputs in 744 model calls | failures 0 | 8.7 chunks/s | 342.8 s
+    Embedding: 3008 chunks from 3008 inputs in 752 model calls | failures 0 | 8.6 chunks/s | 348.5 s
+    Embedding: 3040 chunks from 3040 inputs in 760 model calls | failures 0 | 8.5 chunks/s | 357.1 s
+    Embedding: 3072 chunks from 3072 inputs in 769 model calls | failures 0 | 8.3 chunks/s | 368.9 s
+    Embedding: 3104 chunks from 3104 inputs in 777 model calls | failures 0 | 8.3 chunks/s | 374.2 s
+    Embedding: 3136 chunks from 3136 inputs in 785 model calls | failures 0 | 8.2 chunks/s | 380.4 s
+    Embedding: 3168 chunks from 3168 inputs in 793 model calls | failures 0 | 8.1 chunks/s | 391.6 s
+    Embedding: 3200 chunks from 3200 inputs in 801 model calls | failures 0 | 8.1 chunks/s | 394.7 s
+    Embedding: 3232 chunks from 3232 inputs in 809 model calls | failures 0 | 8.1 chunks/s | 400.4 s
+    Embedding: 3264 chunks from 3264 inputs in 817 model calls | failures 0 | 8.1 chunks/s | 403.9 s
+    Embedding: 3296 chunks from 3296 inputs in 825 model calls | failures 0 | 8.1 chunks/s | 405.6 s
+    Embedding: 3328 chunks from 3328 inputs in 833 model calls | failures 0 | 8.2 chunks/s | 406.5 s
+    Embedding: 3360 chunks from 3360 inputs in 841 model calls | failures 0 | 8.2 chunks/s | 407.8 s
+    Embedding: 3392 chunks from 3392 inputs in 849 model calls | failures 0 | 8.3 chunks/s | 410.6 s
+    Embedding: 3424 chunks from 3424 inputs in 857 model calls | failures 0 | 8.3 chunks/s | 412.8 s
+    Embedding: 3456 chunks from 3456 inputs in 865 model calls | failures 0 | 8.3 chunks/s | 417.7 s
+    Embedding: 3488 chunks from 3488 inputs in 873 model calls | failures 0 | 8.3 chunks/s | 420.7 s
+    Embedding: 3520 chunks from 3520 inputs in 881 model calls | failures 0 | 8.3 chunks/s | 422.1 s
+    Embedding: 3552 chunks from 3552 inputs in 889 model calls | failures 0 | 8.3 chunks/s | 426.6 s
+    Embedding: 3584 chunks from 3584 inputs in 897 model calls | failures 0 | 8.2 chunks/s | 435.4 s
+    Embedding: 3616 chunks from 3616 inputs in 906 model calls | failures 0 | 8.1 chunks/s | 445.6 s
+    Embedding: 3648 chunks from 3648 inputs in 914 model calls | failures 0 | 7.9 chunks/s | 459.3 s
+    Embedding: 3680 chunks from 3680 inputs in 922 model calls | failures 0 | 7.7 chunks/s | 475.0 s
+    Embedding: 3712 chunks from 3712 inputs in 930 model calls | failures 0 | 7.8 chunks/s | 478.0 s
+    Embedding: 3744 chunks from 3744 inputs in 938 model calls | failures 0 | 7.8 chunks/s | 481.1 s
+    Embedding: 3776 chunks from 3776 inputs in 946 model calls | failures 0 | 7.8 chunks/s | 485.8 s
+    Embedding: 3808 chunks from 3808 inputs in 954 model calls | failures 0 | 7.8 chunks/s | 489.3 s
+    Embedding: 3840 chunks from 3840 inputs in 962 model calls | failures 0 | 7.8 chunks/s | 493.8 s
+    Embedding: 3872 chunks from 3872 inputs in 971 model calls | failures 0 | 7.8 chunks/s | 498.1 s
+    Embedding: 3904 chunks from 3904 inputs in 980 model calls | failures 0 | 7.8 chunks/s | 502.3 s
+    Embedding: 3936 chunks from 3936 inputs in 988 model calls | failures 0 | 7.8 chunks/s | 504.5 s
+    Embedding: 3968 chunks from 3968 inputs in 996 model calls | failures 0 | 7.8 chunks/s | 506.5 s
+    Embedding: 4000 chunks from 4000 inputs in 1004 model calls | failures 0 | 7.9 chunks/s | 509.1 s
+    Embedding: 4032 chunks from 4032 inputs in 1012 model calls | failures 0 | 7.9 chunks/s | 512.9 s
+    Embedding: 4064 chunks from 4064 inputs in 1020 model calls | failures 0 | 7.8 chunks/s | 518.3 s
+    Embedding: 4096 chunks from 4096 inputs in 1028 model calls | failures 0 | 7.8 chunks/s | 522.5 s
+    Embedding: 4128 chunks from 4128 inputs in 1036 model calls | failures 0 | 7.9 chunks/s | 524.2 s
+    Embedding: 4160 chunks from 4160 inputs in 1044 model calls | failures 0 | 7.9 chunks/s | 527.3 s
+    Embedding: 4192 chunks from 4192 inputs in 1052 model calls | failures 0 | 7.9 chunks/s | 531.3 s
+    Embedding: 4224 chunks from 4224 inputs in 1060 model calls | failures 0 | 7.9 chunks/s | 533.6 s
+    Embedding: 4256 chunks from 4256 inputs in 1068 model calls | failures 0 | 7.9 chunks/s | 537.5 s
+    Embedding: 4288 chunks from 4288 inputs in 1076 model calls | failures 0 | 7.9 chunks/s | 542.9 s
+    Embedding: 4320 chunks from 4320 inputs in 1084 model calls | failures 0 | 7.9 chunks/s | 546.9 s
+    Embedding: 4352 chunks from 4352 inputs in 1092 model calls | failures 0 | 7.9 chunks/s | 551.7 s
+    Embedding: 4384 chunks from 4384 inputs in 1100 model calls | failures 0 | 7.9 chunks/s | 554.4 s
+    Embedding: 4416 chunks from 4416 inputs in 1108 model calls | failures 0 | 7.9 chunks/s | 557.8 s
+    Embedding: 4448 chunks from 4448 inputs in 1116 model calls | failures 0 | 7.9 chunks/s | 561.2 s
+    Embedding: 4480 chunks from 4480 inputs in 1124 model calls | failures 0 | 8.0 chunks/s | 563.4 s
+    Embedding: 4512 chunks from 4512 inputs in 1132 model calls | failures 0 | 7.9 chunks/s | 568.1 s
+    Embedding: 4544 chunks from 4544 inputs in 1140 model calls | failures 0 | 8.0 chunks/s | 570.4 s
+    Embedding: 4576 chunks from 4576 inputs in 1148 model calls | failures 0 | 8.0 chunks/s | 572.2 s
+    Embedding: 4608 chunks from 4608 inputs in 1156 model calls | failures 0 | 8.0 chunks/s | 576.5 s
+    Embedding: 4640 chunks from 4640 inputs in 1164 model calls | failures 0 | 8.0 chunks/s | 580.6 s
+    Embedding: 4672 chunks from 4672 inputs in 1172 model calls | failures 0 | 8.0 chunks/s | 584.2 s
+    Embedding: 4704 chunks from 4704 inputs in 1180 model calls | failures 0 | 8.0 chunks/s | 585.6 s
+    Embedding: 4736 chunks from 4736 inputs in 1188 model calls | failures 0 | 8.1 chunks/s | 588.1 s
+    Embedding: 4768 chunks from 4768 inputs in 1196 model calls | failures 0 | 8.1 chunks/s | 589.7 s
+    Embedding: 4800 chunks from 4800 inputs in 1204 model calls | failures 0 | 8.1 chunks/s | 592.1 s
+    Embedding: 4832 chunks from 4832 inputs in 1212 model calls | failures 0 | 8.1 chunks/s | 593.8 s
+    Embedding: 4864 chunks from 4864 inputs in 1220 model calls | failures 0 | 8.1 chunks/s | 596.9 s
+    Embedding: 4896 chunks from 4896 inputs in 1228 model calls | failures 0 | 8.1 chunks/s | 602.0 s
+    Embedding: 4928 chunks from 4928 inputs in 1236 model calls | failures 0 | 8.1 chunks/s | 605.2 s
+    Embedding: 4960 chunks from 4960 inputs in 1245 model calls | failures 0 | 8.1 chunks/s | 609.3 s
+    Embedding: 4992 chunks from 4992 inputs in 1254 model calls | failures 0 | 8.1 chunks/s | 614.5 s
+    Embedding: 5024 chunks from 5024 inputs in 1262 model calls | failures 0 | 8.1 chunks/s | 621.3 s
+    Embedding: 5056 chunks from 5056 inputs in 1271 model calls | failures 0 | 8.1 chunks/s | 627.5 s
+    Embedding: 5088 chunks from 5088 inputs in 1280 model calls | failures 0 | 8.0 chunks/s | 632.7 s
+    Embedding: 5120 chunks from 5120 inputs in 1288 model calls | failures 0 | 8.0 chunks/s | 636.3 s
+    Embedding: 5152 chunks from 5152 inputs in 1296 model calls | failures 0 | 8.1 chunks/s | 638.6 s
+    Embedding: 5184 chunks from 5184 inputs in 1304 model calls | failures 0 | 8.1 chunks/s | 640.4 s
+    Embedding: 5216 chunks from 5216 inputs in 1312 model calls | failures 0 | 8.1 chunks/s | 640.6 s
+    Embedding: 5248 chunks from 5248 inputs in 1320 model calls | failures 0 | 8.2 chunks/s | 642.0 s
+    Embedding: 5280 chunks from 5280 inputs in 1328 model calls | failures 0 | 8.2 chunks/s | 643.7 s
+    Embedding: 5312 chunks from 5312 inputs in 1336 model calls | failures 0 | 8.3 chunks/s | 643.8 s
+    Embedding: 5344 chunks from 5344 inputs in 1344 model calls | failures 0 | 8.3 chunks/s | 643.9 s
+    Embedding: 5376 chunks from 5376 inputs in 1352 model calls | failures 0 | 8.3 chunks/s | 644.1 s
+    Embedding: 5408 chunks from 5408 inputs in 1360 model calls | failures 0 | 8.4 chunks/s | 644.2 s
+    Embedding: 5440 chunks from 5440 inputs in 1368 model calls | failures 0 | 8.4 chunks/s | 644.3 s
+    Embedding: 5472 chunks from 5472 inputs in 1376 model calls | failures 0 | 8.5 chunks/s | 644.4 s
+    Embedding: 5504 chunks from 5504 inputs in 1384 model calls | failures 0 | 8.5 chunks/s | 644.5 s
+    Embedding: 5536 chunks from 5536 inputs in 1392 model calls | failures 0 | 8.6 chunks/s | 645.7 s
+    Embedding: 5568 chunks from 5568 inputs in 1400 model calls | failures 0 | 8.6 chunks/s | 645.8 s
+    Embedding: 5600 chunks from 5600 inputs in 1408 model calls | failures 0 | 8.7 chunks/s | 647.2 s
+    Embedding: 5632 chunks from 5632 inputs in 1417 model calls | failures 0 | 8.6 chunks/s | 654.8 s
+    Embedding: 5664 chunks from 5664 inputs in 1425 model calls | failures 0 | 8.6 chunks/s | 658.1 s
+    Embedding: 5696 chunks from 5696 inputs in 1433 model calls | failures 0 | 8.6 chunks/s | 659.6 s
+    Embedding: 5728 chunks from 5728 inputs in 1441 model calls | failures 0 | 8.7 chunks/s | 660.2 s
+    Embedding: 5760 chunks from 5760 inputs in 1449 model calls | failures 0 | 8.7 chunks/s | 661.5 s
+    Embedding: 5792 chunks from 5792 inputs in 1457 model calls | failures 0 | 8.7 chunks/s | 663.0 s
+    Embedding: 5824 chunks from 5824 inputs in 1465 model calls | failures 0 | 8.8 chunks/s | 664.3 s
+    Embedding: 5856 chunks from 5856 inputs in 1473 model calls | failures 0 | 8.8 chunks/s | 665.5 s
+    Embedding: 5888 chunks from 5888 inputs in 1481 model calls | failures 0 | 8.8 chunks/s | 666.4 s
+    Embedding: 5920 chunks from 5920 inputs in 1489 model calls | failures 0 | 8.9 chunks/s | 667.6 s
+    Embedding: 5952 chunks from 5952 inputs in 1497 model calls | failures 0 | 8.9 chunks/s | 668.6 s
+    Embedding: 5984 chunks from 5984 inputs in 1505 model calls | failures 0 | 8.9 chunks/s | 669.2 s
+    Embedding: 6016 chunks from 6016 inputs in 1513 model calls | failures 0 | 9.0 chunks/s | 670.6 s
+    Embedding: 6048 chunks from 6048 inputs in 1521 model calls | failures 0 | 9.0 chunks/s | 671.6 s
+    Embedding: 6080 chunks from 6080 inputs in 1529 model calls | failures 0 | 9.0 chunks/s | 672.5 s
+    Embedding: 6112 chunks from 6112 inputs in 1537 model calls | failures 0 | 9.1 chunks/s | 674.2 s
+    Embedding: 6144 chunks from 6144 inputs in 1545 model calls | failures 0 | 9.1 chunks/s | 676.2 s
+    Embedding: 6176 chunks from 6176 inputs in 1553 model calls | failures 0 | 9.1 chunks/s | 678.6 s
+    Embedding: 6208 chunks from 6208 inputs in 1561 model calls | failures 0 | 9.1 chunks/s | 680.1 s
+    Embedding: 6240 chunks from 6240 inputs in 1569 model calls | failures 0 | 9.1 chunks/s | 682.1 s
+    Embedding: 6272 chunks from 6272 inputs in 1577 model calls | failures 0 | 9.2 chunks/s | 683.2 s
+    Embedding: 6304 chunks from 6304 inputs in 1586 model calls | failures 0 | 9.1 chunks/s | 689.2 s
+    Embedding: 6336 chunks from 6336 inputs in 1595 model calls | failures 0 | 9.1 chunks/s | 696.0 s
+    Embedding: 6368 chunks from 6368 inputs in 1603 model calls | failures 0 | 9.1 chunks/s | 700.3 s
+    Embedding: 6400 chunks from 6400 inputs in 1611 model calls | failures 0 | 9.1 chunks/s | 702.7 s
+    Embedding: 6432 chunks from 6432 inputs in 1619 model calls | failures 0 | 9.1 chunks/s | 707.6 s
+    Embedding: 6464 chunks from 6464 inputs in 1627 model calls | failures 0 | 9.0 chunks/s | 714.6 s
+    Embedding: 6496 chunks from 6496 inputs in 1635 model calls | failures 0 | 9.0 chunks/s | 719.1 s
+    Embedding: 6528 chunks from 6528 inputs in 1643 model calls | failures 0 | 9.0 chunks/s | 722.9 s
+    Embedding: 6560 chunks from 6560 inputs in 1651 model calls | failures 0 | 9.1 chunks/s | 723.7 s
+    Embedding: 6592 chunks from 6592 inputs in 1659 model calls | failures 0 | 9.1 chunks/s | 724.6 s
+    Embedding: 6624 chunks from 6624 inputs in 1667 model calls | failures 0 | 9.1 chunks/s | 725.0 s
+    Embedding: 6656 chunks from 6656 inputs in 1675 model calls | failures 0 | 9.2 chunks/s | 725.4 s
+    Embedding: 6688 chunks from 6688 inputs in 1683 model calls | failures 0 | 9.2 chunks/s | 726.5 s
+    Embedding: 6720 chunks from 6720 inputs in 1691 model calls | failures 0 | 9.2 chunks/s | 728.9 s
+    Embedding: 6752 chunks from 6752 inputs in 1701 model calls | failures 0 | 9.2 chunks/s | 734.8 s
+    Embedding: 6784 chunks from 6784 inputs in 1717 model calls | failures 0 | 9.0 chunks/s | 756.1 s
+    Embedding: 6816 chunks from 6816 inputs in 1733 model calls | failures 0 | 8.8 chunks/s | 776.5 s
+    Embedding: 6848 chunks from 6848 inputs in 1751 model calls | failures 0 | 8.6 chunks/s | 795.8 s
+    Embedding: 6880 chunks from 6880 inputs in 1762 model calls | failures 0 | 8.6 chunks/s | 804.6 s
+    Embedding: 6912 chunks from 6912 inputs in 1770 model calls | failures 0 | 8.5 chunks/s | 809.7 s
+    Embedding: 6944 chunks from 6944 inputs in 1778 model calls | failures 0 | 8.5 chunks/s | 814.0 s
+    Embedding: 6976 chunks from 6976 inputs in 1786 model calls | failures 0 | 8.5 chunks/s | 816.4 s
+    Embedding: 7008 chunks from 7008 inputs in 1794 model calls | failures 0 | 8.5 chunks/s | 820.4 s
+    Embedding: 7040 chunks from 7040 inputs in 1802 model calls | failures 0 | 8.5 chunks/s | 824.4 s
+    Embedding: 7072 chunks from 7072 inputs in 1810 model calls | failures 0 | 8.6 chunks/s | 826.1 s
+    Embedding: 7104 chunks from 7104 inputs in 1818 model calls | failures 0 | 8.6 chunks/s | 827.9 s
+    Embedding: 7136 chunks from 7136 inputs in 1826 model calls | failures 0 | 8.6 chunks/s | 832.2 s
+    Embedding: 7168 chunks from 7168 inputs in 1834 model calls | failures 0 | 8.6 chunks/s | 837.3 s
+    Embedding: 7200 chunks from 7200 inputs in 1842 model calls | failures 0 | 8.5 chunks/s | 844.6 s
+    Embedding: 7232 chunks from 7232 inputs in 1850 model calls | failures 0 | 8.5 chunks/s | 850.3 s
+    Embedding: 7264 chunks from 7264 inputs in 1858 model calls | failures 0 | 8.5 chunks/s | 855.3 s
+    Embedding: 7296 chunks from 7296 inputs in 1866 model calls | failures 0 | 8.5 chunks/s | 860.9 s
+    Embedding: 7328 chunks from 7328 inputs in 1874 model calls | failures 0 | 8.5 chunks/s | 865.5 s
+    Embedding: 7360 chunks from 7360 inputs in 1882 model calls | failures 0 | 8.5 chunks/s | 870.7 s
+    Embedding: 7392 chunks from 7392 inputs in 1890 model calls | failures 0 | 8.5 chunks/s | 874.3 s
+    Embedding: 7424 chunks from 7424 inputs in 1898 model calls | failures 0 | 8.4 chunks/s | 879.1 s
+    Embedding: 7456 chunks from 7456 inputs in 1906 model calls | failures 0 | 8.4 chunks/s | 883.4 s
+    Embedding: 7488 chunks from 7488 inputs in 1914 model calls | failures 0 | 8.4 chunks/s | 887.0 s
+    Embedding: 7520 chunks from 7520 inputs in 1922 model calls | failures 0 | 8.4 chunks/s | 890.1 s
+    Embedding: 7552 chunks from 7552 inputs in 1930 model calls | failures 0 | 8.5 chunks/s | 892.5 s
+    Embedding: 7584 chunks from 7584 inputs in 1938 model calls | failures 0 | 8.5 chunks/s | 895.9 s
+    Embedding: 7616 chunks from 7616 inputs in 1946 model calls | failures 0 | 8.5 chunks/s | 899.6 s
+    Embedding: 7648 chunks from 7648 inputs in 1954 model calls | failures 0 | 8.5 chunks/s | 903.3 s
+    Embedding: 7680 chunks from 7680 inputs in 1962 model calls | failures 0 | 8.5 chunks/s | 907.2 s
+    Embedding: 7712 chunks from 7712 inputs in 1970 model calls | failures 0 | 8.5 chunks/s | 910.9 s
+    Embedding: 7744 chunks from 7744 inputs in 1978 model calls | failures 0 | 8.5 chunks/s | 913.2 s
+    Embedding: 7776 chunks from 7776 inputs in 1986 model calls | failures 0 | 8.5 chunks/s | 915.8 s
+    Embedding: 7808 chunks from 7808 inputs in 1994 model calls | failures 0 | 8.5 chunks/s | 920.4 s
+    Embedding: 7840 chunks from 7840 inputs in 2002 model calls | failures 0 | 8.5 chunks/s | 921.4 s
+    Embedding: 7872 chunks from 7872 inputs in 2010 model calls | failures 0 | 8.5 chunks/s | 923.1 s
+    Embedding: 7904 chunks from 7904 inputs in 2018 model calls | failures 0 | 8.5 chunks/s | 926.2 s
+    Embedding: 7936 chunks from 7936 inputs in 2026 model calls | failures 0 | 8.5 chunks/s | 930.9 s
+    Embedding: 7968 chunks from 7968 inputs in 2034 model calls | failures 0 | 8.5 chunks/s | 934.8 s
+    Embedding: 8000 chunks from 8000 inputs in 2042 model calls | failures 0 | 8.5 chunks/s | 936.6 s
+    Embedding: 8032 chunks from 8032 inputs in 2050 model calls | failures 0 | 8.6 chunks/s | 937.9 s
+    Embedding: 8064 chunks from 8064 inputs in 2058 model calls | failures 0 | 8.6 chunks/s | 941.3 s
+    Embedding: 8096 chunks from 8096 inputs in 2066 model calls | failures 0 | 8.6 chunks/s | 943.8 s
+    Embedding: 8128 chunks from 8128 inputs in 2074 model calls | failures 0 | 8.6 chunks/s | 949.2 s
+    Embedding: 8160 chunks from 8160 inputs in 2082 model calls | failures 0 | 8.6 chunks/s | 953.3 s
+    Embedding: 8192 chunks from 8192 inputs in 2090 model calls | failures 0 | 8.6 chunks/s | 955.4 s
+    Embedding: 8224 chunks from 8224 inputs in 2098 model calls | failures 0 | 8.6 chunks/s | 959.7 s
+    Embedding: 8231 chunks from 8231 inputs in 2100 model calls | failures 0 | 8.6 chunks/s | 961.1 s
+    Embedding complete: 8231 chunks from 8231 inputs in 2100 model calls | failures 0 | 8.6 chunks/s | 961.1 s
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+    Query: How does the loader discover and validate the files that make up a split model?
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp/vector/no_rerank in 963.3s (exit 0)
+  Running llama_cpp/keyword/no_rerank
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+    Query: How does the loader discover and validate the files that make up a split model?
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp/keyword/no_rerank in 0.8s (exit 0)
+  Running llama_cpp/hybrid/no_rerank
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+    Query: How does the loader discover and validate the files that make up a split model?
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp/hybrid/no_rerank in 1.2s (exit 0)
+
+Wrote /Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/results/expanded-v2-baseline/report.md

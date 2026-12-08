@@ -1,0 +1,9 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+Reranker assessing 10 candidates...
+Reranker accepted 0/10 candidates as relevant.
+No chunks passed the relevance filter.
+Embedding backend: automatic device selection (4 threads).

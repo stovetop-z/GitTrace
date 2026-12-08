@@ -1,0 +1,2604 @@
+Loading...
+
+Embedding: 32 chunks from 32 inputs in 8 model calls | failures 0 | 14.5 chunks/s | 2.2 s
+Embedding: 64 chunks from 64 inputs in 16 model calls | failures 0 | 9.5 chunks/s | 6.7 s
+Embedding: 96 chunks from 96 inputs in 24 model calls | failures 0 | 7.2 chunks/s | 13.4 s
+Embedding: 128 chunks from 128 inputs in 32 model calls | failures 0 | 6.3 chunks/s | 20.5 s
+Embedding: 160 chunks from 160 inputs in 40 model calls | failures 0 | 5.9 chunks/s | 27.1 s
+Embedding: 192 chunks from 192 inputs in 48 model calls | failures 0 | 5.9 chunks/s | 32.4 s
+Embedding: 224 chunks from 224 inputs in 56 model calls | failures 0 | 6.4 chunks/s | 35.1 s
+Embedding: 256 chunks from 256 inputs in 64 model calls | failures 0 | 6.5 chunks/s | 39.4 s
+Embedding: 288 chunks from 288 inputs in 72 model calls | failures 0 | 6.9 chunks/s | 41.5 s
+Embedding: 320 chunks from 320 inputs in 80 model calls | failures 0 | 7.1 chunks/s | 44.8 s
+Embedding: 352 chunks from 352 inputs in 88 model calls | failures 0 | 6.9 chunks/s | 51.0 s
+Embedding: 384 chunks from 384 inputs in 96 model calls | failures 0 | 6.9 chunks/s | 55.8 s
+Embedding: 416 chunks from 416 inputs in 104 model calls | failures 0 | 7.0 chunks/s | 59.8 s
+Embedding: 448 chunks from 448 inputs in 112 model calls | failures 0 | 7.3 chunks/s | 61.7 s
+Embedding: 480 chunks from 480 inputs in 120 model calls | failures 0 | 7.3 chunks/s | 65.7 s
+Embedding: 512 chunks from 512 inputs in 128 model calls | failures 0 | 7.5 chunks/s | 68.3 s
+Embedding: 544 chunks from 544 inputs in 136 model calls | failures 0 | 7.6 chunks/s | 71.4 s
+Embedding: 576 chunks from 576 inputs in 144 model calls | failures 0 | 7.9 chunks/s | 72.7 s
+Embedding: 608 chunks from 608 inputs in 152 model calls | failures 0 | 8.1 chunks/s | 74.7 s
+Embedding: 640 chunks from 640 inputs in 160 model calls | failures 0 | 8.3 chunks/s | 77.1 s
+Embedding: 672 chunks from 672 inputs in 168 model calls | failures 0 | 8.2 chunks/s | 81.7 s
+Embedding: 704 chunks from 704 inputs in 176 model calls | failures 0 | 8.4 chunks/s | 84.0 s
+Embedding: 736 chunks from 736 inputs in 184 model calls | failures 0 | 8.4 chunks/s | 87.2 s
+Embedding: 768 chunks from 768 inputs in 192 model calls | failures 0 | 8.6 chunks/s | 89.0 s
+Embedding: 800 chunks from 800 inputs in 200 model calls | failures 0 | 8.7 chunks/s | 92.0 s
+Embedding: 832 chunks from 832 inputs in 208 model calls | failures 0 | 9.0 chunks/s | 92.9 s
+Embedding: 864 chunks from 864 inputs in 216 model calls | failures 0 | 9.1 chunks/s | 95.3 s
+Embedding: 896 chunks from 896 inputs in 224 model calls | failures 0 | 9.1 chunks/s | 98.2 s
+Embedding: 928 chunks from 928 inputs in 232 model calls | failures 0 | 9.3 chunks/s | 100.3 s
+Embedding: 960 chunks from 960 inputs in 240 model calls | failures 0 | 9.3 chunks/s | 103.7 s
+Embedding: 992 chunks from 992 inputs in 248 model calls | failures 0 | 9.3 chunks/s | 107.1 s
+Embedding: 1024 chunks from 1024 inputs in 256 model calls | failures 0 | 9.0 chunks/s | 113.6 s
+Embedding: 1056 chunks from 1056 inputs in 264 model calls | failures 0 | 8.7 chunks/s | 121.4 s
+Embedding: 1088 chunks from 1088 inputs in 272 model calls | failures 0 | 8.2 chunks/s | 132.7 s
+Embedding: 1120 chunks from 1120 inputs in 280 model calls | failures 0 | 8.0 chunks/s | 140.4 s
+Embedding: 1152 chunks from 1152 inputs in 288 model calls | failures 0 | 7.8 chunks/s | 147.7 s
+Embedding: 1184 chunks from 1184 inputs in 296 model calls | failures 0 | 7.7 chunks/s | 152.8 s
+Embedding: 1216 chunks from 1216 inputs in 304 model calls | failures 0 | 7.3 chunks/s | 166.7 s
+Embedding: 1248 chunks from 1248 inputs in 312 model calls | failures 0 | 7.3 chunks/s | 170.2 s
+Embedding: 1280 chunks from 1280 inputs in 320 model calls | failures 0 | 7.4 chunks/s | 171.9 s
+Embedding: 1312 chunks from 1312 inputs in 328 model calls | failures 0 | 7.6 chunks/s | 173.4 s
+Embedding: 1344 chunks from 1344 inputs in 336 model calls | failures 0 | 7.7 chunks/s | 175.4 s
+Embedding: 1376 chunks from 1376 inputs in 344 model calls | failures 0 | 7.7 chunks/s | 178.7 s
+Embedding: 1408 chunks from 1408 inputs in 352 model calls | failures 0 | 7.8 chunks/s | 181.2 s
+Embedding: 1440 chunks from 1440 inputs in 360 model calls | failures 0 | 7.7 chunks/s | 187.2 s
+Embedding: 1472 chunks from 1472 inputs in 368 model calls | failures 0 | 7.5 chunks/s | 197.1 s
+Embedding: 1504 chunks from 1504 inputs in 376 model calls | failures 0 | 7.5 chunks/s | 200.3 s
+Embedding: 1536 chunks from 1536 inputs in 384 model calls | failures 0 | 7.7 chunks/s | 200.7 s
+Embedding: 1568 chunks from 1568 inputs in 392 model calls | failures 0 | 7.8 chunks/s | 201.9 s
+Embedding: 1600 chunks from 1600 inputs in 400 model calls | failures 0 | 7.9 chunks/s | 203.1 s
+Embedding: 1632 chunks from 1632 inputs in 408 model calls | failures 0 | 8.0 chunks/s | 205.0 s
+Embedding: 1664 chunks from 1664 inputs in 416 model calls | failures 0 | 8.1 chunks/s | 206.3 s
+Embedding: 1696 chunks from 1696 inputs in 424 model calls | failures 0 | 8.1 chunks/s | 208.8 s
+Embedding: 1728 chunks from 1728 inputs in 432 model calls | failures 0 | 8.1 chunks/s | 214.0 s
+Embedding: 1760 chunks from 1760 inputs in 440 model calls | failures 0 | 8.1 chunks/s | 218.0 s
+Embedding: 1792 chunks from 1792 inputs in 448 model calls | failures 0 | 8.1 chunks/s | 221.8 s
+Embedding: 1824 chunks from 1824 inputs in 456 model calls | failures 0 | 8.2 chunks/s | 222.8 s
+Embedding: 1856 chunks from 1856 inputs in 464 model calls | failures 0 | 8.3 chunks/s | 223.6 s
+Embedding: 1888 chunks from 1888 inputs in 472 model calls | failures 0 | 8.4 chunks/s | 224.2 s
+Embedding: 1920 chunks from 1920 inputs in 480 model calls | failures 0 | 8.5 chunks/s | 225.2 s
+Embedding: 1952 chunks from 1952 inputs in 488 model calls | failures 0 | 8.6 chunks/s | 226.9 s
+Embedding: 1984 chunks from 1984 inputs in 496 model calls | failures 0 | 8.7 chunks/s | 228.6 s
+Embedding: 2016 chunks from 2016 inputs in 504 model calls | failures 0 | 8.7 chunks/s | 231.6 s
+Embedding: 2048 chunks from 2048 inputs in 512 model calls | failures 0 | 8.8 chunks/s | 232.1 s
+Embedding: 2080 chunks from 2080 inputs in 520 model calls | failures 0 | 8.8 chunks/s | 236.5 s
+Embedding: 2112 chunks from 2112 inputs in 528 model calls | failures 0 | 8.8 chunks/s | 240.2 s
+Embedding: 2144 chunks from 2144 inputs in 536 model calls | failures 0 | 8.7 chunks/s | 246.1 s
+Embedding: 2176 chunks from 2176 inputs in 544 model calls | failures 0 | 8.6 chunks/s | 252.4 s
+Embedding: 2208 chunks from 2208 inputs in 552 model calls | failures 0 | 8.6 chunks/s | 257.4 s
+Embedding: 2240 chunks from 2240 inputs in 560 model calls | failures 0 | 8.6 chunks/s | 261.6 s
+Embedding: 2272 chunks from 2272 inputs in 568 model calls | failures 0 | 8.6 chunks/s | 264.8 s
+Embedding: 2304 chunks from 2304 inputs in 576 model calls | failures 0 | 8.7 chunks/s | 266.3 s
+Embedding: 2336 chunks from 2336 inputs in 584 model calls | failures 0 | 8.7 chunks/s | 268.6 s
+Embedding: 2368 chunks from 2368 inputs in 592 model calls | failures 0 | 8.7 chunks/s | 272.2 s
+Embedding: 2400 chunks from 2400 inputs in 600 model calls | failures 0 | 8.8 chunks/s | 273.2 s
+Embedding: 2432 chunks from 2432 inputs in 608 model calls | failures 0 | 8.8 chunks/s | 275.1 s
+Embedding: 2464 chunks from 2464 inputs in 616 model calls | failures 0 | 8.9 chunks/s | 276.0 s
+Embedding: 2496 chunks from 2496 inputs in 624 model calls | failures 0 | 9.0 chunks/s | 278.7 s
+Embedding: 2528 chunks from 2528 inputs in 632 model calls | failures 0 | 9.0 chunks/s | 280.0 s
+Embedding: 2560 chunks from 2560 inputs in 640 model calls | failures 0 | 9.1 chunks/s | 281.7 s
+Embedding: 2592 chunks from 2592 inputs in 648 model calls | failures 0 | 9.1 chunks/s | 284.6 s
+Embedding: 2624 chunks from 2624 inputs in 656 model calls | failures 0 | 9.2 chunks/s | 286.0 s
+Embedding: 2656 chunks from 2656 inputs in 664 model calls | failures 0 | 9.2 chunks/s | 287.6 s
+Embedding: 2688 chunks from 2688 inputs in 672 model calls | failures 0 | 9.1 chunks/s | 294.0 s
+Embedding: 2720 chunks from 2720 inputs in 680 model calls | failures 0 | 9.0 chunks/s | 302.1 s
+Embedding: 2752 chunks from 2752 inputs in 688 model calls | failures 0 | 8.9 chunks/s | 310.8 s
+Embedding: 2784 chunks from 2784 inputs in 696 model calls | failures 0 | 8.8 chunks/s | 314.8 s
+Embedding: 2816 chunks from 2816 inputs in 704 model calls | failures 0 | 8.9 chunks/s | 317.9 s
+Embedding: 2848 chunks from 2848 inputs in 712 model calls | failures 0 | 8.8 chunks/s | 322.7 s
+Embedding: 2880 chunks from 2880 inputs in 720 model calls | failures 0 | 8.9 chunks/s | 325.0 s
+Embedding: 2912 chunks from 2912 inputs in 728 model calls | failures 0 | 8.7 chunks/s | 333.0 s
+Embedding: 2944 chunks from 2944 inputs in 736 model calls | failures 0 | 8.8 chunks/s | 336.0 s
+Embedding: 2976 chunks from 2976 inputs in 744 model calls | failures 0 | 8.7 chunks/s | 342.8 s
+Embedding: 3008 chunks from 3008 inputs in 752 model calls | failures 0 | 8.6 chunks/s | 348.5 s
+Embedding: 3040 chunks from 3040 inputs in 760 model calls | failures 0 | 8.5 chunks/s | 357.1 s
+Embedding: 3072 chunks from 3072 inputs in 769 model calls | failures 0 | 8.3 chunks/s | 368.9 s
+Embedding: 3104 chunks from 3104 inputs in 777 model calls | failures 0 | 8.3 chunks/s | 374.2 s
+Embedding: 3136 chunks from 3136 inputs in 785 model calls | failures 0 | 8.2 chunks/s | 380.4 s
+Embedding: 3168 chunks from 3168 inputs in 793 model calls | failures 0 | 8.1 chunks/s | 391.6 s
+Embedding: 3200 chunks from 3200 inputs in 801 model calls | failures 0 | 8.1 chunks/s | 394.7 s
+Embedding: 3232 chunks from 3232 inputs in 809 model calls | failures 0 | 8.1 chunks/s | 400.4 s
+Embedding: 3264 chunks from 3264 inputs in 817 model calls | failures 0 | 8.1 chunks/s | 403.9 s
+Embedding: 3296 chunks from 3296 inputs in 825 model calls | failures 0 | 8.1 chunks/s | 405.6 s
+Embedding: 3328 chunks from 3328 inputs in 833 model calls | failures 0 | 8.2 chunks/s | 406.5 s
+Embedding: 3360 chunks from 3360 inputs in 841 model calls | failures 0 | 8.2 chunks/s | 407.8 s
+Embedding: 3392 chunks from 3392 inputs in 849 model calls | failures 0 | 8.3 chunks/s | 410.6 s
+Embedding: 3424 chunks from 3424 inputs in 857 model calls | failures 0 | 8.3 chunks/s | 412.8 s
+Embedding: 3456 chunks from 3456 inputs in 865 model calls | failures 0 | 8.3 chunks/s | 417.7 s
+Embedding: 3488 chunks from 3488 inputs in 873 model calls | failures 0 | 8.3 chunks/s | 420.7 s
+Embedding: 3520 chunks from 3520 inputs in 881 model calls | failures 0 | 8.3 chunks/s | 422.1 s
+Embedding: 3552 chunks from 3552 inputs in 889 model calls | failures 0 | 8.3 chunks/s | 426.6 s
+Embedding: 3584 chunks from 3584 inputs in 897 model calls | failures 0 | 8.2 chunks/s | 435.4 s
+Embedding: 3616 chunks from 3616 inputs in 906 model calls | failures 0 | 8.1 chunks/s | 445.6 s
+Embedding: 3648 chunks from 3648 inputs in 914 model calls | failures 0 | 7.9 chunks/s | 459.3 s
+Embedding: 3680 chunks from 3680 inputs in 922 model calls | failures 0 | 7.7 chunks/s | 475.0 s
+Embedding: 3712 chunks from 3712 inputs in 930 model calls | failures 0 | 7.8 chunks/s | 478.0 s
+Embedding: 3744 chunks from 3744 inputs in 938 model calls | failures 0 | 7.8 chunks/s | 481.1 s
+Embedding: 3776 chunks from 3776 inputs in 946 model calls | failures 0 | 7.8 chunks/s | 485.8 s
+Embedding: 3808 chunks from 3808 inputs in 954 model calls | failures 0 | 7.8 chunks/s | 489.3 s
+Embedding: 3840 chunks from 3840 inputs in 962 model calls | failures 0 | 7.8 chunks/s | 493.8 s
+Embedding: 3872 chunks from 3872 inputs in 971 model calls | failures 0 | 7.8 chunks/s | 498.1 s
+Embedding: 3904 chunks from 3904 inputs in 980 model calls | failures 0 | 7.8 chunks/s | 502.3 s
+Embedding: 3936 chunks from 3936 inputs in 988 model calls | failures 0 | 7.8 chunks/s | 504.5 s
+Embedding: 3968 chunks from 3968 inputs in 996 model calls | failures 0 | 7.8 chunks/s | 506.5 s
+Embedding: 4000 chunks from 4000 inputs in 1004 model calls | failures 0 | 7.9 chunks/s | 509.1 s
+Embedding: 4032 chunks from 4032 inputs in 1012 model calls | failures 0 | 7.9 chunks/s | 512.9 s
+Embedding: 4064 chunks from 4064 inputs in 1020 model calls | failures 0 | 7.8 chunks/s | 518.3 s
+Embedding: 4096 chunks from 4096 inputs in 1028 model calls | failures 0 | 7.8 chunks/s | 522.5 s
+Embedding: 4128 chunks from 4128 inputs in 1036 model calls | failures 0 | 7.9 chunks/s | 524.2 s
+Embedding: 4160 chunks from 4160 inputs in 1044 model calls | failures 0 | 7.9 chunks/s | 527.3 s
+Embedding: 4192 chunks from 4192 inputs in 1052 model calls | failures 0 | 7.9 chunks/s | 531.3 s
+Embedding: 4224 chunks from 4224 inputs in 1060 model calls | failures 0 | 7.9 chunks/s | 533.6 s
+Embedding: 4256 chunks from 4256 inputs in 1068 model calls | failures 0 | 7.9 chunks/s | 537.5 s
+Embedding: 4288 chunks from 4288 inputs in 1076 model calls | failures 0 | 7.9 chunks/s | 542.9 s
+Embedding: 4320 chunks from 4320 inputs in 1084 model calls | failures 0 | 7.9 chunks/s | 546.9 s
+Embedding: 4352 chunks from 4352 inputs in 1092 model calls | failures 0 | 7.9 chunks/s | 551.7 s
+Embedding: 4384 chunks from 4384 inputs in 1100 model calls | failures 0 | 7.9 chunks/s | 554.4 s
+Embedding: 4416 chunks from 4416 inputs in 1108 model calls | failures 0 | 7.9 chunks/s | 557.8 s
+Embedding: 4448 chunks from 4448 inputs in 1116 model calls | failures 0 | 7.9 chunks/s | 561.2 s
+Embedding: 4480 chunks from 4480 inputs in 1124 model calls | failures 0 | 8.0 chunks/s | 563.4 s
+Embedding: 4512 chunks from 4512 inputs in 1132 model calls | failures 0 | 7.9 chunks/s | 568.1 s
+Embedding: 4544 chunks from 4544 inputs in 1140 model calls | failures 0 | 8.0 chunks/s | 570.4 s
+Embedding: 4576 chunks from 4576 inputs in 1148 model calls | failures 0 | 8.0 chunks/s | 572.2 s
+Embedding: 4608 chunks from 4608 inputs in 1156 model calls | failures 0 | 8.0 chunks/s | 576.5 s
+Embedding: 4640 chunks from 4640 inputs in 1164 model calls | failures 0 | 8.0 chunks/s | 580.6 s
+Embedding: 4672 chunks from 4672 inputs in 1172 model calls | failures 0 | 8.0 chunks/s | 584.2 s
+Embedding: 4704 chunks from 4704 inputs in 1180 model calls | failures 0 | 8.0 chunks/s | 585.6 s
+Embedding: 4736 chunks from 4736 inputs in 1188 model calls | failures 0 | 8.1 chunks/s | 588.1 s
+Embedding: 4768 chunks from 4768 inputs in 1196 model calls | failures 0 | 8.1 chunks/s | 589.7 s
+Embedding: 4800 chunks from 4800 inputs in 1204 model calls | failures 0 | 8.1 chunks/s | 592.1 s
+Embedding: 4832 chunks from 4832 inputs in 1212 model calls | failures 0 | 8.1 chunks/s | 593.8 s
+Embedding: 4864 chunks from 4864 inputs in 1220 model calls | failures 0 | 8.1 chunks/s | 596.9 s
+Embedding: 4896 chunks from 4896 inputs in 1228 model calls | failures 0 | 8.1 chunks/s | 602.0 s
+Embedding: 4928 chunks from 4928 inputs in 1236 model calls | failures 0 | 8.1 chunks/s | 605.2 s
+Embedding: 4960 chunks from 4960 inputs in 1245 model calls | failures 0 | 8.1 chunks/s | 609.3 s
+Embedding: 4992 chunks from 4992 inputs in 1254 model calls | failures 0 | 8.1 chunks/s | 614.5 s
+Embedding: 5024 chunks from 5024 inputs in 1262 model calls | failures 0 | 8.1 chunks/s | 621.3 s
+Embedding: 5056 chunks from 5056 inputs in 1271 model calls | failures 0 | 8.1 chunks/s | 627.5 s
+Embedding: 5088 chunks from 5088 inputs in 1280 model calls | failures 0 | 8.0 chunks/s | 632.7 s
+Embedding: 5120 chunks from 5120 inputs in 1288 model calls | failures 0 | 8.0 chunks/s | 636.3 s
+Embedding: 5152 chunks from 5152 inputs in 1296 model calls | failures 0 | 8.1 chunks/s | 638.6 s
+Embedding: 5184 chunks from 5184 inputs in 1304 model calls | failures 0 | 8.1 chunks/s | 640.4 s
+Embedding: 5216 chunks from 5216 inputs in 1312 model calls | failures 0 | 8.1 chunks/s | 640.6 s
+Embedding: 5248 chunks from 5248 inputs in 1320 model calls | failures 0 | 8.2 chunks/s | 642.0 s
+Embedding: 5280 chunks from 5280 inputs in 1328 model calls | failures 0 | 8.2 chunks/s | 643.7 s
+Embedding: 5312 chunks from 5312 inputs in 1336 model calls | failures 0 | 8.3 chunks/s | 643.8 s
+Embedding: 5344 chunks from 5344 inputs in 1344 model calls | failures 0 | 8.3 chunks/s | 643.9 s
+Embedding: 5376 chunks from 5376 inputs in 1352 model calls | failures 0 | 8.3 chunks/s | 644.1 s
+Embedding: 5408 chunks from 5408 inputs in 1360 model calls | failures 0 | 8.4 chunks/s | 644.2 s
+Embedding: 5440 chunks from 5440 inputs in 1368 model calls | failures 0 | 8.4 chunks/s | 644.3 s
+Embedding: 5472 chunks from 5472 inputs in 1376 model calls | failures 0 | 8.5 chunks/s | 644.4 s
+Embedding: 5504 chunks from 5504 inputs in 1384 model calls | failures 0 | 8.5 chunks/s | 644.5 s
+Embedding: 5536 chunks from 5536 inputs in 1392 model calls | failures 0 | 8.6 chunks/s | 645.7 s
+Embedding: 5568 chunks from 5568 inputs in 1400 model calls | failures 0 | 8.6 chunks/s | 645.8 s
+Embedding: 5600 chunks from 5600 inputs in 1408 model calls | failures 0 | 8.7 chunks/s | 647.2 s
+Embedding: 5632 chunks from 5632 inputs in 1417 model calls | failures 0 | 8.6 chunks/s | 654.8 s
+Embedding: 5664 chunks from 5664 inputs in 1425 model calls | failures 0 | 8.6 chunks/s | 658.1 s
+Embedding: 5696 chunks from 5696 inputs in 1433 model calls | failures 0 | 8.6 chunks/s | 659.6 s
+Embedding: 5728 chunks from 5728 inputs in 1441 model calls | failures 0 | 8.7 chunks/s | 660.2 s
+Embedding: 5760 chunks from 5760 inputs in 1449 model calls | failures 0 | 8.7 chunks/s | 661.5 s
+Embedding: 5792 chunks from 5792 inputs in 1457 model calls | failures 0 | 8.7 chunks/s | 663.0 s
+Embedding: 5824 chunks from 5824 inputs in 1465 model calls | failures 0 | 8.8 chunks/s | 664.3 s
+Embedding: 5856 chunks from 5856 inputs in 1473 model calls | failures 0 | 8.8 chunks/s | 665.5 s
+Embedding: 5888 chunks from 5888 inputs in 1481 model calls | failures 0 | 8.8 chunks/s | 666.4 s
+Embedding: 5920 chunks from 5920 inputs in 1489 model calls | failures 0 | 8.9 chunks/s | 667.6 s
+Embedding: 5952 chunks from 5952 inputs in 1497 model calls | failures 0 | 8.9 chunks/s | 668.6 s
+Embedding: 5984 chunks from 5984 inputs in 1505 model calls | failures 0 | 8.9 chunks/s | 669.2 s
+Embedding: 6016 chunks from 6016 inputs in 1513 model calls | failures 0 | 9.0 chunks/s | 670.6 s
+Embedding: 6048 chunks from 6048 inputs in 1521 model calls | failures 0 | 9.0 chunks/s | 671.6 s
+Embedding: 6080 chunks from 6080 inputs in 1529 model calls | failures 0 | 9.0 chunks/s | 672.5 s
+Embedding: 6112 chunks from 6112 inputs in 1537 model calls | failures 0 | 9.1 chunks/s | 674.2 s
+Embedding: 6144 chunks from 6144 inputs in 1545 model calls | failures 0 | 9.1 chunks/s | 676.2 s
+Embedding: 6176 chunks from 6176 inputs in 1553 model calls | failures 0 | 9.1 chunks/s | 678.6 s
+Embedding: 6208 chunks from 6208 inputs in 1561 model calls | failures 0 | 9.1 chunks/s | 680.1 s
+Embedding: 6240 chunks from 6240 inputs in 1569 model calls | failures 0 | 9.1 chunks/s | 682.1 s
+Embedding: 6272 chunks from 6272 inputs in 1577 model calls | failures 0 | 9.2 chunks/s | 683.2 s
+Embedding: 6304 chunks from 6304 inputs in 1586 model calls | failures 0 | 9.1 chunks/s | 689.2 s
+Embedding: 6336 chunks from 6336 inputs in 1595 model calls | failures 0 | 9.1 chunks/s | 696.0 s
+Embedding: 6368 chunks from 6368 inputs in 1603 model calls | failures 0 | 9.1 chunks/s | 700.3 s
+Embedding: 6400 chunks from 6400 inputs in 1611 model calls | failures 0 | 9.1 chunks/s | 702.7 s
+Embedding: 6432 chunks from 6432 inputs in 1619 model calls | failures 0 | 9.1 chunks/s | 707.6 s
+Embedding: 6464 chunks from 6464 inputs in 1627 model calls | failures 0 | 9.0 chunks/s | 714.6 s
+Embedding: 6496 chunks from 6496 inputs in 1635 model calls | failures 0 | 9.0 chunks/s | 719.1 s
+Embedding: 6528 chunks from 6528 inputs in 1643 model calls | failures 0 | 9.0 chunks/s | 722.9 s
+Embedding: 6560 chunks from 6560 inputs in 1651 model calls | failures 0 | 9.1 chunks/s | 723.7 s
+Embedding: 6592 chunks from 6592 inputs in 1659 model calls | failures 0 | 9.1 chunks/s | 724.6 s
+Embedding: 6624 chunks from 6624 inputs in 1667 model calls | failures 0 | 9.1 chunks/s | 725.0 s
+Embedding: 6656 chunks from 6656 inputs in 1675 model calls | failures 0 | 9.2 chunks/s | 725.4 s
+Embedding: 6688 chunks from 6688 inputs in 1683 model calls | failures 0 | 9.2 chunks/s | 726.5 s
+Embedding: 6720 chunks from 6720 inputs in 1691 model calls | failures 0 | 9.2 chunks/s | 728.9 s
+Embedding: 6752 chunks from 6752 inputs in 1701 model calls | failures 0 | 9.2 chunks/s | 734.8 s
+Embedding: 6784 chunks from 6784 inputs in 1717 model calls | failures 0 | 9.0 chunks/s | 756.1 s
+Embedding: 6816 chunks from 6816 inputs in 1733 model calls | failures 0 | 8.8 chunks/s | 776.5 s
+Embedding: 6848 chunks from 6848 inputs in 1751 model calls | failures 0 | 8.6 chunks/s | 795.8 s
+Embedding: 6880 chunks from 6880 inputs in 1762 model calls | failures 0 | 8.6 chunks/s | 804.6 s
+Embedding: 6912 chunks from 6912 inputs in 1770 model calls | failures 0 | 8.5 chunks/s | 809.7 s
+Embedding: 6944 chunks from 6944 inputs in 1778 model calls | failures 0 | 8.5 chunks/s | 814.0 s
+Embedding: 6976 chunks from 6976 inputs in 1786 model calls | failures 0 | 8.5 chunks/s | 816.4 s
+Embedding: 7008 chunks from 7008 inputs in 1794 model calls | failures 0 | 8.5 chunks/s | 820.4 s
+Embedding: 7040 chunks from 7040 inputs in 1802 model calls | failures 0 | 8.5 chunks/s | 824.4 s
+Embedding: 7072 chunks from 7072 inputs in 1810 model calls | failures 0 | 8.6 chunks/s | 826.1 s
+Embedding: 7104 chunks from 7104 inputs in 1818 model calls | failures 0 | 8.6 chunks/s | 827.9 s
+Embedding: 7136 chunks from 7136 inputs in 1826 model calls | failures 0 | 8.6 chunks/s | 832.2 s
+Embedding: 7168 chunks from 7168 inputs in 1834 model calls | failures 0 | 8.6 chunks/s | 837.3 s
+Embedding: 7200 chunks from 7200 inputs in 1842 model calls | failures 0 | 8.5 chunks/s | 844.6 s
+Embedding: 7232 chunks from 7232 inputs in 1850 model calls | failures 0 | 8.5 chunks/s | 850.3 s
+Embedding: 7264 chunks from 7264 inputs in 1858 model calls | failures 0 | 8.5 chunks/s | 855.3 s
+Embedding: 7296 chunks from 7296 inputs in 1866 model calls | failures 0 | 8.5 chunks/s | 860.9 s
+Embedding: 7328 chunks from 7328 inputs in 1874 model calls | failures 0 | 8.5 chunks/s | 865.5 s
+Embedding: 7360 chunks from 7360 inputs in 1882 model calls | failures 0 | 8.5 chunks/s | 870.7 s
+Embedding: 7392 chunks from 7392 inputs in 1890 model calls | failures 0 | 8.5 chunks/s | 874.3 s
+Embedding: 7424 chunks from 7424 inputs in 1898 model calls | failures 0 | 8.4 chunks/s | 879.1 s
+Embedding: 7456 chunks from 7456 inputs in 1906 model calls | failures 0 | 8.4 chunks/s | 883.4 s
+Embedding: 7488 chunks from 7488 inputs in 1914 model calls | failures 0 | 8.4 chunks/s | 887.0 s
+Embedding: 7520 chunks from 7520 inputs in 1922 model calls | failures 0 | 8.4 chunks/s | 890.1 s
+Embedding: 7552 chunks from 7552 inputs in 1930 model calls | failures 0 | 8.5 chunks/s | 892.5 s
+Embedding: 7584 chunks from 7584 inputs in 1938 model calls | failures 0 | 8.5 chunks/s | 895.9 s
+Embedding: 7616 chunks from 7616 inputs in 1946 model calls | failures 0 | 8.5 chunks/s | 899.6 s
+Embedding: 7648 chunks from 7648 inputs in 1954 model calls | failures 0 | 8.5 chunks/s | 903.3 s
+Embedding: 7680 chunks from 7680 inputs in 1962 model calls | failures 0 | 8.5 chunks/s | 907.2 s
+Embedding: 7712 chunks from 7712 inputs in 1970 model calls | failures 0 | 8.5 chunks/s | 910.9 s
+Embedding: 7744 chunks from 7744 inputs in 1978 model calls | failures 0 | 8.5 chunks/s | 913.2 s
+Embedding: 7776 chunks from 7776 inputs in 1986 model calls | failures 0 | 8.5 chunks/s | 915.8 s
+Embedding: 7808 chunks from 7808 inputs in 1994 model calls | failures 0 | 8.5 chunks/s | 920.4 s
+Embedding: 7840 chunks from 7840 inputs in 2002 model calls | failures 0 | 8.5 chunks/s | 921.4 s
+Embedding: 7872 chunks from 7872 inputs in 2010 model calls | failures 0 | 8.5 chunks/s | 923.1 s
+Embedding: 7904 chunks from 7904 inputs in 2018 model calls | failures 0 | 8.5 chunks/s | 926.2 s
+Embedding: 7936 chunks from 7936 inputs in 2026 model calls | failures 0 | 8.5 chunks/s | 930.9 s
+Embedding: 7968 chunks from 7968 inputs in 2034 model calls | failures 0 | 8.5 chunks/s | 934.8 s
+Embedding: 8000 chunks from 8000 inputs in 2042 model calls | failures 0 | 8.5 chunks/s | 936.6 s
+Embedding: 8032 chunks from 8032 inputs in 2050 model calls | failures 0 | 8.6 chunks/s | 937.9 s
+Embedding: 8064 chunks from 8064 inputs in 2058 model calls | failures 0 | 8.6 chunks/s | 941.3 s
+Embedding: 8096 chunks from 8096 inputs in 2066 model calls | failures 0 | 8.6 chunks/s | 943.8 s
+Embedding: 8128 chunks from 8128 inputs in 2074 model calls | failures 0 | 8.6 chunks/s | 949.2 s
+Embedding: 8160 chunks from 8160 inputs in 2082 model calls | failures 0 | 8.6 chunks/s | 953.3 s
+Embedding: 8192 chunks from 8192 inputs in 2090 model calls | failures 0 | 8.6 chunks/s | 955.4 s
+Embedding: 8224 chunks from 8224 inputs in 2098 model calls | failures 0 | 8.6 chunks/s | 959.7 s
+Embedding: 8231 chunks from 8231 inputs in 2100 model calls | failures 0 | 8.6 chunks/s | 961.1 s
+Embedding complete: 8231 chunks from 8231 inputs in 2100 model calls | failures 0 | 8.6 chunks/s | 961.1 s
+Retrieval mode: vector
+Query expansion: off
+
+Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+
+1. common/arg.cpp:3058-3081  score=0.5369  cosine=0.5369  lineage-adjusted=0.5369  commit=e87b864202f4b8158392066364d6804f016e922a
+        "Hugging Face model repository; quant is optional, case-insensitive, default to Q4_K_M, or falls back to the first file in the repo if Q4_K_M doesn't exist.\n"
+        "mmproj is also downloaded automatically if available. to disable, add --no-mmproj\n"
+        "example: ggml-org/GLM-4.7-Flash-GGUF:Q4_K_M\n"
+        "(default: unused)",
+        [](common_params & params, const std::string & value) {
+            params.model.hf_repo = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_COMMON, LLAMA_EXAMPLE_DOWNLOAD, LLAMA_EXAMPLE_TOKENIZE}).set_env("LLAMA_ARG_HF_REPO"));
+    add_opt(common_arg(
+        {"-hff", "--hf-file"}, "FILE",
+        "Hugging Face model file. If specified, it will override the quant in --hf-repo (default: unused)",
+        [](common_params & params, const std::string & value) {
+            params.model.hf_file = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_COMMON, LLAMA_EXAMPLE_DOWNLOAD, LLAMA_EXAMPLE_TOKENIZE}).set_env("LLAMA_ARG_HF_FILE"));
+    add_opt(common_arg(
+        {"-hft", "--hf-token"}, "TOKEN",
+        "Hugging Face access token (default: value from HF_TOKEN environment variable)",
+        [](common_params & params, const std::string & value) {
+            params.hf_token = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_COMMON, LLAMA_EXAMPLE_DOWNLOAD, LLAMA_EXAMPLE_TOKENIZE}).set_env("HF_TOKEN"));
+    add_opt(common_arg(
+        {"--mtp"},
+
+2. common/speculative.cpp:2273-2308  score=0.5069  cosine=0.5069  lineage-adjusted=0.5069  commit=e87b864202f4b8158392066364d6804f016e922a
+std::vector<common_speculative_type> common_speculative_types_from_gguf(const std::string & path) {
+    struct gguf_init_params gguf_params = {
+        /* .no_alloc = */ true,
+        /* .ctx      = */ nullptr,
+    };
+
+    gguf_context_ptr gguf_ctx(gguf_init_from_file(path.c_str(), gguf_params));
+    if (!gguf_ctx) {
+        return {};
+    }
+
+    const int64_t arch_id = gguf_find_key(gguf_ctx.get(), "general.architecture");
+    if (arch_id < 0 || gguf_get_kv_type(gguf_ctx.get(), arch_id) != GGUF_TYPE_STRING) {
+        return {};
+    }
+
+    const std::string arch = gguf_get_val_str(gguf_ctx.get(), arch_id);
+    if (arch != "dflash") {
+        const uint32_t block_count = gguf_get_val_u32(gguf_ctx.get(), gguf_find_key(gguf_ctx.get(), (arch + ".block_count").c_str()));
+
+        if (gguf_find_tensor(gguf_ctx.get(), ("blk." + std::to_string(block_count - 1) + ".nextn.eh_proj.weight").c_str()) >= 0) {
+            return { COMMON_SPECULATIVE_TYPE_DRAFT_MTP };
+        }
+
+        return {};
+    }
+
+    // the Markov head distinguishes draft-dspark from draft-dflash
+    const auto type = gguf_find_tensor(gguf_ctx.get(), "markov_w1.weight") >= 0
+                    ? COMMON_SPECULATIVE_TYPE_DRAFT_DSPARK
+                    : COMMON_SPECULATIVE_TYPE_DRAFT_DFLASH;
+
+    SPC_INF("auto-detected speculative type '%s' from the draft model metadata\n", common_speculative_type_to_str(type).c_str());
+
+    return { type };
+}
+
+3. common/arg.cpp:1825-1857  score=0.4881  cosine=0.4881  lineage-adjusted=0.4881  commit=e87b864202f4b8158392066364d6804f016e922a
+                if (!file) {
+                    throw std::runtime_error(string_format("error: failed to open file '%s'\n", item.c_str()));
+                }
+                params.in_files.push_back(item);
+            }
+        }
+    ).set_examples({LLAMA_EXAMPLE_IMATRIX}));
+    add_opt(common_arg(
+        {"-bf", "--binary-file"}, "FNAME",
+        "binary file containing the prompt (default: none)",
+        [](common_params & params, const std::string & value) {
+            std::ifstream file(value, std::ios::binary);
+            if (!file) {
+                throw std::runtime_error(string_format("error: failed to open file '%s'\n", value.c_str()));
+            }
+            // store the external file name in params
+            params.prompt_file = value;
+            std::ostringstream ss;
+            ss << file.rdbuf();
+            params.prompt = ss.str();
+            fprintf(stderr, "Read %zu bytes from binary file %s\n", params.prompt.size(), value.c_str());
+        }
+    ).set_excludes({LLAMA_EXAMPLE_SERVER}));
+    add_opt(common_arg(
+        {"-e", "--escape"},
+        {"--no-escape"},
+        string_format("whether to process escapes sequences (\\n, \\r, \\t, \\', \\\", \\\\) (default: %s)", params.escape ? "true" : "false"),
+        [](common_params & params, bool value) {
+            params.escape = value;
+        }
+    ));
+    add_opt(common_arg(
+        {"-ptc", "--print-token-count"}, "N",
+
+4. src/llama-model-saver.cpp:199-224  score=0.4878  cosine=0.4878  lineage-adjusted=0.4878  commit=e87b864202f4b8158392066364d6804f016e922a
+        std::vector<int8_t> values;
+        tensor_names.reserve(model->prec_policy.prec_src1.size());
+        values.reserve(model->prec_policy.prec_src1.size());
+        for (const auto & [w, prec] : model->prec_policy.prec_src1) {
+            tensor_names.push_back(ggml_get_name(w));
+            values.push_back(prec == GGML_PREC_Q8 ? 0 : 1);
+        }
+        add_kv(LLM_KV_GENERAL_TENSOR_EXTRA_NAME, tensor_names);
+        gguf_set_arr_data(gguf_ctx, llm_kv(LLM_KV_GENERAL_TENSOR_EXTRA_PREC_A4).c_str(), GGUF_TYPE_BOOL, values.data(), values.size());
+    }
+    // add_kv(LLM_KV_GENERAL_AUTHOR,                    ???);
+    // add_kv(LLM_KV_GENERAL_VERSION,                   ???);
+    // add_kv(LLM_KV_GENERAL_URL,                       ???);
+    // add_kv(LLM_KV_GENERAL_DESCRIPTION,               ???);
+    // add_kv(LLM_KV_GENERAL_LICENSE,                   ???);
+    // add_kv(LLM_KV_GENERAL_SOURCE_URL,                ???);
+    // add_kv(LLM_KV_GENERAL_SOURCE_HF_REPO,            ???);
+
+    add_kv(LLM_KV_VOCAB_SIZE,                        vocab.n_tokens());
+    add_kv(LLM_KV_CONTEXT_LENGTH,                    hparams.n_ctx_train);
+    add_kv(LLM_KV_EMBEDDING_LENGTH,                  hparams.n_embd);
+    if (hparams.n_embd_out_impl > 0) {
+        add_kv(LLM_KV_EMBEDDING_LENGTH_OUT,          hparams.n_embd_out_impl);
+    }
+    add_kv(LLM_KV_BLOCK_COUNT,                       hparams.n_layer_all);
+    add_kv(LLM_KV_LEADING_DENSE_BLOCK_COUNT,         hparams.n_layer_dense_lead);
+
+5. common/arg.cpp:4618-4647  score=0.4833  cosine=0.4833  lineage-adjusted=0.4833  commit=e87b864202f4b8158392066364d6804f016e922a
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-7b-q8_0.gguf";
+            params.speculative.draft.mparams.hf_repo = "ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF";
+            params.speculative.draft.mparams.hf_file = "qwen2.5-coder-0.5b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-14b-spec"},
+        string_format("use Qwen 2.5 Coder 14B + 0.5B draft for speculative decoding (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-14B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-14b-q8_0.gguf";
+            params.speculative.draft.mparams.hf_repo = "ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF";
+            params.speculative.draft.mparams.hf_file = "qwen2.5-coder-0.5b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-30b-default"},
+
+6. src/llama-hparams.h:303-332  score=0.4761  cosine=0.4761  lineage-adjusted=0.4761  commit=e87b864202f4b8158392066364d6804f016e922a
+    // 0 = full rank (DeepSeek-V4)
+    uint32_t hc_low_rank = 0;
+
+    // scale of the hyper-connection post gate (DeepSeek-V4 hardcodes 2.0)
+    float    hc_magnitude = 0.0f;
+
+    uint32_t ple_ngram_size      = 0;
+    uint32_t ple_heads_per_ngram = 0;
+    uint32_t ple_conv_kernel     = 0;
+    uint32_t ple_n_heads         = 0;   // (ngram_size - 1) * heads_per_ngram
+    uint32_t ple_head_dim        = 0;
+    uint32_t ple_eos_token_id    = 0;
+    // the id the PLE hash stands in at image positions; 0 makes the loader fall back to EOS
+    uint32_t ple_image_token_id  = 0;
+    // the file lists PLE layer indices, so this is never a per-layer gguf array and can hold one bit per layer
+    std::bitset<LLAMA_MAX_LAYERS> is_ple_impl;
+    // the hash multipliers reach ~2e13 and have to stay 64-bit
+    std::array<uint64_t, LLAMA_MAX_PLE_NGRAM>  ple_layer_multipliers;
+    // head offsets and vocab sizes are token-space indices; the gather truncates them to int32 anyway
+    std::array<uint32_t, LLAMA_MAX_PLE_HEADS>  ple_head_offsets;
+    std::array<uint32_t, LLAMA_MAX_PLE_HEADS>  ple_head_vocab_sizes;
+
+    bool is_ple(uint32_t il) const;
+
+    // PLE conv history rows: (kernel - 1) * ngram_size; 0 without a PLE module
+    uint32_t ple_conv_state() const;
+
+    // qwen3vl deepstack
+    // When parsed from GGUF, this implies the first N layers consume the first
+    // N deepstack embeddings. Use deepstack_mapping_arr if you need a more
+
+7. src/llama-quant.cpp:203-210  score=0.4741  cosine=0.4741  lineage-adjusted=0.4741  commit=e87b864202f4b8158392066364d6804f016e922a
+struct tensor_metadata {
+    std::string     name;
+    ggml_type       target_type;
+    tensor_category category;
+    std::string     remapped_imatrix_name;
+    bool            allows_quantization;
+    bool            requires_imatrix;
+}
+
+8. src/llama-context.cpp:2754-2759  score=0.4712  cosine=0.4712  lineage-adjusted=0.4712  commit=e87b864202f4b8158392066364d6804f016e922a
+struct read_info {
+        ggml_tensor * tensor;
+        const uint8_t * ptr;
+        size_t size;
+        size_t offset;
+    }
+
+9. src/llama-sampler.cpp:578-581  score=0.4708  cosine=0.4708  lineage-adjusted=0.4708  commit=e87b864202f4b8158392066364d6804f016e922a
+struct llama_sampler_backend_probe {
+    ggml_context_ptr ctx;
+    ggml_cgraph * gf;
+}
+
+10. src/llama-context.cpp:3109-3114  score=0.4667  cosine=0.4667  lineage-adjusted=0.4667  commit=e87b864202f4b8158392066364d6804f016e922a
+struct read_info {
+        ggml_tensor * tensor;
+        const uint8_t * ptr;
+        size_t size;
+        size_t offset;
+    }
+
+Query: How does the loader discover and validate the files that make up a split model?
+
+1. common/arg.cpp:1825-1857  score=0.4791  cosine=0.4791  lineage-adjusted=0.4791  commit=e87b864202f4b8158392066364d6804f016e922a
+                if (!file) {
+                    throw std::runtime_error(string_format("error: failed to open file '%s'\n", item.c_str()));
+                }
+                params.in_files.push_back(item);
+            }
+        }
+    ).set_examples({LLAMA_EXAMPLE_IMATRIX}));
+    add_opt(common_arg(
+        {"-bf", "--binary-file"}, "FNAME",
+        "binary file containing the prompt (default: none)",
+        [](common_params & params, const std::string & value) {
+            std::ifstream file(value, std::ios::binary);
+            if (!file) {
+                throw std::runtime_error(string_format("error: failed to open file '%s'\n", value.c_str()));
+            }
+            // store the external file name in params
+            params.prompt_file = value;
+            std::ostringstream ss;
+            ss << file.rdbuf();
+            params.prompt = ss.str();
+            fprintf(stderr, "Read %zu bytes from binary file %s\n", params.prompt.size(), value.c_str());
+        }
+    ).set_excludes({LLAMA_EXAMPLE_SERVER}));
+    add_opt(common_arg(
+        {"-e", "--escape"},
+        {"--no-escape"},
+        string_format("whether to process escapes sequences (\\n, \\r, \\t, \\', \\\", \\\\) (default: %s)", params.escape ? "true" : "false"),
+        [](common_params & params, bool value) {
+            params.escape = value;
+        }
+    ));
+    add_opt(common_arg(
+        {"-ptc", "--print-token-count"}, "N",
+
+2. tools/server/server-tools.cpp:1003-1023  score=0.4726  cosine=0.4726  lineage-adjusted=0.4726  commit=e87b864202f4b8158392066364d6804f016e922a
+                        {"include",   {{"type", "string"},  {"description", "Glob pattern for files to include (e.g. \"*.cpp\" or \"src/**/*.cpp\"). Default: **"}}},
+                        {"exclude",   {{"type", "string"},  {"description", "Glob pattern for files to exclude"}}},
+                        {"type",      {{"type", "string"},  {"description", "Entry type to return: \"file\" (default), \"dir\" or \"all\""}}},
+                        {"max_depth", {{"type", "integer"}, {"description", "Maximum depth to descend into subdirectories (default: 0 = unlimited; 1 = direct children only)"}}},
+                        {"limit",     {{"type", "integer"}, {"description", string_format("Maximum number of results to return, capped at %d (default %d)", SERVER_TOOL_FILE_SEARCH_MAX_RESULTS, SERVER_TOOL_FILE_SEARCH_MAX_RESULTS)}}},
+                    }},
+                    {"required", json::array({"path"})},
+                }},
+            }},
+        };
+    }
+
+    json invoke(json params, server_tool::stream *) const override {
+        auto io = make_tools_io(params);
+
+        const std::string path = params.at("path").get<std::string>();
+
+        std::string base      = io->resolve(path);
+        std::string include   = json_value(params, "include", std::string("**"));
+        std::string exclude   = json_value(params, "exclude", std::string(""));
+        std::string type      = json_value(params, "type",    std::string("file"));
+
+3. common/arg.cpp:4618-4647  score=0.4650  cosine=0.4650  lineage-adjusted=0.4650  commit=e87b864202f4b8158392066364d6804f016e922a
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-7b-q8_0.gguf";
+            params.speculative.draft.mparams.hf_repo = "ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF";
+            params.speculative.draft.mparams.hf_file = "qwen2.5-coder-0.5b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-14b-spec"},
+        string_format("use Qwen 2.5 Coder 14B + 0.5B draft for speculative decoding (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-14B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-14b-q8_0.gguf";
+            params.speculative.draft.mparams.hf_repo = "ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF";
+            params.speculative.draft.mparams.hf_file = "qwen2.5-coder-0.5b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-30b-default"},
+
+4. common/parsers/qwen3-coder.cpp:145-178  score=0.4641  cosine=0.4641  lineage-adjusted=0.4641  commit=e87b864202f4b8158392066364d6804f016e922a
+                if (!optional_args.empty()) {
+                    args = args + p.zero_or_more(p.choice(optional_args));
+                }
+
+                auto func = p.tool(p.tool_open("<function=" + p.tool_name(p.literal(name)) + ">\n") +
+                                   p.tool_args(args) +
+                                   p.tool_close(p.literal("</function>\n")));
+
+                tool_choice |= p.rule("tool-" + name, func);
+            });
+
+            auto min_calls = inputs.tool_choice == COMMON_CHAT_TOOL_CHOICE_REQUIRED ? 1 : 0;
+
+            auto tool_call_body = tool_choice + "</tool_call>" + p.space();
+            auto tool_call      = p.rule("tool-call", "<tool_call>\n" + tool_call_body);
+
+            // Qwen3-Coder models may occasionally omit the <tool_call> token.
+            auto tool_call_first = is_qwen3_coder ?
+                p.rule("tool-call-first", p.optional(p.literal("<tool_call>\n")) + tool_call_body) :
+                tool_call;
+
+            auto calls      = inputs.parallel_tool_calls ? tool_call_first + p.zero_or_more(tool_call) : tool_call_first;
+            auto tool_calls = p.trigger_rule("tool-call-root", p.repeat(calls, min_calls, 1));
+
+            return generation_prompt +
+                   (reasoning << p.content(p.until_one_of(tool_call_starts)) << tool_calls);
+        }
+
+        // Content only parser
+        return generation_prompt + (reasoning << p.content(p.rest()));
+    });
+
+    data.parser = parser.save();
+
+
+5. common/arg.cpp:3058-3081  score=0.4623  cosine=0.4623  lineage-adjusted=0.4623  commit=e87b864202f4b8158392066364d6804f016e922a
+        "Hugging Face model repository; quant is optional, case-insensitive, default to Q4_K_M, or falls back to the first file in the repo if Q4_K_M doesn't exist.\n"
+        "mmproj is also downloaded automatically if available. to disable, add --no-mmproj\n"
+        "example: ggml-org/GLM-4.7-Flash-GGUF:Q4_K_M\n"
+        "(default: unused)",
+        [](common_params & params, const std::string & value) {
+            params.model.hf_repo = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_COMMON, LLAMA_EXAMPLE_DOWNLOAD, LLAMA_EXAMPLE_TOKENIZE}).set_env("LLAMA_ARG_HF_REPO"));
+    add_opt(common_arg(
+        {"-hff", "--hf-file"}, "FILE",
+        "Hugging Face model file. If specified, it will override the quant in --hf-repo (default: unused)",
+        [](common_params & params, const std::string & value) {
+            params.model.hf_file = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_COMMON, LLAMA_EXAMPLE_DOWNLOAD, LLAMA_EXAMPLE_TOKENIZE}).set_env("LLAMA_ARG_HF_FILE"));
+    add_opt(common_arg(
+        {"-hft", "--hf-token"}, "TOKEN",
+        "Hugging Face access token (default: value from HF_TOKEN environment variable)",
+        [](common_params & params, const std::string & value) {
+            params.hf_token = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_COMMON, LLAMA_EXAMPLE_DOWNLOAD, LLAMA_EXAMPLE_TOKENIZE}).set_env("HF_TOKEN"));
+    add_opt(common_arg(
+        {"--mtp"},
+
+6. common/parsers/qwen3-coder.cpp:34-64  score=0.4606  cosine=0.4606  lineage-adjusted=0.4606  commit=e87b864202f4b8158392066364d6804f016e922a
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>user\n<tool_response>" }, // Qwen3-Coder, Qwen3.5, Nemotron Nano 3
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>tool_response"         }, // StepFun-3.5-Flash
+        { COMMON_CHAT_ROLE_USER,      "<|im_start|>user"                  },
+        { COMMON_CHAT_ROLE_SYSTEM,    "<|im_start|>system"                },
+    };
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PREFIX;
+        if (supports_reasoning) {
+            data.generation_prompt += "<think>\n" + msg.reasoning_content;
+            if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+                data.generation_prompt += "\n</think>\n\n";
+            }
+        }
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    std::vector<std::string> tool_call_starts = { "<tool_call>" };
+
+    if (is_qwen3_coder) {
+
+7. tools/server/server-tools.cpp:1092-1116  score=0.4596  cosine=0.4596  lineage-adjusted=0.4596  commit=e87b864202f4b8158392066364d6804f016e922a
+struct server_tool_grep_search : server_tool {
+    server_tool_grep_search() {
+        name = "grep_search";
+        display_name = "Grep search";
+        uses_cwd = true;
+        permission_write = false;
+    }
+
+    json get_definition() const override {
+        return {
+            {"type", "function"},
+            {"function", {
+                {"name", name},
+                {"description",
+                    "Search for a pattern in files under a path. Returns matching lines with file paths "
+                    "(and, unless searching a single file, paths relative to the given directory). "
+                    "Automatically skips files ignored by .gitignore (when the directory is inside a git repo) "
+                    "and common junk directories (.git, node_modules, build, dist, etc.) otherwise. "
+                    "include/exclude: a pattern with no '/' matches the basename at any depth; a pattern "
+                    "containing '/' matches the full relative path (auto-anchored with \"**/\" unless already anchored)."},
+                {"parameters", {
+                    {"type", "object"},
+                    {"properties", {
+                        {"path",                {{"type", "string"},  {"description", "File or directory to search in"}}},
+                        {"pattern",             {{"type", "string"},  {"description", "Pattern to search for (regular expression unless literal is true)"}}},
+
+8. tools/server/server-tools.cpp:1117-1135  score=0.4584  cosine=0.4584  lineage-adjusted=0.4584  commit=e87b864202f4b8158392066364d6804f016e922a
+                        {"include",             {{"type", "string"},  {"description", "Glob pattern to filter files (default: **)"}}},
+                        {"exclude",             {{"type", "string"},  {"description", "Glob pattern to exclude files"}}},
+                        {"return_line_numbers", {{"type", "boolean"}, {"description", "If true, include line numbers in results"}}},
+                        {"literal",             {{"type", "boolean"}, {"description", "Treat pattern as a literal string instead of a regular expression (default: false)"}}},
+                        {"ignore_case",         {{"type", "boolean"}, {"description", "Case-insensitive search (default: false)"}}},
+                        {"context_lines",       {{"type", "integer"}, {"description", "Number of lines of context to show before and after each match (default: 0)"}}},
+                    }},
+                    {"required", json::array({"path", "pattern"})},
+                }},
+            }},
+        };
+    }
+
+    json invoke(json params, server_tool::stream *) const override {
+        std::string path        = params.at("path").get<std::string>();
+        std::string pat_str     = params.at("pattern").get<std::string>();
+        std::string include     = json_value(params, "include", std::string("**"));
+        std::string exclude     = json_value(params, "exclude", std::string(""));
+        bool        show_lineno = json_value(params, "return_line_numbers", false);
+
+9. tools/server/server-context.cpp:88-97  score=0.4573  cosine=0.4573  lineage-adjusted=0.4573  commit=e87b864202f4b8158392066364d6804f016e922a
+        result.push_back(id);
+        return result;
+    }
+
+    const llama_token id = common_sampler_sample(smpl, ctx, idxs[draft.size()]);
+    common_sampler_accept(smpl, id, true);
+    result.push_back(id);
+
+    return result;
+}
+
+10. tools/server/server-context.cpp:5139-5170  score=0.4548  cosine=0.4548  lineage-adjusted=0.4548  commit=e87b864202f4b8158392066364d6804f016e922a
+        // TEI: https://huggingface.github.io/text-embeddings-inference/#/Text%20Embeddings%20Inference/rerank
+        bool is_tei_format = body.contains("texts");
+
+        json query;
+        if (body.count("query") == 1) {
+            query = body.at("query");
+            if (!query.is_string()) {
+                res->error(format_error_response("\"query\" must be a string", ERROR_TYPE_INVALID_REQUEST));
+                return res;
+            }
+        } else {
+            res->error(format_error_response("\"query\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        std::vector<std::string> documents = json_value(body, "documents",
+                                             json_value(body, "texts", std::vector<std::string>()));
+        if (documents.empty()) {
+            res->error(format_error_response("\"documents\" must be a non-empty string array", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        int top_n = json_value(body, "top_n", (int)documents.size());
+
+        // create and queue the task
+        json responses = json::array();
+        auto & rd = res->rd;
+        {
+            std::vector<server_task> tasks;
+            tasks.reserve(documents.size());
+            for (size_t i = 0; i < documents.size(); i++) {
+                auto tmp = format_prompt_rerank(ctx_server.model_tgt, ctx_server.vocab, ctx_server.mctx, query, documents[i], ctx_server.init_opt);
+
+Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+
+1. common/parsers/qwen3-coder.cpp:34-64  score=0.4792  cosine=0.4792  lineage-adjusted=0.4792  commit=e87b864202f4b8158392066364d6804f016e922a
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>user\n<tool_response>" }, // Qwen3-Coder, Qwen3.5, Nemotron Nano 3
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>tool_response"         }, // StepFun-3.5-Flash
+        { COMMON_CHAT_ROLE_USER,      "<|im_start|>user"                  },
+        { COMMON_CHAT_ROLE_SYSTEM,    "<|im_start|>system"                },
+    };
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PREFIX;
+        if (supports_reasoning) {
+            data.generation_prompt += "<think>\n" + msg.reasoning_content;
+            if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+                data.generation_prompt += "\n</think>\n\n";
+            }
+        }
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    std::vector<std::string> tool_call_starts = { "<tool_call>" };
+
+    if (is_qwen3_coder) {
+
+2. common/chat-auto-parser.h:256-277  score=0.4588  cosine=0.4588  lineage-adjusted=0.4588  commit=e87b864202f4b8158392066364d6804f016e922a
+struct analyze_reasoning : analyze_base {
+    reasoning_mode mode = reasoning_mode::NONE;
+
+    std::string start;  // e.g., "<think>", "[THINK]", "<|START_THINKING|>", ""
+    std::string end;    // e.g., "</think>", "[BEGIN FINAL RESPONSE]", "<|END_THINKING|>"
+
+    analyze_reasoning() = default;
+    analyze_reasoning(const common_chat_template & tmpl, bool supports_tools);
+    analyze_reasoning(std::string start_, std::string end_) : start(std::move(start_)), end(std::move(end_)) {}
+
+    common_peg_parser build_parser(parser_build_context & ctx) const override;
+
+  private:
+    // Look for reasoning markers in rendered content
+    void compare_reasoning_presence();
+
+    // Compare generation prompt with enable_thinking=true vs false
+    void compare_thinking_enabled();
+
+    // Check if reasoning is always possible or only in tool calls
+    void compare_reasoning_scope();
+}
+
+3. src/llama-graph.h:35-35  score=0.4501  cosine=0.4501  lineage-adjusted=0.4501  commit=e87b864202f4b8158392066364d6804f016e922a
+class llama_memory_hybrid_iswa_context
+
+4. common/parsers/deepseek.cpp:218-248  score=0.4463  cosine=0.4463  lineage-adjusted=0.4463  commit=e87b864202f4b8158392066364d6804f016e922a
+        auto obligatory_tool_calls = tool_calls;
+        bool allow_reasoning_with_tc = false;
+
+        if (!require_tools) {
+            tool_calls = p.optional(tool_calls);
+        }
+
+        if (extract_reasoning && inputs.enable_thinking) {
+            reasoning = p.optional(THINK_START + p.reasoning(p.until(THINK_END)) + THINK_END);
+            reasoning_with_tc = THINK_START +
+                p.reasoning(p.until_one_of({ TC_SEPARATOR + FC_START, FC_START, THINK_END })) +
+                p.space() + obligatory_tool_calls;
+            allow_reasoning_with_tc = true;
+        } else if (extract_reasoning) {
+            // Thinking disabled but reasoning extraction requested: the generation prompt
+            // contains an empty <think></think> pair (V3.2) or a bare </think> (V4) that
+            // must still be consumed.
+            reasoning = is_v4
+                ? p.optional(p.literal(THINK_END))
+                : p.optional(p.literal(THINK_START) + p.until(THINK_END) + p.literal(THINK_END));
+        }
+
+        if (has_response_format) {
+            auto response_format = p.rule("response-format",
+                p.literal("```json") + p.space() +
+                p.content(p.schema(p.json(), "response-format-schema", inputs.json_schema)) +
+                p.space() + p.literal("```"));
+            return generation_prompt + reasoning + response_format + end;
+        }
+
+        if (!has_tool_calls) {
+
+5. tools/server/server-context.cpp:5139-5170  score=0.4455  cosine=0.4455  lineage-adjusted=0.4455  commit=e87b864202f4b8158392066364d6804f016e922a
+        // TEI: https://huggingface.github.io/text-embeddings-inference/#/Text%20Embeddings%20Inference/rerank
+        bool is_tei_format = body.contains("texts");
+
+        json query;
+        if (body.count("query") == 1) {
+            query = body.at("query");
+            if (!query.is_string()) {
+                res->error(format_error_response("\"query\" must be a string", ERROR_TYPE_INVALID_REQUEST));
+                return res;
+            }
+        } else {
+            res->error(format_error_response("\"query\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        std::vector<std::string> documents = json_value(body, "documents",
+                                             json_value(body, "texts", std::vector<std::string>()));
+        if (documents.empty()) {
+            res->error(format_error_response("\"documents\" must be a non-empty string array", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        int top_n = json_value(body, "top_n", (int)documents.size());
+
+        // create and queue the task
+        json responses = json::array();
+        auto & rd = res->rd;
+        {
+            std::vector<server_task> tasks;
+            tasks.reserve(documents.size());
+            for (size_t i = 0; i < documents.size(); i++) {
+                auto tmp = format_prompt_rerank(ctx_server.model_tgt, ctx_server.vocab, ctx_server.mctx, query, documents[i], ctx_server.init_opt);
+
+6. common/sampling.cpp:290-316  score=0.4442  cosine=0.4442  lineage-adjusted=0.4442  commit=e87b864202f4b8158392066364d6804f016e922a
+            prefill_tokens.push_back(tokens[i]);
+        }
+    }
+
+    // Feed generation prompt tokens to the grammar sampler so it advances past
+    // tokens the template already placed in the prompt.
+    // Only applies to output-format and tool-call grammars; user-supplied grammars must not be prefilled.
+    if (grmr && !params.grammar_lazy && common_grammar_needs_prefill(params.grammar)) {
+        try {
+            for (const auto & token : prefill_tokens) {
+                llama_sampler_accept(grmr, token);
+                LOG_DBG("%s: grammar accepted prefill token (%d)\n", __func__, token);
+            }
+        } catch (std::exception &e) {
+            LOG_ERR("%s: error initializing grammar sampler for grammar:\n%s\n\nGeneration prompt:\n'%s'\n", __func__,
+                common_grammar_value(params.grammar).c_str(), params.generation_prompt.c_str());
+            throw e;
+        }
+    }
+
+    // reasoning budget sampler (skip when budget is unlimited unless a lazy grammar is active, which needs rbudget for thinking-block suppression)
+    if (!params.reasoning_budget_start.empty() && !params.reasoning_budget_end.empty() && (params.grammar_lazy || params.reasoning_budget_tokens >= 0 || params.reasoning_control)) {
+        rbudget = common_reasoning_budget_init(
+            vocab,
+            {params.reasoning_budget_start},
+            params.reasoning_budget_end,
+            params.reasoning_budget_forced,
+
+7. common/arg.cpp:3672-3694  score=0.4385  cosine=0.4385  lineage-adjusted=0.4385  commit=e87b864202f4b8158392066364d6804f016e922a
+            params.use_jinja = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER, LLAMA_EXAMPLE_COMPLETION, LLAMA_EXAMPLE_CLI, LLAMA_EXAMPLE_MTMD}).set_env("LLAMA_ARG_JINJA"));
+    add_opt(common_arg(
+        {"--reasoning-format"}, "FORMAT",
+        "controls whether thought tags are allowed and/or extracted from the response, and in which format they're returned; one of:\n"
+        "- none: leaves thoughts unparsed in `message.content`\n"
+        "- deepseek: puts thoughts in `message.reasoning_content`\n"
+        "- deepseek-legacy: keeps `<think>` tags in `message.content` while also populating `message.reasoning_content`\n"
+        "(default: auto)",
+        [](common_params & params, const std::string & value) {
+            params.reasoning_format = common_reasoning_format_from_name(value);
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER, LLAMA_EXAMPLE_COMPLETION, LLAMA_EXAMPLE_CLI}).set_env("LLAMA_ARG_THINK"));
+    add_opt(common_arg(
+        {"-rea", "--reasoning"}, "[on|off|auto]",
+        "Use reasoning/thinking in the chat ('on', 'off', or 'auto', default: 'auto' (detect from template))",
+        [](common_params & params, const std::string & value) {
+            if (is_truthy(value)) {
+                params.enable_reasoning = 1;
+                params.default_template_kwargs["enable_thinking"] = "true";
+            } else if (is_falsey(value)) {
+                params.enable_reasoning = 0;
+
+8. src/llama-context.cpp:466-480  score=0.4374  cosine=0.4374  lineage-adjusted=0.4374  commit=e87b864202f4b8158392066364d6804f016e922a
+                throw std::runtime_error("quantized V cache was requested, but this requires Flash Attention");
+            }
+        }
+    }
+
+    // Initialize the full vocabulary token ids for backend samplers.
+    {
+        const int n_vocab = model.vocab.n_tokens();
+
+        sampling.token_ids_full_vocab.resize(n_vocab);
+        for (int i = 0; i < n_vocab; ++i) {
+            sampling.token_ids_full_vocab[i] = i;
+        }
+    }
+}
+
+9. common/common.h:294-302  score=0.4366  cosine=0.4366  lineage-adjusted=0.4366  commit=e87b864202f4b8158392066364d6804f016e922a
+    std::vector<llama_token>  reasoning_budget_forced;         // forced sequence (message + first end tag)
+    std::string               reasoning_budget_message;        // message injected before end tag when budget exhausted
+    bool                      reasoning_control = false;       // create the budget sampler on demand so reasoning can be ended at runtime
+
+    bool backend_sampling = false;
+
+    // print the parameters into a string
+    std::string print() const;
+}
+
+10. tools/server/server-task.cpp:782-795  score=0.4346  cosine=0.4346  lineage-adjusted=0.4346  commit=e87b864202f4b8158392066364d6804f016e922a
+        {"role", "assistant"},
+        {"content", content_blocks},
+        {"model", oaicompat_model},
+        {"stop_reason", stop_reason},
+        {"stop_sequence", stopping_word.empty() ? nullptr : json(stopping_word)},
+        {"usage", {
+            {"cache_read_input_tokens", n_prompt_tokens_cache},
+            {"input_tokens", n_prompt_tokens - n_prompt_tokens_cache},
+            {"output_tokens", n_decoded}
+        }}
+    };
+
+    return res;
+}
+
+Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+
+1. common/chat-auto-parser.h:256-277  score=0.5213  cosine=0.5213  lineage-adjusted=0.5213  commit=e87b864202f4b8158392066364d6804f016e922a
+struct analyze_reasoning : analyze_base {
+    reasoning_mode mode = reasoning_mode::NONE;
+
+    std::string start;  // e.g., "<think>", "[THINK]", "<|START_THINKING|>", ""
+    std::string end;    // e.g., "</think>", "[BEGIN FINAL RESPONSE]", "<|END_THINKING|>"
+
+    analyze_reasoning() = default;
+    analyze_reasoning(const common_chat_template & tmpl, bool supports_tools);
+    analyze_reasoning(std::string start_, std::string end_) : start(std::move(start_)), end(std::move(end_)) {}
+
+    common_peg_parser build_parser(parser_build_context & ctx) const override;
+
+  private:
+    // Look for reasoning markers in rendered content
+    void compare_reasoning_presence();
+
+    // Compare generation prompt with enable_thinking=true vs false
+    void compare_thinking_enabled();
+
+    // Check if reasoning is always possible or only in tool calls
+    void compare_reasoning_scope();
+}
+
+2. common/sampling.cpp:290-316  score=0.5074  cosine=0.5074  lineage-adjusted=0.5074  commit=e87b864202f4b8158392066364d6804f016e922a
+            prefill_tokens.push_back(tokens[i]);
+        }
+    }
+
+    // Feed generation prompt tokens to the grammar sampler so it advances past
+    // tokens the template already placed in the prompt.
+    // Only applies to output-format and tool-call grammars; user-supplied grammars must not be prefilled.
+    if (grmr && !params.grammar_lazy && common_grammar_needs_prefill(params.grammar)) {
+        try {
+            for (const auto & token : prefill_tokens) {
+                llama_sampler_accept(grmr, token);
+                LOG_DBG("%s: grammar accepted prefill token (%d)\n", __func__, token);
+            }
+        } catch (std::exception &e) {
+            LOG_ERR("%s: error initializing grammar sampler for grammar:\n%s\n\nGeneration prompt:\n'%s'\n", __func__,
+                common_grammar_value(params.grammar).c_str(), params.generation_prompt.c_str());
+            throw e;
+        }
+    }
+
+    // reasoning budget sampler (skip when budget is unlimited unless a lazy grammar is active, which needs rbudget for thinking-block suppression)
+    if (!params.reasoning_budget_start.empty() && !params.reasoning_budget_end.empty() && (params.grammar_lazy || params.reasoning_budget_tokens >= 0 || params.reasoning_control)) {
+        rbudget = common_reasoning_budget_init(
+            vocab,
+            {params.reasoning_budget_start},
+            params.reasoning_budget_end,
+            params.reasoning_budget_forced,
+
+3. common/peg-parser.cpp:1502-1519  score=0.5029  cosine=0.5029  lineage-adjusted=0.5029  commit=e87b864202f4b8158392066364d6804f016e922a
+static std::string gbnf_excluding_grammar(const common_grammar_builder & builder,
+                                          const std::string &            prefix,
+                                          const std::vector<std::string> & strings) {
+    return gbnf_ac_grammar(builder, prefix, strings,
+        [](const std::vector<uint32_t> & /*completing*/,
+           const std::map<size_t, std::vector<uint32_t>> & buckets,
+           const std::vector<uint32_t> & specific,
+           const std::function<std::string(size_t)> & state_name) {
+            // every state is accepting and completing chars get no
+            // alternative, so a forbidden string can never be matched
+            std::string rhs = "|";
+            for (const auto & [d, chars] : buckets) {
+                rhs += " " + gbnf_char_class(chars, false) + " " + state_name(d) + " |";
+            }
+            rhs += " " + gbnf_char_class(specific, true) + " " + state_name(0);
+            return rhs;
+        });
+}
+
+4. common/parsers/qwen3-coder.cpp:34-64  score=0.5025  cosine=0.5025  lineage-adjusted=0.5025  commit=e87b864202f4b8158392066364d6804f016e922a
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>user\n<tool_response>" }, // Qwen3-Coder, Qwen3.5, Nemotron Nano 3
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>tool_response"         }, // StepFun-3.5-Flash
+        { COMMON_CHAT_ROLE_USER,      "<|im_start|>user"                  },
+        { COMMON_CHAT_ROLE_SYSTEM,    "<|im_start|>system"                },
+    };
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PREFIX;
+        if (supports_reasoning) {
+            data.generation_prompt += "<think>\n" + msg.reasoning_content;
+            if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+                data.generation_prompt += "\n</think>\n\n";
+            }
+        }
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    std::vector<std::string> tool_call_starts = { "<tool_call>" };
+
+    if (is_qwen3_coder) {
+
+5. tools/server/server-common.cpp:1839-1872  score=0.4966  cosine=0.4966  lineage-adjusted=0.4966  commit=e87b864202f4b8158392066364d6804f016e922a
+server_tokens format_prompt_rerank(
+        const struct llama_model * model,
+        const struct llama_vocab * vocab,
+        mtmd_context * mctx,
+        const std::string & query,
+        const std::string & doc,
+        const mtmd_helper_init_opt & init_opt) {
+    server_tokens result = {};
+
+    const char * rerank_prompt = llama_model_chat_template(model, "rerank");
+
+    if (rerank_prompt != nullptr) {
+        std::string prompt = rerank_prompt;
+        string_replace_all(prompt, "{query}"   , query);
+        string_replace_all(prompt, "{document}", doc  );
+        server_tokens tokens = tokenize_input_subprompt(vocab, mctx, prompt, false, true, init_opt);
+        result.push_back(tokens);
+    } else {
+        // Get EOS token - use SEP token as fallback if EOS is not available
+        server_tokens query_tokens = tokenize_input_subprompt(vocab, mctx, query, false, false, init_opt);
+        server_tokens doc_tokens   = tokenize_input_subprompt(vocab, mctx, doc,   false, false, init_opt);
+        llama_token eos_token = llama_vocab_eos(vocab);
+        if (eos_token == LLAMA_TOKEN_NULL) {
+            eos_token = llama_vocab_sep(vocab);
+        }
+
+        if (llama_vocab_get_add_bos(vocab)) {
+            result.push_back(llama_vocab_bos(vocab));
+        }
+        result.push_back(query_tokens);
+        if (llama_vocab_get_add_eos(vocab)) {
+            result.push_back(eos_token);
+        }
+        if (llama_vocab_get_add_sep(vocab)) {
+
+6. common/chat-auto-parser.h:224-224  score=0.4956  cosine=0.4956  lineage-adjusted=0.4956  commit=e87b864202f4b8158392066364d6804f016e922a
+struct analyze_reasoning
+
+7. tools/server/server-context.cpp:5139-5170  score=0.4909  cosine=0.4909  lineage-adjusted=0.4909  commit=e87b864202f4b8158392066364d6804f016e922a
+        // TEI: https://huggingface.github.io/text-embeddings-inference/#/Text%20Embeddings%20Inference/rerank
+        bool is_tei_format = body.contains("texts");
+
+        json query;
+        if (body.count("query") == 1) {
+            query = body.at("query");
+            if (!query.is_string()) {
+                res->error(format_error_response("\"query\" must be a string", ERROR_TYPE_INVALID_REQUEST));
+                return res;
+            }
+        } else {
+            res->error(format_error_response("\"query\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        std::vector<std::string> documents = json_value(body, "documents",
+                                             json_value(body, "texts", std::vector<std::string>()));
+        if (documents.empty()) {
+            res->error(format_error_response("\"documents\" must be a non-empty string array", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        int top_n = json_value(body, "top_n", (int)documents.size());
+
+        // create and queue the task
+        json responses = json::array();
+        auto & rd = res->rd;
+        {
+            std::vector<server_task> tasks;
+            tasks.reserve(documents.size());
+            for (size_t i = 0; i < documents.size(); i++) {
+                auto tmp = format_prompt_rerank(ctx_server.model_tgt, ctx_server.vocab, ctx_server.mctx, query, documents[i], ctx_server.init_opt);
+
+8. common/parsers/gpt-oss.cpp:66-88  score=0.4861  cosine=0.4861  lineage-adjusted=0.4861  commit=e87b864202f4b8158392066364d6804f016e922a
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = !inputs.json_schema.is_null() && inputs.json_schema.is_object();
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+
+    auto parser = build_chat_peg_parser([&](common_chat_peg_builder & p) {
+        auto start           = p.rule("start", p.literal("<|start|>assistant"));
+        auto end             = p.rule("end", p.literal("<|end|>"));
+        auto content         = p.rule("message-content", p.until("<|end|>"));
+        auto channel         = p.literal("<|channel|>") + (p.literal("commentary") | p.literal("analysis"));
+        auto constrain_type  = p.chars("[A-Za-z0-9_-]", 1, -1);
+
+        // Occasionally, gpt-oss-20b will prefix channels with this commentary
+        auto stray_commentary = p.optional(p.literal("<|channel|>commentary") + p.optional(p.literal(" to=assistant")));
+        auto start_analysis = stray_commentary + p.literal("<|channel|>analysis<|message|>");
+
+        if (extract_reasoning) {
+            p.rule("analysis", start_analysis + p.reasoning(content) + end);
+        } else {
+            p.rule("analysis", p.content(start_analysis + content + end));
+        }
+
+        auto analysis = p.ref("analysis");
+
+9. common/speculative.cpp:1940-1986  score=0.4854  cosine=0.4854  lineage-adjusted=0.4854  commit=e87b864202f4b8158392066364d6804f016e922a
+        if (sinfo.i_last + 32 < cur_len) {
+            for (size_t i = sinfo.i_last; i < cur_len - n; ++i) {
+                mod.add(prompt.data() + i);
+            }
+
+            sinfo.i_last = cur_len - n;
+        }
+
+        result.resize(n + params.n_max);
+        for (size_t i = 0; i < n - 1; ++i) {
+            result[i] = prompt.at(cur_len - n + 1 + i);
+        }
+        result[n - 1] = dparams.id_last;
+
+        for (int i = 0; i < params.n_max; ++i) {
+            const llama_token token = mod.get(result.data() + i);
+            if (token == common_ngram_mod::EMPTY) {
+                if (i < params.n_min) {
+                    result.clear();
+                    return;
+                }
+
+                result.resize(n + i);
+                break;
+            }
+            result[n + i] = token;
+        }
+
+        // only return the m tokens that were drafted
+        for (size_t i = 0; n + i < result.size(); ++i) {
+            result[i] = result[n + i];
+        }
+        result.resize(result.size() - n);
+
+        // store length of drafted n-gram for later acceptance analysis
+        sinfo.n_draft_last = result.size();
+    }
+
+    bool process(const common_batch & /*batch*/) override {
+        // TODO: implement
+        return true;
+    }
+
+    void draft(common_speculative_draft_params_vec & dparams) override {
+        assert(dparams.size() == n_seq);
+
+        for (llama_seq_id seq_id = 0; seq_id < (llama_seq_id) n_seq; ++seq_id) {
+
+10. tools/server/server-context.cpp:5403-5432  score=0.4842  cosine=0.4842  lineage-adjusted=0.4842  commit=e87b864202f4b8158392066364d6804f016e922a
+            res->error(format_error_response("The format to return the embeddings in. Can be either float or base64", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+    }
+
+    // same shapes as tokenize_input_prompts(), plus OAI content: { "content": [ { "type": "text"|"image_url"|"input_audio"|"input_video", ... } ] }
+    auto tokenize_entry = [&](const json & p) {
+        if (p.is_object() && p.contains("content")) {
+            return tokenize_oai_content_array(ctx_server.vocab, ctx_server.mctx, meta->chat_params, p.at("content"), true, true, ctx_server.init_opt);
+        }
+        return tokenize_input_subprompt(ctx_server.vocab, ctx_server.mctx, p, true, true, ctx_server.init_opt);
+    };
+
+    std::vector<server_tokens> tokenized_prompts;
+    if (prompt.is_array() && !json_is_array_and_contains_numbers(prompt)) {
+        for (const auto & p : prompt) {
+            tokenized_prompts.push_back(tokenize_entry(p));
+        }
+    } else {
+        tokenized_prompts.push_back(tokenize_entry(prompt));
+    }
+    if (tokenized_prompts.empty()) {
+        res->error(format_error_response("\"input\" must not be empty", ERROR_TYPE_INVALID_REQUEST));
+        return res;
+    }
+
+    for (const auto & tokens : tokenized_prompts) {
+        // this check is necessary for models that do not add BOS token to the input
+        if (tokens.empty()) {
+            res->error(format_error_response("Input content cannot be empty", ERROR_TYPE_INVALID_REQUEST));
+
+Query: How does the KV cache search for a slot that can hold a microbatch?
+
+1. tools/server/server-context.cpp:5139-5170  score=0.5098  cosine=0.5098  lineage-adjusted=0.5098  commit=e87b864202f4b8158392066364d6804f016e922a
+        // TEI: https://huggingface.github.io/text-embeddings-inference/#/Text%20Embeddings%20Inference/rerank
+        bool is_tei_format = body.contains("texts");
+
+        json query;
+        if (body.count("query") == 1) {
+            query = body.at("query");
+            if (!query.is_string()) {
+                res->error(format_error_response("\"query\" must be a string", ERROR_TYPE_INVALID_REQUEST));
+                return res;
+            }
+        } else {
+            res->error(format_error_response("\"query\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        std::vector<std::string> documents = json_value(body, "documents",
+                                             json_value(body, "texts", std::vector<std::string>()));
+        if (documents.empty()) {
+            res->error(format_error_response("\"documents\" must be a non-empty string array", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        int top_n = json_value(body, "top_n", (int)documents.size());
+
+        // create and queue the task
+        json responses = json::array();
+        auto & rd = res->rd;
+        {
+            std::vector<server_task> tasks;
+            tasks.reserve(documents.size());
+            for (size_t i = 0; i < documents.size(); i++) {
+                auto tmp = format_prompt_rerank(ctx_server.model_tgt, ctx_server.vocab, ctx_server.mctx, query, documents[i], ctx_server.init_opt);
+
+2. tools/server/server-task.cpp:782-795  score=0.4970  cosine=0.4970  lineage-adjusted=0.4970  commit=e87b864202f4b8158392066364d6804f016e922a
+        {"role", "assistant"},
+        {"content", content_blocks},
+        {"model", oaicompat_model},
+        {"stop_reason", stop_reason},
+        {"stop_sequence", stopping_word.empty() ? nullptr : json(stopping_word)},
+        {"usage", {
+            {"cache_read_input_tokens", n_prompt_tokens_cache},
+            {"input_tokens", n_prompt_tokens - n_prompt_tokens_cache},
+            {"output_tokens", n_decoded}
+        }}
+    };
+
+    return res;
+}
+
+3. tools/server/server-context.cpp:88-97  score=0.4846  cosine=0.4846  lineage-adjusted=0.4846  commit=e87b864202f4b8158392066364d6804f016e922a
+        result.push_back(id);
+        return result;
+    }
+
+    const llama_token id = common_sampler_sample(smpl, ctx, idxs[draft.size()]);
+    common_sampler_accept(smpl, id, true);
+    result.push_back(id);
+
+    return result;
+}
+
+4. common/parsers/qwen3-coder.cpp:34-64  score=0.4839  cosine=0.4839  lineage-adjusted=0.4839  commit=e87b864202f4b8158392066364d6804f016e922a
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>user\n<tool_response>" }, // Qwen3-Coder, Qwen3.5, Nemotron Nano 3
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>tool_response"         }, // StepFun-3.5-Flash
+        { COMMON_CHAT_ROLE_USER,      "<|im_start|>user"                  },
+        { COMMON_CHAT_ROLE_SYSTEM,    "<|im_start|>system"                },
+    };
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PREFIX;
+        if (supports_reasoning) {
+            data.generation_prompt += "<think>\n" + msg.reasoning_content;
+            if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+                data.generation_prompt += "\n</think>\n\n";
+            }
+        }
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    std::vector<std::string> tool_call_starts = { "<tool_call>" };
+
+    if (is_qwen3_coder) {
+
+5. tools/server/server-schema.cpp:64-90  score=0.4810  cosine=0.4810  lineage-adjusted=0.4810  commit=e87b864202f4b8158392066364d6804f016e922a
+        ->add_alias("n") // alias "n" as fallback (OpenAI completions API)
+        ->set_desc("Number of completions to generate. If the input has multiple prompts, total outputs will be N prompts times n_cmpl"));
+
+    add((new field_num("n_cache_reuse", params.n_cache_reuse))
+        ->set_hard_limits(0, INT32_MAX)
+        ->set_desc("Min chunk size to attempt reusing from the cache via KV shifting. See --cache-reuse arg"));
+
+    // TODO: implement t_max_prompt_ms
+    // add((new field_num("t_max_prompt_ms", params.t_max_prompt_ms))
+
+    add((new field_num("t_max_predict_ms", params.t_max_predict_ms))
+        ->set_hard_limits(-1, std::numeric_limits<int64_t>::max())
+        ->set_desc("Set a time limit in milliseconds for the prediction phase. The timeout triggers if generation exceeds this time (measured since the first token) and a newline has been generated. Useful for FIM applications"));
+
+    add((new field_json("response_fields"))
+        ->set_desc("A list of response fields to return. Missing fields are omitted without error. Fields with a slash are unnested (e.g. generation_settings/n_predict moves n_predict to the root)")
+        ->set_handler([&](field_eval_context & ctx, const json & data) {
+            ctx.params.response_fields = json_value(data, "response_fields", std::vector<std::string>());
+        }));
+
+
+    //
+    // Sampling params
+    //
+
+    add((new field_num("top_k", params.sampling.top_k))
+        ->set_limits(0, INT32_MAX)
+
+6. common/arg.cpp:4582-4617  score=0.4782  cosine=0.4782  lineage-adjusted=0.4782  commit=e87b864202f4b8158392066364d6804f016e922a
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-3b-default"},
+        string_format("use default Qwen 2.5 Coder 3B (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-3B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-3b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-7b-default"},
+        string_format("use default Qwen 2.5 Coder 7B (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-7b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-7b-spec"},
+        string_format("use Qwen 2.5 Coder 7B + 0.5B draft for speculative decoding (note: can download weights from the internet)"),
+        [](common_params & params) {
+
+7. tools/server/server-context.cpp:3794-3835  score=0.4752  cosine=0.4752  lineage-adjusted=0.4752  commit=e87b864202f4b8158392066364d6804f016e922a
+            if (!is_inside_view(slot.i_batch)) {
+                // the required token not in this sub-batch, skip
+                return;
+            }
+
+            if (slot.state == SLOT_STATE_DONE_PROMPT) {
+                if (slot.task->type == SERVER_TASK_TYPE_EMBEDDING) {
+                    // prompt evaluated for embedding
+                    send_embedding(slot, batch.view);
+                    slot.release();
+                    slot.i_batch = -1;
+                    return;
+                }
+
+                if (slot.task->type == SERVER_TASK_TYPE_RERANK) {
+                    send_rerank(slot, batch.view);
+                    slot.release();
+                    slot.i_batch = -1;
+                    return;
+                }
+
+                GGML_ASSERT(slot.task->need_sampling());
+
+                // prompt evaluated for next-token prediction
+                slot.state = SLOT_STATE_GENERATING;
+
+                if (slot.can_speculate()) {
+                    common_speculative_begin(spec.get(), slot.id, slot.prompt.tokens.get_text_tokens());
+                }
+            } else if (slot.state != SLOT_STATE_GENERATING) {
+                return;
+            }
+
+            if (slot.can_speculate() && !slot.spec_draft.empty()) {
+                return; // sample using speculative decoding
+            }
+
+            // shifted according to the current sub-batch
+            const int tok_idx = slot.i_batch - off;
+
+            llama_token id;
+            {
+
+8. common/arg.cpp:4618-4647  score=0.4690  cosine=0.4690  lineage-adjusted=0.4690  commit=e87b864202f4b8158392066364d6804f016e922a
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-7b-q8_0.gguf";
+            params.speculative.draft.mparams.hf_repo = "ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF";
+            params.speculative.draft.mparams.hf_file = "qwen2.5-coder-0.5b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-14b-spec"},
+        string_format("use Qwen 2.5 Coder 14B + 0.5B draft for speculative decoding (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/Qwen2.5-Coder-14B-Q8_0-GGUF";
+            params.model.hf_file = "qwen2.5-coder-14b-q8_0.gguf";
+            params.speculative.draft.mparams.hf_repo = "ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF";
+            params.speculative.draft.mparams.hf_file = "qwen2.5-coder-0.5b-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--fim-qwen-30b-default"},
+
+9. src/llama-kv-cache.h:152-191  score=0.4644  cosine=0.4644  lineage-adjusted=0.4644  commit=e87b864202f4b8158392066364d6804f016e922a
+    void state_read (llama_io_read_i  & io, llama_seq_id seq_id = -1, llama_state_seq_flags flags = 0) override;
+
+    //
+    // llama_kv_cache specific API
+    //
+
+    uint32_t get_size()     const;
+    uint32_t get_n_stream() const;
+
+    bool get_has_shift() const;
+
+    ggml_type type_k() const;
+    ggml_type type_v() const;
+
+    std::vector<uint32_t> get_layer_ids() const;
+    ggml_tensor * get_k_storage(int32_t il) const;
+
+    const llama_kv_cells & get_cells(llama_seq_id seq_id) const;
+
+    // state_read, plus the cells the restored tokens were placed in
+    // a cache that mirrors another one (the qwen4exp indexer) must not search for its own cells: two searches agree only by luck
+    //   sinfos_out: if set, filled with the layout used; a stream with no cells leaves an empty entry
+    //   sinfos_in : if set, the layout to use instead of searching. one entry per stream, cell count must match the blob
+    void state_read_sinfo(
+            llama_io_read_i & io,
+               llama_seq_id   seq_id,
+      llama_state_seq_flags   flags,
+          slot_info_vec_t *   sinfos_out,
+    const slot_info_vec_t *   sinfos_in);
+
+    // undo a state_read() of seq_id (-1 for the whole cache) that another memory module failed to complete
+    void state_clear(llama_seq_id seq_id);
+
+    //
+    // graph_build API
+    //
+
+    uint32_t get_n_kv(const slot_info & sinfo) const;
+
+    // get views of the current state of the cache
+
+10. common/arg.cpp:4648-4681  score=0.4634  cosine=0.4634  lineage-adjusted=0.4634  commit=e87b864202f4b8158392066364d6804f016e922a
+        string_format("use default Qwen 3 Coder 30B A3B Instruct (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/Qwen3-Coder-30B-A3B-Instruct-Q8_0-GGUF";
+            params.model.hf_file = "qwen3-coder-30b-a3b-instruct-q8_0.gguf";
+            params.port = 8012;
+            params.n_ubatch = 1024;
+            params.n_batch = 1024;
+            params.n_ctx = 0;
+            params.n_cache_reuse = 256;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+
+    add_opt(common_arg(
+        {"--gpt-oss-20b-default"},
+        string_format("use gpt-oss-20b (note: can download weights from the internet)"),
+        [](common_params & params) {
+            params.model.hf_repo = "ggml-org/gpt-oss-20b-GGUF";
+            params.model.hf_file = "gpt-oss-20b-mxfp4.gguf";
+            params.port = 8013;
+            params.n_ubatch = 2048;
+            params.n_batch = 32768;
+            params.n_parallel = 2;
+            params.n_ctx = 131072*params.n_parallel;
+            params.sampling.temp = 1.0f;
+            params.sampling.top_p = 1.0f;
+            params.sampling.top_k = 0;
+            params.sampling.min_p = 0.01f;
+            params.use_jinja = true;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER, LLAMA_EXAMPLE_CLI}));
+
+    add_opt(common_arg(
+        {"--gpt-oss-120b-default"},
+        string_format("use gpt-oss-120b (note: can download weights from the internet)"),
+
+Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+
+1. src/llama-vocab.cpp:4232-4237  score=0.5288  cosine=0.5288  lineage-adjusted=0.5288  commit=e87b864202f4b8158392066364d6804f016e922a
+std::vector<llama_token> llama_vocab::tokenize(
+        const std::string & raw_text,
+        bool add_special,
+        bool parse_special) const {
+    return pimpl->tokenize(raw_text, add_special, parse_special);
+}
+
+2. tools/server/server-common.cpp:1839-1872  score=0.5270  cosine=0.5270  lineage-adjusted=0.5270  commit=e87b864202f4b8158392066364d6804f016e922a
+server_tokens format_prompt_rerank(
+        const struct llama_model * model,
+        const struct llama_vocab * vocab,
+        mtmd_context * mctx,
+        const std::string & query,
+        const std::string & doc,
+        const mtmd_helper_init_opt & init_opt) {
+    server_tokens result = {};
+
+    const char * rerank_prompt = llama_model_chat_template(model, "rerank");
+
+    if (rerank_prompt != nullptr) {
+        std::string prompt = rerank_prompt;
+        string_replace_all(prompt, "{query}"   , query);
+        string_replace_all(prompt, "{document}", doc  );
+        server_tokens tokens = tokenize_input_subprompt(vocab, mctx, prompt, false, true, init_opt);
+        result.push_back(tokens);
+    } else {
+        // Get EOS token - use SEP token as fallback if EOS is not available
+        server_tokens query_tokens = tokenize_input_subprompt(vocab, mctx, query, false, false, init_opt);
+        server_tokens doc_tokens   = tokenize_input_subprompt(vocab, mctx, doc,   false, false, init_opt);
+        llama_token eos_token = llama_vocab_eos(vocab);
+        if (eos_token == LLAMA_TOKEN_NULL) {
+            eos_token = llama_vocab_sep(vocab);
+        }
+
+        if (llama_vocab_get_add_bos(vocab)) {
+            result.push_back(llama_vocab_bos(vocab));
+        }
+        result.push_back(query_tokens);
+        if (llama_vocab_get_add_eos(vocab)) {
+            result.push_back(eos_token);
+        }
+        if (llama_vocab_get_add_sep(vocab)) {
+
+3. tools/server/server-context.cpp:5527-5538  score=0.5143  cosine=0.5143  lineage-adjusted=0.5143  commit=e87b864202f4b8158392066364d6804f016e922a
+        n_tokens = process_mtmd_prompt(ctx_server.mctx, prompt.get<std::string>(), files, ctx_server.init_opt, true).size();
+    } else {
+        n_tokens = tokenize_mixed(ctx_server.vocab, prompt, true, true).size();
+    }
+
+    json response = {{"input_tokens", static_cast<int64_t>(n_tokens)}};
+    if (is_oai) {
+        response["object"] = "response.input_tokens";
+    }
+    res->ok(response);
+    return res;
+}
+
+4. src/llama-vocab.cpp:2255-2288  score=0.5124  cosine=0.5124  lineage-adjusted=0.5124  commit=e87b864202f4b8158392066364d6804f016e922a
+                tokenizer_pre == "command-r") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_COMMAND_R;
+                clean_spaces = false;
+            } else if (
+                    tokenizer_pre == "qwen2" ||
+                    tokenizer_pre == "deepseek-r1-qwen" ||
+                    tokenizer_pre == "kormo" ||
+                    tokenizer_pre == "f2llmv2") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_QWEN2;
+                clean_spaces = false;
+            } else if (
+                    tokenizer_pre == "qwen35") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_QWEN35;
+                clean_spaces = false;
+            } else if (
+                tokenizer_pre == "stablelm2") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_STABLELM2;
+            } else if (
+                tokenizer_pre == "olmo") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_OLMO;
+            } else if (
+                tokenizer_pre == "dbrx") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_DBRX;
+            } else if (
+                tokenizer_pre == "smaug-bpe") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_SMAUG;
+            } else if (
+                tokenizer_pre == "poro-chat") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_PORO;
+                clean_spaces = false;
+            } else if (
+                tokenizer_pre == "glm4" ||
+                tokenizer_pre == "chatglm-bpe") {
+                pre_type = LLAMA_VOCAB_PRE_TYPE_CHATGLM4;
+
+5. tools/server/server-common.cpp:1006-1013  score=0.5121  cosine=0.5121  lineage-adjusted=0.5121  commit=e87b864202f4b8158392066364d6804f016e922a
+            // Not multimodal, but contains a subobject.
+            llama_tokens tmp = tokenize_mixed(vocab, json_prompt.at(JSON_STRING_PROMPT_KEY), add_special, parse_special);
+            return server_tokens(tmp, false);
+        }
+   } else {
+       throw std::runtime_error("\"prompt\" elements must be a string, a list of tokens, a JSON object containing a prompt string, or a list of mixed strings & tokens.");
+   }
+}
+
+6. common/arg.cpp:3209-3239  score=0.5077  cosine=0.5077  lineage-adjusted=0.5077  commit=e87b864202f4b8158392066364d6804f016e922a
+    add_opt(common_arg(
+        {"--ids"},
+        string_format("only print the token IDs, in a Python-parseable list form like [1, 2, 3] (default: %s)", params.tokenize_ids ? "true" : "false"),
+        [](common_params & params) {
+            params.tokenize_ids = true;
+        }
+    ).set_examples({LLAMA_EXAMPLE_TOKENIZE}));
+    add_opt(common_arg(
+        {"--stdin"},
+        string_format("read the prompt from stdin (takes precedence over -f/--file and -p/--prompt) (default: %s)", params.tokenize_stdin ? "true" : "false"),
+        [](common_params & params) {
+            params.tokenize_stdin = true;
+        }
+    ).set_examples({LLAMA_EXAMPLE_TOKENIZE}));
+    add_opt(common_arg(
+        {"--no-bos"},
+        string_format("do not add a BOS token to the prompt, even if the model normally uses one (default: %s)", params.tokenize_no_bos ? "true" : "false"),
+        [](common_params & params) {
+            params.tokenize_no_bos = true;
+        }
+    ).set_examples({LLAMA_EXAMPLE_TOKENIZE}));
+    add_opt(common_arg(
+        {"--no-parse-special"},
+        string_format("do not parse special tokens (chat, tool, etc) (default: %s)", !params.parse_special ? "true" : "false"),
+        [](common_params & params) {
+            params.parse_special = false;
+        }
+    ).set_examples({LLAMA_EXAMPLE_TOKENIZE}));
+    add_opt(common_arg(
+        {"--show-count"},
+        string_format("print the total number of tokens (default: %s)", params.tokenize_show_count ? "true" : "false"),
+
+7. src/llama-vocab.cpp:3413-3448  score=0.5059  cosine=0.5059  lineage-adjusted=0.5059  commit=e87b864202f4b8158392066364d6804f016e922a
+std::vector<llama_token> llama_vocab::impl::tokenize(
+        const std::string & raw_text,
+        bool add_special,
+        bool parse_special) const {
+    GGML_ASSERT(tokenizer && "Tokenizer not initialized. Call llama_vocab::init_tokenizer() first.");
+
+    std::vector<llama_token> output;
+    std::forward_list<fragment_buffer_variant> fragment_buffer;
+
+    if (!raw_text.empty()) {
+        fragment_buffer.emplace_front(raw_text, 0, raw_text.length());
+        tokenizer_st_partition(fragment_buffer, parse_special);
+    }
+
+    switch (get_type()) {
+        case LLAMA_VOCAB_TYPE_SPM:
+            {
+                // OG tokenizer behavior:
+                //
+                // tokenizer.encode('', add_special_tokens=True)  returns [1]
+                // tokenizer.encode('', add_special_tokens=False) returns []
+
+                bool is_prev_special = true;  // prefix with space if first token
+
+                if (add_special && add_bos) {
+                    GGML_ASSERT(special_bos_id != LLAMA_TOKEN_NULL);
+                    output.push_back(special_bos_id);
+                    is_prev_special = true;
+                }
+
+                for (const auto & fragment : fragment_buffer) {
+                    if (fragment.type == FRAGMENT_BUFFER_VARIANT_TYPE_RAW_TEXT) {
+                        std::string text;
+
+                        // prefix with space if previous is special
+                        if (add_space_prefix && is_prev_special) {
+
+8. src/llama-vocab.cpp:3570-3599  score=0.5050  cosine=0.5050  lineage-adjusted=0.5050  commit=e87b864202f4b8158392066364d6804f016e922a
+                        "Are you sure this is what you want?\n", __FUNCTION__);
+                }
+
+                if (add_special && add_eos) {
+                    GGML_ASSERT(special_eos_id != LLAMA_TOKEN_NULL);
+                    output.push_back(special_eos_id);
+                }
+            } break;
+        case LLAMA_VOCAB_TYPE_RWKV:
+            {
+                llm_tokenizer_rwkv_session session(vocab, *static_cast<const llm_tokenizer_rwkv *>(tokenizer.get()));
+                for (const auto & fragment : fragment_buffer) {
+                    if (fragment.type == FRAGMENT_BUFFER_VARIANT_TYPE_RAW_TEXT) {
+                        std::string text = fragment.raw_text.substr(fragment.offset, fragment.length);
+
+#ifdef PRETOKENIZERDEBUG
+                        LLAMA_LOG_WARN("TT: (%ld %ld %ld) '%s'\n", text.length(), fragment.offset, fragment.length, text.c_str());
+#endif
+
+                        session.tokenize(text, output);
+                    } else { // if (fragment.type == FRAGMENT_BUFFER_VARIANT_TYPE_TOKEN)
+                        output.push_back(fragment.token);
+                    }
+                }
+            } break;
+        case LLAMA_VOCAB_TYPE_PLAMO2:
+            {
+                llm_tokenizer_plamo2_session session(*static_cast<const llm_tokenizer_plamo2 *>(tokenizer.get()));
+                for (const auto & fragment : fragment_buffer) {
+                    if (fragment.type == FRAGMENT_BUFFER_VARIANT_TYPE_RAW_TEXT) {
+
+9. tools/server/server-common.cpp:1015-1029  score=0.4935  cosine=0.4935  lineage-adjusted=0.4935  commit=e87b864202f4b8158392066364d6804f016e922a
+std::vector<server_tokens> tokenize_input_prompts(const llama_vocab * vocab, mtmd_context * mctx, const json & json_prompt, bool add_special, bool parse_special, const mtmd_helper_init_opt & init_opt) {
+    std::vector<server_tokens> result;
+    if (json_prompt.is_array() && !json_is_array_and_contains_numbers(json_prompt)) {
+        result.reserve(json_prompt.size());
+        for (const auto & p : json_prompt) {
+            result.push_back(tokenize_input_subprompt(vocab, mctx, p, add_special, parse_special, init_opt));
+        }
+    } else {
+        result.push_back(tokenize_input_subprompt(vocab, mctx, json_prompt, add_special, parse_special, init_opt));
+    }
+    if (result.empty()) {
+        throw std::runtime_error("\"prompt\" must not be empty");
+    }
+    return result;
+}
+
+10. common/common.cpp:1772-1780  score=0.4922  cosine=0.4922  lineage-adjusted=0.4922  commit=e87b864202f4b8158392066364d6804f016e922a
+std::vector<llama_token> common_tokenize(
+  const struct llama_context * ctx,
+           const std::string & text,
+                        bool   add_special,
+                        bool   parse_special) {
+    const llama_model * model = llama_get_model(ctx);
+    const llama_vocab * vocab = llama_model_get_vocab(model);
+    return common_tokenize(vocab, text, add_special, parse_special);
+}
+
+Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+
+1. common/chat-auto-parser-generator.cpp:125-136  score=0.4938  cosine=0.4938  lineage-adjusted=0.4938  commit=e87b864202f4b8158392066364d6804f016e922a
+            }) + p.end();
+            pure_content = false;
+        } else if (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE && jinja_caps.supports_tool_calls) {
+            parser = tools.build_parser(ctx);
+            pure_content = false;
+        } else {
+            parser = content.build_parser(ctx);
+        }
+        const std::string reasoning_start = trim_whitespace(reasoning.start);
+        return pure_content ? p.prefix(generation_prompt, reasoning_start) + parser : p.prefix(generation_prompt, reasoning_start) << parser;
+    });
+}
+
+2. tools/server/server-context.cpp:5139-5170  score=0.4878  cosine=0.4878  lineage-adjusted=0.4878  commit=e87b864202f4b8158392066364d6804f016e922a
+        // TEI: https://huggingface.github.io/text-embeddings-inference/#/Text%20Embeddings%20Inference/rerank
+        bool is_tei_format = body.contains("texts");
+
+        json query;
+        if (body.count("query") == 1) {
+            query = body.at("query");
+            if (!query.is_string()) {
+                res->error(format_error_response("\"query\" must be a string", ERROR_TYPE_INVALID_REQUEST));
+                return res;
+            }
+        } else {
+            res->error(format_error_response("\"query\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        std::vector<std::string> documents = json_value(body, "documents",
+                                             json_value(body, "texts", std::vector<std::string>()));
+        if (documents.empty()) {
+            res->error(format_error_response("\"documents\" must be a non-empty string array", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        int top_n = json_value(body, "top_n", (int)documents.size());
+
+        // create and queue the task
+        json responses = json::array();
+        auto & rd = res->rd;
+        {
+            std::vector<server_task> tasks;
+            tasks.reserve(documents.size());
+            for (size_t i = 0; i < documents.size(); i++) {
+                auto tmp = format_prompt_rerank(ctx_server.model_tgt, ctx_server.vocab, ctx_server.mctx, query, documents[i], ctx_server.init_opt);
+
+3. tools/server/server-schema.cpp:556-571  score=0.4860  cosine=0.4860  lineage-adjusted=0.4860  commit=e87b864202f4b8158392066364d6804f016e922a
+        auto reasoning_format = params.chat_parser_params.reasoning_format;
+        params.chat_parser_params.reasoning_in_content = params.stream && (reasoning_format == COMMON_REASONING_FORMAT_DEEPSEEK_LEGACY);
+    }
+
+    // debugging
+    {
+        auto budget = params.sampling.reasoning_budget_tokens;
+        SRV_DBG("reasoning budget: tokens=%d, generation_prompt='%s', start=%zu toks, end=%zu seqs, forced=%zu toks\n",
+                budget, params.sampling.generation_prompt.c_str(),
+                params.sampling.reasoning_budget_start.size(),
+                params.sampling.reasoning_budget_end.size(),
+                params.sampling.reasoning_budget_forced.size());
+    }
+
+    return params;
+}
+
+4. common/arg.cpp:3672-3694  score=0.4833  cosine=0.4833  lineage-adjusted=0.4833  commit=e87b864202f4b8158392066364d6804f016e922a
+            params.use_jinja = value;
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER, LLAMA_EXAMPLE_COMPLETION, LLAMA_EXAMPLE_CLI, LLAMA_EXAMPLE_MTMD}).set_env("LLAMA_ARG_JINJA"));
+    add_opt(common_arg(
+        {"--reasoning-format"}, "FORMAT",
+        "controls whether thought tags are allowed and/or extracted from the response, and in which format they're returned; one of:\n"
+        "- none: leaves thoughts unparsed in `message.content`\n"
+        "- deepseek: puts thoughts in `message.reasoning_content`\n"
+        "- deepseek-legacy: keeps `<think>` tags in `message.content` while also populating `message.reasoning_content`\n"
+        "(default: auto)",
+        [](common_params & params, const std::string & value) {
+            params.reasoning_format = common_reasoning_format_from_name(value);
+        }
+    ).set_examples({LLAMA_EXAMPLE_SERVER, LLAMA_EXAMPLE_COMPLETION, LLAMA_EXAMPLE_CLI}).set_env("LLAMA_ARG_THINK"));
+    add_opt(common_arg(
+        {"-rea", "--reasoning"}, "[on|off|auto]",
+        "Use reasoning/thinking in the chat ('on', 'off', or 'auto', default: 'auto' (detect from template))",
+        [](common_params & params, const std::string & value) {
+            if (is_truthy(value)) {
+                params.enable_reasoning = 1;
+                params.default_template_kwargs["enable_thinking"] = "true";
+            } else if (is_falsey(value)) {
+                params.enable_reasoning = 0;
+
+5. common/chat.cpp:940-966  score=0.4785  cosine=0.4785  lineage-adjusted=0.4785  commit=e87b864202f4b8158392066364d6804f016e922a
+    if (inp.contains("preserve_reasoning") && inp["preserve_reasoning"].is_boolean()) {
+        bool enabled = inp["preserve_reasoning"].get<bool>();
+        jinja::caps_apply_preserve_reasoning(ctx, enabled);
+    }
+    if (inp.contains("reasoning_effort") && inp["reasoning_effort"].is_string() && !inp["reasoning_effort"].empty()) {
+        std::string reasoning_effort = inp["reasoning_effort"].get<std::string>();
+        jinja::caps_apply_reasoning_effort(ctx, reasoning_effort);
+    }
+
+    jinja::global_from_json(ctx, inp, inputs.mark_input);
+
+    // render
+    jinja::runtime runtime(ctx);
+    const jinja::value results = runtime.execute(tmpl.prog);
+    auto parts = jinja::runtime::gather_string_parts(results);
+
+    std::string result = parts->as_string().str();
+
+    // TODO: improve this later
+    if (inputs.add_bos && string_starts_with(result, tmpl.bos_token())) {
+        result = result.substr(tmpl.bos_token().size());
+    }
+    if (inputs.add_eos && string_ends_with(result, tmpl.eos_token())) {
+        result = result.substr(0, result.size() - tmpl.eos_token().size());
+    }
+    return result;
+}
+
+6. common/parsers/lfm2.cpp:41-75  score=0.4758  cosine=0.4758  lineage-adjusted=0.4758  commit=e87b864202f4b8158392066364d6804f016e922a
+    if (tool_list_tokens) {
+        data.preserved_tokens.push_back(TOOL_LIST_START);
+        data.preserved_tokens.push_back(TOOL_LIST_END);
+    }
+
+    data.thinking_start_tag = THINK_START;
+    data.thinking_end_tags  = {THINK_END};
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = !inputs.json_schema.is_null() && inputs.json_schema.is_object();
+    // Gate by reasoning format and whether the template supports <think>
+    auto extract_reasoning = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE &&
+                             tmpl.source().find(THINK_START) != std::string::npos;
+    auto include_grammar   = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PROMPT + THINK_START + msg.reasoning_content;
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += THINK_END + msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    auto parser = build_chat_peg_parser([&](common_chat_peg_builder & p) {
+        auto generation_prompt = p.literal(GEN_PROMPT);
+        auto end = p.end();
+
+        auto reasoning = p.eps();
+        if (extract_reasoning) {
+            reasoning = p.optional(THINK_START + p.reasoning(p.until(THINK_END)) + THINK_END);
+        }
+
+
+7. common/peg-parser.cpp:235-257  score=0.4713  cosine=0.4713  lineage-adjusted=0.4713  commit=e87b864202f4b8158392066364d6804f016e922a
+std::string debug_input_snippet(size_t pos, size_t len = 60) const {
+        if (pos >= ctx.input.size()) {
+            return "<EOF>";
+        }
+        auto        snippet = ctx.input.substr(pos, len);
+        // Escape newlines for display
+        std::string result;
+        for (char c : snippet) {
+            if (c == '\n') {
+                result += "\\n";
+            } else if (c == '\r') {
+                result += "\\r";
+            } else if (c == '\t') {
+                result += "\\t";
+            } else {
+                result += c;
+            }
+        }
+        if (pos + len < ctx.input.size()) {
+            result += "...";
+        }
+        return result;
+    }
+
+8. common/parsers/cohere2moe.cpp:74-101  score=0.4682  cosine=0.4682  lineage-adjusted=0.4682  commit=e87b864202f4b8158392066364d6804f016e922a
+            data.generation_prompt += THINK_END + TEXT_START + msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    auto parser = build_chat_peg_parser([&](common_chat_peg_builder & p) {
+        auto generation_prompt = p.literal(GEN_PREFIX);
+        auto end               = p.end();
+
+        // The thinking block is always present (the generation prompt forces <|START_THINKING|>).
+        // When extracting reasoning, capture its body; otherwise keep the whole block (markers
+        // included) inline as content, matching reasoning_format=NONE conventions.
+        common_peg_parser reasoning = p.eps();
+        if (extract_reasoning) {
+            reasoning = p.optional(p.literal(THINK_START) +
+                                   p.reasoning(p.until_one_of({ THINK_END, TEXT_START, ACTION_START })) +
+                                   p.optional(p.literal(THINK_END)));
+        } else {
+            reasoning = p.optional(p.content(p.literal(THINK_START) +
+                                             p.until_one_of({ THINK_END, TEXT_START, ACTION_START }) +
+                                             p.optional(p.literal(THINK_END))));
+        }
+
+        auto text_content = has_response_format
+            ? p.literal(TEXT_START) +
+                p.content(p.schema(p.json(), "response-format-schema", inputs.json_schema)) +
+                p.optional(p.literal(TEXT_END))
+
+9. common/parsers/qwen3-coder.cpp:34-64  score=0.4676  cosine=0.4676  lineage-adjusted=0.4676  commit=e87b864202f4b8158392066364d6804f016e922a
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>user\n<tool_response>" }, // Qwen3-Coder, Qwen3.5, Nemotron Nano 3
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>tool_response"         }, // StepFun-3.5-Flash
+        { COMMON_CHAT_ROLE_USER,      "<|im_start|>user"                  },
+        { COMMON_CHAT_ROLE_SYSTEM,    "<|im_start|>system"                },
+    };
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PREFIX;
+        if (supports_reasoning) {
+            data.generation_prompt += "<think>\n" + msg.reasoning_content;
+            if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+                data.generation_prompt += "\n</think>\n\n";
+            }
+        }
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    std::vector<std::string> tool_call_starts = { "<tool_call>" };
+
+    if (is_qwen3_coder) {
+
+10. common/parsers/ministral3.cpp:32-67  score=0.4661  cosine=0.4661  lineage-adjusted=0.4661  commit=e87b864202f4b8158392066364d6804f016e922a
+                    { "text", msg.at("content").get<std::string>() },
+                });
+            } else if (msg.at("content").is_array()) {
+                auto blocks = msg.at("content");
+                content.insert(blocks);
+            }
+        }
+
+        auto adjusted       = msg;
+        adjusted["content"] = content;
+        adjusted.erase("reasoning_content");
+        adjusted_messages.push_back(adjusted);
+    }
+
+    auto has_tools            = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format  = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning    = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar      = true;
+
+    data.supports_thinking  = true;
+    data.thinking_start_tag = "[THINK]";
+    data.thinking_end_tags  = {"[/THINK]"};
+    data.prompt            = common_chat_template_direct_apply_impl(tmpl, inputs, /* messages_override = */ adjusted_messages);
+    data.generation_prompt = common_chat_template_generation_prompt_impl(tmpl, inputs, /* messages_override = */ adjusted_messages);
+    data.format            = COMMON_CHAT_FORMAT_PEG_NATIVE;
+    data.preserved_tokens  = {
+        "[THINK]",
+        "[/THINK]",
+        "[TOOL_CALLS]",
+        "[ARGS]",
+    };
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = "[THINK]" + msg.reasoning_content;
+
+Query: Which HTTP paths are registered for the server's embedding endpoints?
+
+1. tools/server/server-context.cpp:5371-5402  score=0.4515  cosine=0.4515  lineage-adjusted=0.4515  commit=e87b864202f4b8158392066364d6804f016e922a
+std::unique_ptr<server_res_generator> server_routes::handle_embeddings_impl(const server_http_req & req, task_response_type res_type) {
+    auto res = create_response();
+    if (!params.embedding) {
+        res->error(format_error_response("This server does not support embeddings. Start it with `--embeddings`", ERROR_TYPE_NOT_SUPPORTED));
+        return res;
+    }
+
+    if (res_type != TASK_RESPONSE_TYPE_NONE && meta->pooling_type == LLAMA_POOLING_TYPE_NONE) {
+        res->error(format_error_response("Pooling type 'none' is not OAI compatible. Please use a different pooling type", ERROR_TYPE_INVALID_REQUEST));
+        return res;
+    }
+
+    const json body = json::parse(req.body);
+
+    // for the shape of input/content, see tokenize_input_prompts()
+    json prompt;
+    if (body.count("input") != 0) {
+        prompt = body.at("input");
+    } else if (body.contains("content")) {
+        res_type = TASK_RESPONSE_TYPE_NONE; // "content" field is not OAI compatible
+        prompt = body.at("content");
+    } else {
+        res->error(format_error_response("\"input\" or \"content\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+        return res;
+    }
+
+    bool use_base64 = false;
+    if (body.count("encoding_format") != 0) {
+        const std::string & format = body.at("encoding_format");
+        if (format == "base64") {
+            use_base64 = true;
+        } else if (format != "float") {
+
+2. tools/server/server-tools.cpp:1092-1116  score=0.4330  cosine=0.4330  lineage-adjusted=0.4330  commit=e87b864202f4b8158392066364d6804f016e922a
+struct server_tool_grep_search : server_tool {
+    server_tool_grep_search() {
+        name = "grep_search";
+        display_name = "Grep search";
+        uses_cwd = true;
+        permission_write = false;
+    }
+
+    json get_definition() const override {
+        return {
+            {"type", "function"},
+            {"function", {
+                {"name", name},
+                {"description",
+                    "Search for a pattern in files under a path. Returns matching lines with file paths "
+                    "(and, unless searching a single file, paths relative to the given directory). "
+                    "Automatically skips files ignored by .gitignore (when the directory is inside a git repo) "
+                    "and common junk directories (.git, node_modules, build, dist, etc.) otherwise. "
+                    "include/exclude: a pattern with no '/' matches the basename at any depth; a pattern "
+                    "containing '/' matches the full relative path (auto-anchored with \"**/\" unless already anchored)."},
+                {"parameters", {
+                    {"type", "object"},
+                    {"properties", {
+                        {"path",                {{"type", "string"},  {"description", "File or directory to search in"}}},
+                        {"pattern",             {{"type", "string"},  {"description", "Pattern to search for (regular expression unless literal is true)"}}},
+
+3. tools/server/server-tools.cpp:1117-1135  score=0.4297  cosine=0.4297  lineage-adjusted=0.4297  commit=e87b864202f4b8158392066364d6804f016e922a
+                        {"include",             {{"type", "string"},  {"description", "Glob pattern to filter files (default: **)"}}},
+                        {"exclude",             {{"type", "string"},  {"description", "Glob pattern to exclude files"}}},
+                        {"return_line_numbers", {{"type", "boolean"}, {"description", "If true, include line numbers in results"}}},
+                        {"literal",             {{"type", "boolean"}, {"description", "Treat pattern as a literal string instead of a regular expression (default: false)"}}},
+                        {"ignore_case",         {{"type", "boolean"}, {"description", "Case-insensitive search (default: false)"}}},
+                        {"context_lines",       {{"type", "integer"}, {"description", "Number of lines of context to show before and after each match (default: 0)"}}},
+                    }},
+                    {"required", json::array({"path", "pattern"})},
+                }},
+            }},
+        };
+    }
+
+    json invoke(json params, server_tool::stream *) const override {
+        std::string path        = params.at("path").get<std::string>();
+        std::string pat_str     = params.at("pattern").get<std::string>();
+        std::string include     = json_value(params, "include", std::string("**"));
+        std::string exclude     = json_value(params, "exclude", std::string(""));
+        bool        show_lineno = json_value(params, "return_line_numbers", false);
+
+4. tools/server/server-tools.cpp:1003-1023  score=0.4269  cosine=0.4269  lineage-adjusted=0.4269  commit=e87b864202f4b8158392066364d6804f016e922a
+                        {"include",   {{"type", "string"},  {"description", "Glob pattern for files to include (e.g. \"*.cpp\" or \"src/**/*.cpp\"). Default: **"}}},
+                        {"exclude",   {{"type", "string"},  {"description", "Glob pattern for files to exclude"}}},
+                        {"type",      {{"type", "string"},  {"description", "Entry type to return: \"file\" (default), \"dir\" or \"all\""}}},
+                        {"max_depth", {{"type", "integer"}, {"description", "Maximum depth to descend into subdirectories (default: 0 = unlimited; 1 = direct children only)"}}},
+                        {"limit",     {{"type", "integer"}, {"description", string_format("Maximum number of results to return, capped at %d (default %d)", SERVER_TOOL_FILE_SEARCH_MAX_RESULTS, SERVER_TOOL_FILE_SEARCH_MAX_RESULTS)}}},
+                    }},
+                    {"required", json::array({"path"})},
+                }},
+            }},
+        };
+    }
+
+    json invoke(json params, server_tool::stream *) const override {
+        auto io = make_tools_io(params);
+
+        const std::string path = params.at("path").get<std::string>();
+
+        std::string base      = io->resolve(path);
+        std::string include   = json_value(params, "include", std::string("**"));
+        std::string exclude   = json_value(params, "exclude", std::string(""));
+        std::string type      = json_value(params, "type",    std::string("file"));
+
+5. tools/server/server-context.cpp:5139-5170  score=0.4240  cosine=0.4240  lineage-adjusted=0.4240  commit=e87b864202f4b8158392066364d6804f016e922a
+        // TEI: https://huggingface.github.io/text-embeddings-inference/#/Text%20Embeddings%20Inference/rerank
+        bool is_tei_format = body.contains("texts");
+
+        json query;
+        if (body.count("query") == 1) {
+            query = body.at("query");
+            if (!query.is_string()) {
+                res->error(format_error_response("\"query\" must be a string", ERROR_TYPE_INVALID_REQUEST));
+                return res;
+            }
+        } else {
+            res->error(format_error_response("\"query\" must be provided", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        std::vector<std::string> documents = json_value(body, "documents",
+                                             json_value(body, "texts", std::vector<std::string>()));
+        if (documents.empty()) {
+            res->error(format_error_response("\"documents\" must be a non-empty string array", ERROR_TYPE_INVALID_REQUEST));
+            return res;
+        }
+
+        int top_n = json_value(body, "top_n", (int)documents.size());
+
+        // create and queue the task
+        json responses = json::array();
+        auto & rd = res->rd;
+        {
+            std::vector<server_task> tasks;
+            tasks.reserve(documents.size());
+            for (size_t i = 0; i < documents.size(); i++) {
+                auto tmp = format_prompt_rerank(ctx_server.model_tgt, ctx_server.vocab, ctx_server.mctx, query, documents[i], ctx_server.init_opt);
+
+6. tools/server/server-tools.cpp:1045-1079  score=0.4117  cosine=0.4117  lineage-adjusted=0.4117  commit=e87b864202f4b8158392066364d6804f016e922a
+        }
+
+        std::vector<tools_io::list_entry> matches;
+        for (const auto & entry : listing.entries) {
+            if (!path_glob_match(include, entry.rel)) continue;
+            if (!exclude.empty() && path_glob_match(exclude, entry.rel)) continue;
+            matches.push_back(entry);
+        }
+
+        size_t total = matches.size();
+        size_t shown = std::min(total, (size_t) limit);
+
+        std::ostringstream output_text;
+        json entries_json = json::array();
+        for (size_t i = 0; i < shown; i++) {
+            output_text << matches[i].rel << (matches[i].is_dir ? "/" : "") << "\n";
+            entries_json.push_back({
+                {"path", matches[i].rel},
+                {"type", matches[i].is_dir ? "dir" : "file"},
+            });
+        }
+
+        output_text << "\n---\nTotal matches: " << total << "\n";
+        if (total > shown) {
+            output_text << string_format(
+                "[%zu results limit reached (%zu total matches). Refine the glob pattern to narrow the search.]\n",
+                shown, total);
+        }
+        if (listing.truncated) {
+            output_text << "[results truncated: time budget or unreadable directory]\n";
+        }
+
+        // `base` is always absolute (resolve falls back to the server cwd), so
+        // API clients (e.g. the web UI picker) can join the relative entries
+        // into absolute paths. `plain_text_response` is what the model sees;
+
+7. tools/server/server-tools.cpp:1015-1044  score=0.4028  cosine=0.4028  lineage-adjusted=0.4028  commit=e87b864202f4b8158392066364d6804f016e922a
+json invoke(json params, server_tool::stream *) const override {
+        auto io = make_tools_io(params);
+
+        const std::string path = params.at("path").get<std::string>();
+
+        std::string base      = io->resolve(path);
+        std::string include   = json_value(params, "include", std::string("**"));
+        std::string exclude   = json_value(params, "exclude", std::string(""));
+        std::string type      = json_value(params, "type",    std::string("file"));
+        int         max_depth = std::max(0, json_value(params, "max_depth", 0));
+        const int   limit_req = json_value(params, "limit", SERVER_TOOL_FILE_SEARCH_MAX_RESULTS);
+        if (limit_req < 1) {
+            return {{"error", "invalid limit: " + std::to_string(limit_req) + " (expected 1 or more)"}};
+        }
+        const int   limit     = std::min(limit_req, SERVER_TOOL_FILE_SEARCH_MAX_RESULTS);
+
+        list_kind kind;
+        if (type == SERVER_TOOL_FILE_SEARCH_TYPE_FILE) {
+            kind = list_kind::files;
+        } else if (type == SERVER_TOOL_FILE_SEARCH_TYPE_DIR) {
+            kind = list_kind::dirs;
+        } else if (type == SERVER_TOOL_FILE_SEARCH_TYPE_ALL) {
+            kind = list_kind::all;
+        } else {
+            return {{"error", "invalid type: " + type + " (expected \"file\", \"dir\" or \"all\")"}};
+        }
+
+        const auto listing = io->list_entries(base, max_depth, kind);
+        if (!listing.err.empty()) {
+            return {{"error", listing.err + ": " + path}};
+
+8. tools/server/server-tools.cpp:977-1002  score=0.3943  cosine=0.3943  lineage-adjusted=0.3943  commit=e87b864202f4b8158392066364d6804f016e922a
+struct server_tool_file_glob_search : server_tool {
+    server_tool_file_glob_search() {
+        name = "file_glob_search";
+        display_name = "File search";
+        uses_cwd = true;
+        permission_write = false;
+    }
+
+    json get_definition() const override {
+        return {
+            {"type", "function"},
+            {"function", {
+                {"name", name},
+                {"description",
+                    "Recursively search for files matching a glob pattern under a directory. "
+                    "Automatically skips files ignored by .gitignore (when the directory is inside a git repo) "
+                    "and common junk directories (.git, node_modules, build, dist, etc.) otherwise. "
+                    "A pattern with no '/' (e.g. \"*.cpp\") matches the file's basename at any depth. "
+                    "A pattern containing '/' matches the full relative path; unless already anchored with "
+                    "\"**/\" or a leading '/', it is automatically prefixed with \"**/\". "
+                    "Use type=\"dir\" or \"all\" to also list directories; directory entries are suffixed with '/' in the output. "
+                    "Note: directory listings do not apply .gitignore filtering."},
+                {"parameters", {
+                    {"type", "object"},
+                    {"properties", {
+                        {"path",      {{"type", "string"},  {"description", "Base directory to search in"}}},
+
+9. common/parsers/qwen3-coder.cpp:34-64  score=0.3920  cosine=0.3920  lineage-adjusted=0.3920  commit=e87b864202f4b8158392066364d6804f016e922a
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>user\n<tool_response>" }, // Qwen3-Coder, Qwen3.5, Nemotron Nano 3
+        { COMMON_CHAT_ROLE_TOOL,      "<|im_start|>tool_response"         }, // StepFun-3.5-Flash
+        { COMMON_CHAT_ROLE_USER,      "<|im_start|>user"                  },
+        { COMMON_CHAT_ROLE_SYSTEM,    "<|im_start|>system"                },
+    };
+
+    auto has_tools           = inputs.tools.is_array() && !inputs.tools.empty();
+    auto has_response_format = inputs.json_schema.is_object() && !inputs.json_schema.empty();
+    auto extract_reasoning   = inputs.reasoning_format != COMMON_REASONING_FORMAT_NONE;
+    auto include_grammar     = has_response_format || (has_tools && inputs.tool_choice != COMMON_CHAT_TOOL_CHOICE_NONE);
+
+    if (inputs.has_continuation()) {
+        const auto & msg = inputs.continue_msg;
+
+        data.generation_prompt = GEN_PREFIX;
+        if (supports_reasoning) {
+            data.generation_prompt += "<think>\n" + msg.reasoning_content;
+            if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+                data.generation_prompt += "\n</think>\n\n";
+            }
+        }
+        if (inputs.continue_final_message == COMMON_CHAT_CONTINUATION_CONTENT) {
+            data.generation_prompt += msg.render_content();
+        }
+
+        data.prompt += data.generation_prompt;
+    }
+
+    std::vector<std::string> tool_call_starts = { "<tool_call>" };
+
+    if (is_qwen3_coder) {
+
+10. tools/server/server-context.h:149-177  score=0.3850  cosine=0.3850  lineage-adjusted=0.3850  commit=e87b864202f4b8158392066364d6804f016e922a
+    server_http_context::handler_t get_models;
+    server_http_context::handler_t post_tokenize;
+    server_http_context::handler_t post_detokenize;
+    server_http_context::handler_t post_embeddings;
+    server_http_context::handler_t post_embeddings_oai;
+    server_http_context::handler_t post_rerank;
+    server_http_context::handler_t get_lora_adapters;
+    server_http_context::handler_t post_lora_adapters;
+
+    // to be used in router mode
+    json get_model_info() const;
+
+private:
+    std::unique_ptr<server_res_generator> handle_completions_impl(
+            const server_http_req & req,
+            server_task_type type,
+            const json & data,
+            const std::vector<raw_buffer> & files,
+            task_response_type res_type);
+    std::unique_ptr<server_res_generator> handle_slots_save(const server_http_req & req, int id_slot);
+    std::unique_ptr<server_res_generator> handle_slots_restore(const server_http_req & req, int id_slot);
+    std::unique_ptr<server_res_generator> handle_slots_erase(const server_http_req &, int id_slot);
+    std::unique_ptr<server_res_generator> handle_embeddings_impl(const server_http_req & req, task_response_type res_type);
+    std::unique_ptr<server_res_generator> handle_count_tokens(const server_http_req & req, task_response_type res_type);
+
+    // using unique_ptr to allow late initialization of const
+    std::unique_ptr<const server_context_meta> meta;
+
+    const common_params & params;
+
+Query: How are individual sampling stages appended to the sampler chain?
+
+1. tools/server/server-context.cpp:88-97  score=0.5776  cosine=0.5776  lineage-adjusted=0.5776  commit=e87b864202f4b8158392066364d6804f016e922a
+        result.push_back(id);
+        return result;
+    }
+
+    const llama_token id = common_sampler_sample(smpl, ctx, idxs[draft.size()]);
+    common_sampler_accept(smpl, id, true);
+    result.push_back(id);
+
+    return result;
+}
+
+2. common/sampling.cpp:712-719  score=0.5516  cosine=0.5516  lineage-adjusted=0.5516  commit=e87b864202f4b8158392066364d6804f016e922a
+std::vector<llama_token> common_sampler_sample_and_accept_n(struct common_sampler * gsmpl, struct llama_context * ctx, const llama_tokens & draft, bool grammar_first) {
+    std::vector<int> idxs(draft.size() + 1);
+    for (size_t i = 0; i < idxs.size(); ++i) {
+        idxs[i] = i;
+    }
+
+    return common_sampler_sample_and_accept_n(gsmpl, ctx, idxs, draft, grammar_first);
+}
+
+3. common/sampling.cpp:766-776  score=0.5209  cosine=0.5209  lineage-adjusted=0.5209  commit=e87b864202f4b8158392066364d6804f016e922a
+std::string common_sampler_print(const struct common_sampler * gsmpl) {
+    std::string result = "logits ";
+
+    for (int i = 0; i < llama_sampler_chain_n(gsmpl->chain); i++) {
+        const auto * smpl = llama_sampler_chain_get(gsmpl->chain, i);
+        result += std::string("-> ");
+        result += std::string(llama_sampler_name(smpl)) + " ";
+    }
+
+    return result;
+}
+
+4. tools/server/server-context.cpp:1766-1797  score=0.5151  cosine=0.5151  lineage-adjusted=0.5151  commit=e87b864202f4b8158392066364d6804f016e922a
+                std::string err_msg = std::string("Failed to initialize samplers: ") + e.what();
+                send_error(task, err_msg, ERROR_TYPE_INVALID_REQUEST);
+                return false;
+            }
+
+            const bool need_pre_sample_logits = task.params.sampling.n_probs > 0 && !task.params.post_sampling_probs;
+
+            bool use_backend_sampling = task.params.sampling.backend_sampling;
+
+            // TODO: getting pre sampling logits is not yet supported with backend sampling
+            use_backend_sampling &= !need_pre_sample_logits;
+
+            // TODO: tmp until backend sampling is fully implemented
+            if (use_backend_sampling) {
+                llama_set_sampler(ctx_tgt, slot.id, common_sampler_get(slot.smpl.get()));
+            } else {
+                llama_set_sampler(ctx_tgt, slot.id, nullptr);
+            }
+
+            SLT_TRC(slot, "sampler chain: %s\n", common_sampler_print(slot.smpl.get()).c_str());
+            SLT_TRC(slot, "sampler params: \n%s\n", task.params.sampling.print().c_str());
+
+            if (spec && !common_speculative_get_synth_probs(spec.get()).empty()) {
+                const uint32_t seed = task.params.sampling.seed == LLAMA_DEFAULT_SEED
+                    ? std::random_device{}()
+                    : task.params.sampling.seed;
+                slot.spec_synth_rng.seed(seed);
+            }
+        } else {
+            slot.smpl.reset();
+        }
+
+
+5. common/sampling.cpp:594-634  score=0.5017  cosine=0.5017  lineage-adjusted=0.5017  commit=e87b864202f4b8158392066364d6804f016e922a
+llama_token common_sampler_sample(struct common_sampler * gsmpl, struct llama_context * ctx, int idx, bool grammar_first) {
+    llama_synchronize(ctx);
+
+    // start measuring sampling time after the llama_context synchronization in order to not measure any ongoing async operations
+    const auto tm = gsmpl->tm();
+
+    llama_token id = LLAMA_TOKEN_NULL;
+
+    auto & grmr  = gsmpl->grmr;
+    auto & rbudget = gsmpl->rbudget;
+    auto & chain = gsmpl->chain;
+    auto & cur_p = gsmpl->cur_p; // initialized by set_logits
+
+    gsmpl->set_logits(ctx, idx);
+
+    // Check if a backend sampler has already sampled a token in which case we
+    // return that token id directly.
+    {
+        id = llama_get_sampled_token_ith(ctx, idx);
+
+        if (id != LLAMA_TOKEN_NULL) {
+            LOG_DBG("%s: Backend sampler selected token: '%d'. Will not run any CPU samplers\n", __func__, id);
+
+            GGML_ASSERT(!gsmpl->grmr    && "using grammar in combination with backend sampling is not supported");
+            GGML_ASSERT(!gsmpl->rbudget && "using reasoning budget in combination with backend sampling is not supported");
+
+            for (size_t i = 0; i < cur_p.size; ++i) {
+                if (cur_p.data[i].id == id) {
+                    cur_p.selected = i;
+                    break;
+                }
+            }
+
+            return id;
+        }
+    }
+
+    // apply reasoning budget first
+    llama_sampler_apply(rbudget, &cur_p);
+
+    if (grammar_first && grammar_should_apply(gsmpl)) {
+
+6. common/sampling.cpp:399-438  score=0.4998  cosine=0.4998  lineage-adjusted=0.4998  commit=e87b864202f4b8158392066364d6804f016e922a
+            samplers.push_back(llama_sampler_init_dist(params.seed));
+        }
+    } else if (params.mirostat == 1) {
+        samplers.push_back(llama_sampler_init_temp(params.temp));
+        samplers.push_back(llama_sampler_init_mirostat(llama_vocab_n_tokens(vocab), params.seed, params.mirostat_tau, params.mirostat_eta, 100));
+    } else if (params.mirostat == 2) {
+        samplers.push_back(llama_sampler_init_temp(params.temp));
+        samplers.push_back(llama_sampler_init_mirostat_v2(params.seed, params.mirostat_tau, params.mirostat_eta));
+    } else {
+        GGML_ASSERT(false && "unknown mirostat version");
+    }
+
+    for (auto * smpl : samplers) {
+        llama_sampler_chain_add(chain, smpl);
+    }
+
+    if (grmr && params.backend_sampling) {
+        LOG_WRN("%s: backend sampling is not compatible with grammar, disabling\n", __func__);
+
+        params.backend_sampling = false;
+    }
+
+    if (rbudget && params.backend_sampling) {
+        LOG_WRN("%s: backend sampling is not compatible with reasoning budget, disabling\n", __func__);
+
+        params.backend_sampling = false;
+    }
+
+    auto * result = new common_sampler {
+        /* .params  = */ params,
+        /* .grmr    = */ grmr,
+        /* .rbudget = */ rbudget,
+        /* .chain   = */ chain,
+        /* .prev    = */ ring_buffer<llama_token>(std::max(32, params.n_prev)),
+        /* .cur     = */ {},
+        /* .cur_p   = */ {},
+    };
+
+    return result;
+}
+
+7. src/llama-sampler.cpp:578-581  score=0.4865  cosine=0.4865  lineage-adjusted=0.4865  commit=e87b864202f4b8158392066364d6804f016e922a
+struct llama_sampler_backend_probe {
+    ggml_context_ptr ctx;
+    ggml_cgraph * gf;
+}
+
+8. tools/server/server-schema.cpp:510-517  score=0.4844  cosine=0.4844  lineage-adjusted=0.4844  commit=e87b864202f4b8158392066364d6804f016e922a
+                ctx.params.sampling.samplers = common_sampler_types_from_names(samplers.get<std::vector<std::string>>());
+            } else if (samplers.is_string()) {
+                ctx.params.sampling.samplers = common_sampler_types_from_chars(samplers.get<std::string>());
+            }
+        }));
+
+    return fields;
+}
+
+9. common/sampling.h:44-44  score=0.4833  cosine=0.4833  lineage-adjusted=0.4833  commit=e87b864202f4b8158392066364d6804f016e922a
+struct common_sampler
+
+10. common/sampling.h:47-47  score=0.4833  cosine=0.4833  lineage-adjusted=0.4833  commit=e87b864202f4b8158392066364d6804f016e922a
+struct common_sampler
+Embedding backend: CPU fallback (4 threads).

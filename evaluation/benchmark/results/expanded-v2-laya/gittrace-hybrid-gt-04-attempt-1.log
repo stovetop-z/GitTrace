@@ -1,0 +1,165 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+Reranker assessing 10 candidates...
+Reranker accepted 6/10 candidates as relevant.
+
+1. test.cpp:64-98  score=0.0259  cosine=0.6333  lineage-adjusted=0.6333  relevance=related (confidence=0.439)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+        std::cerr << "GitTrace could not open the test repository\n";
+        fs::remove_all(root, ec);
+        return 1;
+    }
+    trace.beginGitTrace();
+
+    std::map<std::string, std::string> expected = {
+        {"alpha.txt|alpha version one\n", "first"},
+        {"alpha.txt|alpha version two\n", "second"},
+        {"beta.txt|new file in second commit\n", "second"},
+        {"unchanged.txt|kept across commits\n", "second"}
+    };
+    if (trace.blobs.size() != expected.size()) {
+        std::cerr << "Expected " << expected.size() << " unique text blobs, got "
+                  << trace.blobs.size() << '\n';
+        fs::remove_all(root, ec);
+        return 1;
+    }
+
+    for (const Blob& blob : trace.blobs) {
+        const std::string key = blob.filepath + "|" +
+            std::string(blob.raw_data.begin(), blob.raw_data.end());
+        const auto found = expected.find(key);
+        if (found == expected.end()) {
+            std::cerr << "Unexpected or corrupted blob retrieved: " << blob.filepath << '\n';
+            fs::remove_all(root, ec);
+            return 1;
+        }
+        const std::string revision_command = prefix + "log -1 --format=%s " + blob.sha;
+        const std::string output_path = (root / "subject.txt").string();
+        if (!run(revision_command + " > \"" + output_path + "\"")) {
+            std::cerr << "Could not resolve commit metadata for " << blob.filepath << '\n';
+            fs::remove_all(root, ec);
+            return 1;
+        }
+
+2. GitTrace/gittrace.cpp:472-498  score=0.0242  cosine=0.5810  lineage-adjusted=0.5810  relevance=related (confidence=0.395)  commit=43a49a5ab34127612f7926a775636172467c401d
+                int ignored = 0;
+                if (git_ignore_path_is_ignored(&ignored, wcontext->repo, filepath.c_str()) == 0 && ignored) {
+                    return 0;
+                }
+
+                GitOccurrence occurrence;
+                occurrence.commit_sha = wcontext->curr_sha;
+                occurrence.tree_sha = wcontext->tree_sha;
+                occurrence.filepath = filepath;
+                occurrence.blob_oid = blob_hash;
+                occurrence.commit_time = wcontext->timestamp;
+                occurrence.author_name = wcontext->a_name;
+                occurrence.author_email = wcontext->a_email;
+
+                const auto cached = wcontext->cached_chunks->find(blob_identity);
+                if (cached != wcontext->cached_chunks->end()) {
+                    wcontext->cached_states_seen->insert(blob_identity);
+                    for (const std::size_t chunk_index : cached->second) {
+                        if (chunk_index >= wcontext->existing_chunks->size()) continue;
+                        Chunk& chunk = wcontext->existing_chunks->at(chunk_index);
+                        if (chunk.occurrences.empty() || occurrence.commit_sha == wcontext->current_head_sha) {
+                            chunk.commit_sha = occurrence.commit_sha;
+                            chunk.commit_time = occurrence.commit_time;
+                        }
+                        chunk.occurrences.push_back(occurrence);
+                    }
+                    return 0;
+
+3. GitTrace/gittrace.cpp:499-527  score=0.0301  cosine=0.6035  lineage-adjusted=0.6035  relevance=related (confidence=0.387)  commit=43a49a5ab34127612f7926a775636172467c401d
+                }
+
+                // Reuse content but retain every path/commit occurrence.
+                const auto existing = wcontext->processed_blobs->find(blob_identity);
+                if (existing != wcontext->processed_blobs->end()) {
+                    wcontext->res->at(existing->second).occurrences.push_back(std::move(occurrence));
+                    return 0;
+                }
+
+                git_blob* blob = nullptr;
+                if(git_blob_lookup(&blob, wcontext->repo, entry_oid) == 0)
+                {
+                    if(!git_blob_is_binary(blob))
+                    {
+                        Blob b;
+                        b.sha = wcontext->curr_sha;
+                        b.blob_oid = blob_hash;
+                        b.filepath = filepath;
+                        b.time_mod = wcontext->timestamp;
+                        b.author_name = wcontext->a_name;
+                        b.author_email = wcontext->a_email;
+                        b.occurrences.push_back(std::move(occurrence));
+
+                        const unsigned char* content = static_cast<const unsigned char*>(git_blob_rawcontent(blob));
+                        git_object_size_t size = git_blob_rawsize(blob);
+                        b.raw_data.assign(content, content + size);
+
+                        const auto dot = b.filepath.find_last_of('.');
+                        const auto slash = b.filepath.find_last_of("/\\");
+
+4. GitTrace/gittrace.cpp:528-557  score=0.0254  cosine=0.5731  lineage-adjusted=0.5731  relevance=related (confidence=0.373)  commit=43a49a5ab34127612f7926a775636172467c401d
+                        if (dot != std::string::npos && dot + 1 < b.filepath.size() &&
+                            (slash == std::string::npos || dot > slash) && dot > (slash == std::string::npos ? 0 : slash + 1)) {
+                            std::string extension = b.filepath.substr(dot + 1);
+                            std::transform(extension.begin(), extension.end(), extension.begin(), [](unsigned char c) {
+                                return static_cast<char>(std::tolower(c));
+                            });
+                            wcontext->extensions->insert(std::move(extension));
+                        }
+
+                        const std::size_t index = wcontext->res->size();
+                        wcontext->res->push_back(std::move(b));
+                        wcontext->processed_blobs->emplace(std::move(blob_identity), index);
+                    }
+
+                    git_blob_free(blob);
+                }
+
+                return 0;
+            };
+
+            git_tree_walk(tree, GIT_TREEWALK_PRE, tree_recursive, &context);
+            git_tree_free(tree);
+        }
+        git_commit_free(commit);
+    }
+    git_revwalk_free(walker);
+    metrics.history_walk_ms = std::chrono::duration<double, std::milli>(
+        Clock::now() - history_started).count();
+    metrics.unique_file_versions = (incremental_walk ? cached_chunk_indexes.size()
+                                                     : cached_states_seen.size()) + seen_blobs.size();
+
+5. main.cc:5-30  score=0.0278  cosine=0.6342  lineage-adjusted=0.6342  relevance=related (confidence=0.353)  commit=e2db25d8eb0fc8f3ea9263a531b2e72184eb11ae
+int main(int argc, char* argv[])
+{
+    if (argc > 2)
+    {
+        std::cerr << "Usage: " << argv[0] << " [repository-path]\n";
+        return 2;
+    }
+
+    const char* repositoryPath = argc == 2 ? argv[1] : ".";
+
+    GitTrace trace;
+    std::cout << "Opening repository: " << repositoryPath << '\n';
+    if (!trace.init(repositoryPath, true))
+    {
+        std::cerr << "Failed to initialize GitTrace. Check the repository path "
+                     "and embedding model configuration.\n";
+        return 1;
+    }
+
+    std::cout << "Reading Git history and parsing supported files...\n";
+    trace.beginGitTrace();
+
+    std::cout << "GitTrace finished. Collected " << trace.blobs.size()
+              << " unique text blob version(s).\n";
+    return 0;
+}
+Embedding backend: automatic device selection (4 threads).

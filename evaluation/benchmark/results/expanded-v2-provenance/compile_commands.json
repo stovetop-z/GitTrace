@@ -1,0 +1,782 @@
+[
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/main.cc.o -c /private/tmp/gittrace-expanded-v2/source/main.cc",
+  "file": "/private/tmp/gittrace-expanded-v2/source/main.cc",
+  "output": "CMakeFiles/GitTrace.dir/main.cc.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/GitTrace/laya_client.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/laya_client.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/laya_client.cpp",
+  "output": "CMakeFiles/GitTrace.dir/GitTrace/laya_client.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/GitTrace/chunkdb/chunkdb.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/chunkdb.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/chunkdb.cpp",
+  "output": "CMakeFiles/GitTrace.dir/GitTrace/chunkdb/chunkdb.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/GitTrace/chunkdb/retrieval.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/retrieval.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/retrieval.cpp",
+  "output": "CMakeFiles/GitTrace.dir/GitTrace/chunkdb/retrieval.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/GitTrace/chunkdb/index_store.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/index_store.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/index_store.cpp",
+  "output": "CMakeFiles/GitTrace.dir/GitTrace/chunkdb/index_store.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/GitTrace/gittrace.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/gittrace.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/gittrace.cpp",
+  "output": "CMakeFiles/GitTrace.dir/GitTrace/gittrace.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DGITTRACE_BUILD_ID=\\\"0.1.0+9d396948360c\\\" -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTrace.dir/GitTrace/utils/treesitter.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/utils/treesitter.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/utils/treesitter.cpp",
+  "output": "CMakeFiles/GitTrace.dir/GitTrace/utils/treesitter.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTraceRetrievalTest.dir/test.cpp.o -c /private/tmp/gittrace-expanded-v2/source/test.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/test.cpp",
+  "output": "CMakeFiles/GitTraceRetrievalTest.dir/test.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/chunkdb.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/chunkdb.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/chunkdb.cpp",
+  "output": "CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/chunkdb.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/retrieval.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/retrieval.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/retrieval.cpp",
+  "output": "CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/retrieval.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/index_store.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/index_store.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/chunkdb/index_store.cpp",
+  "output": "CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/index_store.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/gittrace.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/gittrace.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/gittrace.cpp",
+  "output": "CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/gittrace.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_SHARED -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -isystem /Users/stovetop/lib/libgit2-install/include -isystem /opt/homebrew/Cellar/tree-sitter/0.27.2/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/utils/treesitter.cpp.o -c /private/tmp/gittrace-expanded-v2/source/GitTrace/utils/treesitter.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/GitTrace/utils/treesitter.cpp",
+  "output": "CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/utils/treesitter.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/cc -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -o CMakeFiles/ggml-base.dir/ggml.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml.c",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/cc -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -o CMakeFiles/ggml-base.dir/ggml-alloc.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-alloc.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-alloc.c",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-backend.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend-meta.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend-meta.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-opt.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-opt.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-opt.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-threading.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-threading.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-threading.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/cc -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -o CMakeFiles/ggml-base.dir/ggml-quants.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-quants.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-quants.c",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_base_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-base.dir/gguf.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/gguf.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/gguf.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/cc -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/ggml-cpu.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/ggml-cpu.c",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/ggml-cpu.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/ggml-cpu.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/repack.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/repack.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/hbm.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/hbm.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/cc -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/quants.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/quants.c",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/traits.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/traits.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/amx/amx.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/amx/amx.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/amx/mmq.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/amx/mmq.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/tiled/tiled.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/tiled/tiled.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/tiled/tiled-kernel.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/tiled/tiled-kernel.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/binary-ops.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/binary-ops.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/unary-ops.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/unary-ops.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/vec.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/vec.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/ops.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/ops.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/llamafile/sgemm.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/llamafile/sgemm.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/cc -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/arch/arm/quants.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/arch/arm/quants.c",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_ACCELERATE -DGGML_USE_CPU_REPACK -DGGML_USE_LLAMAFILE -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_cpu_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -U__ARM_FEATURE_SVE -U__ARM_FEATURE_SME -mcpu=native+dotprod+i8mm+nosve+nosme -o CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/arch/arm/repack.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-cpu/arch/arm/repack.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend-dl.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend-dl.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_BUILD -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend-reg.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-backend-reg.cpp",
+  "output": "llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-blas",
+  "command": "/usr/bin/c++ -DACCELERATE_LAPACK_ILP64 -DACCELERATE_NEW_LAPACK -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_BLAS_USE_ACCELERATE -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_blas_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-blas/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-blas.dir/ggml-blas.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-blas/ggml-blas.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-blas/ggml-blas.cpp",
+  "output": "llama.cpp/ggml/src/ggml-blas/CMakeFiles/ggml-blas.dir/ggml-blas.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-metal.dir/ggml-metal.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal.cpp",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -o CMakeFiles/ggml-metal.dir/ggml-metal-device.m.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-device.m",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-device.m",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-device.m.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-metal.dir/ggml-metal-device.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-device.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-device.cpp",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-device.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-metal.dir/ggml-metal-common.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-common.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-common.cpp",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-common.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu11 -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -o CMakeFiles/ggml-metal.dir/ggml-metal-context.m.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-context.m",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-context.m",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-context.m.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-metal.dir/ggml-metal-fusion.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-fusion.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-fusion.cpp",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-fusion.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-metal.dir/ggml-metal-ops.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-ops.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-ops.cpp",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-ops.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/ggml-metal.dir/ggml-metal-tuning.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-tuning.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/ggml-metal-tuning.cpp",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-tuning.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_aux.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_aux.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_aux.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_aux.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_f16.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_f16.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_f16.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_f16.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_f32.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_f32.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_f32.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_f32.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q4_0.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q4_0.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q4_0.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q4_0.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q4_1.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q4_1.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q4_1.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q4_1.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q5_0.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q5_0.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q5_0.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q5_0.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q5_1.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q5_1.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q5_1.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q5_1.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q8_0.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q8_0.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_q8_0.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q8_0.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_f16.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_f16.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_f16.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_f16.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_f32.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_f32.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_f32.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_f32.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q4_0.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q4_0.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q4_0.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q4_0.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q4_1.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q4_1.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q4_1.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q4_1.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q5_0.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q5_0.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q5_0.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q5_0.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q5_1.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q5_1.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q5_1.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q5_1.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q8_0.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q8_0.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-fa_vec_q8_0.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q8_0.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-mul_mv.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-mul_mv.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-mul_mv.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-mul_mv.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-mul_mm.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-mul_mm.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-mul_mm.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-mul_mm.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-quantize.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-quantize.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-quantize.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-quantize.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-softmax.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-softmax.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-softmax.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-softmax.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-norm.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-norm.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-norm.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-norm.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-unary.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-unary.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-unary.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-unary.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-binbcast.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-binbcast.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-binbcast.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-binbcast.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-reduce.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-reduce.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-reduce.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-reduce.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-tri.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-tri.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-tri.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-tri.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-ssm.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-ssm.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-ssm.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-ssm.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-wkv.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-wkv.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-wkv.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-wkv.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-gated_delta_net.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-gated_delta_net.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-gated_delta_net.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-gated_delta_net.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-solve_tri.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-solve_tri.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-solve_tri.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-solve_tri.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-rope.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-rope.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-rope.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-rope.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-conv.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-conv.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-conv.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-conv.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-upscale.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-upscale.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-upscale.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-upscale.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-argsort.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-argsort.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-argsort.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-argsort.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-pool.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-pool.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-pool.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-pool.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal",
+  "command": "/usr/bin/cc -DGGML_BACKEND_BUILD -DGGML_BACKEND_SHARED -DGGML_METAL_EMBED_LIBRARY -DGGML_SCHED_MAX_COPIES=4 -DGGML_SHARED -D_DARWIN_C_SOURCE -D_XOPEN_SOURCE=600 -Dggml_metal_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/ggml-metal/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework -O3 -DNDEBUG -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -fPIC -o CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-misc.s.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-misc.s",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/ggml/src/ggml-metal/autogenerated/ggml-metal-embed-misc.s",
+  "output": "llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-misc.s.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o -c /private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx",
+  "file": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-adapter.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-adapter.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-adapter.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-adapter.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-arch.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-arch.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-arch.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-arch.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-batch.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-batch.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-batch.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-batch.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-chat.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-chat.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-chat.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-chat.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-context.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-context.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-context.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-context.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-cparams.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-cparams.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-cparams.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-cparams.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-grammar.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-grammar.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-grammar.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-grammar.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-graph.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-graph.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-graph.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-graph.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-hparams.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-hparams.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-hparams.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-hparams.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-impl.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-impl.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-impl.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-impl.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-io.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-io.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-io.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-io.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-kv-cache.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-iswa.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-iswa.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-dsa.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-dsa.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-dsa-iswa.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-dsa-iswa.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-msa.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-msa.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-dsv4.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-kv-cache-dsv4.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-memory.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-memory.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-hybrid.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-hybrid.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-hybrid-iswa.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-hybrid-iswa.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-hybrid-idx.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-hybrid-idx.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-recurrent.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-memory-recurrent.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-mmap.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-mmap.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-mmap.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-mmap.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-model-loader.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-model-loader.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-model-loader.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-model-loader.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-model-saver.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-model-saver.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-model-saver.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-model-saver.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-model.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-model.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-model.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-model.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-quant.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-quant.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-quant.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-quant.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-sampler.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-sampler.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-sampler.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-sampler.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/llama-vocab.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-vocab.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/llama-vocab.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/llama-vocab.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/unicode-data.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/unicode-data.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/unicode-data.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/unicode-data.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/src",
+  "command": "/usr/bin/c++ -DGGML_BACKEND_SHARED -DGGML_SHARED -DGGML_USE_BLAS -DGGML_USE_CPU -DGGML_USE_METAL -DLLAMA_BUILD -DLLAMA_SHARED -Dllama_EXPORTS -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/. -I/private/tmp/gittrace-expanded-v2/build/llama.cpp/src -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/../include -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/ggml/src/../include -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/llama.dir/unicode.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/src/unicode.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/src/unicode.cpp",
+  "output": "llama.cpp/src/CMakeFiles/llama.dir/unicode.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/vendor/hash",
+  "command": "/usr/bin/c++  -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/. -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -o CMakeFiles/vendor-hash.dir/hash.cpp.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/hash.cpp",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/hash.cpp",
+  "output": "llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/vendor/hash",
+  "command": "/usr/bin/cc  -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/. -O3 -DNDEBUG -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -w -o CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/xxhash/xxhash.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/xxhash/xxhash.c",
+  "output": "llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/vendor/hash",
+  "command": "/usr/bin/c++  -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/. -x c++ -O3 -DNDEBUG -std=gnu++17 -fPIC -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wmissing-prototypes -Wextra-semi -w -o CMakeFiles/vendor-hash.dir/sha1/sha1.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/sha1/sha1.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/sha1/sha1.c",
+  "output": "llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o"
+},
+{
+  "directory": "/private/tmp/gittrace-expanded-v2/build/llama.cpp/vendor/hash",
+  "command": "/usr/bin/cc  -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/.. -I/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/. -O3 -DNDEBUG -fPIC -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wunreachable-code-break -Wunreachable-code-return -Wdouble-promotion -w -o CMakeFiles/vendor-hash.dir/sha256/sha256.c.o -c /private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/sha256/sha256.c",
+  "file": "/private/tmp/gittrace-expanded-v2/source/llama.cpp/vendor/hash/sha256/sha256.c",
+  "output": "llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha256/sha256.c.o"
+}
+]

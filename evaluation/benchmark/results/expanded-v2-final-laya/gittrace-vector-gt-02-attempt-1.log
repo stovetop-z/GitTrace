@@ -1,0 +1,183 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+Reranker assessing 10 candidates...
+Reranker accepted 5/10 candidates as relevant.
+
+1. GitTrace/gittrace.cpp:50-94  score=0.5444  cosine=0.5444  lineage-adjusted=0.5444  relevance=related (confidence=0.469)  commit=9d755e01956de1d5d8491876715b05d0f719bef5
+void GitTrace::beginGitTrace()
+{
+    if (!repo) {
+        std::cerr << "Cannot read commits before initializing GitTrace\n";
+        return;
+    }
+
+    git_revwalk* walker = nullptr;
+    if (git_revwalk_new(&walker, repo) < 0) {
+        std::cerr << "Could not create commit walker\n";
+        return;
+    }
+    git_revwalk_push_head(walker);
+    std::set<std::string> extensions;
+
+    git_oid oid;
+    std::unordered_set<std::string> seen_blobs;
+    while(git_revwalk_next(&oid, walker) == 0)
+    {
+        git_commit* commit = nullptr;
+        if(git_commit_lookup(&commit, repo, &oid) < 0) continue;
+
+        // SHA
+        char sha[41] = {0};
+        git_oid_tostr(sha, sizeof(sha), &oid);
+
+        // Mod and Author info
+        git_time_t commit_time = git_commit_time(commit);
+        const git_signature* auth = git_commit_author(commit);
+
+        git_tree* tree = nullptr;
+        if(git_commit_tree(&tree, commit) == 0)
+        {
+            struct Context
+            {
+                git_repository* repo;
+                std::string curr_sha, a_name, a_email;
+                int64_t timestamp;
+                std::vector<Blob>* res;
+                std::unordered_set<std::string>* processed_blobs; 
+                std::set<std::string>* extensions;
+            };
+
+            Context context {repo, sha, auth->name, auth->email, static_cast<int64_t>(commit_time), &blobs, &seen_blobs, &extensions};
+
+
+2. main.cc:75-108  score=0.5706  cosine=0.5706  lineage-adjusted=0.5706  relevance=related (confidence=0.409)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url)
+{
+    std::cout << "\nInteractive chunk search (enter :q to quit, :help for help).\n";
+    if (use_laya) std::cout << "Laya reranker: " << laya_url << '\n';
+    LayaClient laya(laya_url);
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+
+        const std::size_t candidate_k = use_laya
+            ? (top_k >= 16 ? 32 : top_k * 2)
+            : top_k;
+        const std::vector<ChunkMatch> matches = trace.searchChunks(query, candidate_k);
+        if (matches.empty()) {
+            std::cout << "No matching chunks found.\n";
+            continue;
+        }
+
+        if (use_laya) {
+            std::vector<LayaMatch> reranked;
+            std::string error;
+            std::cout << "Laya assessing " << matches.size() << " candidates...\n";
+            if (laya.rerank(query, matches, reranked, error)) {
+                std::size_t accepted = 0;
+                for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+                std::cout << "Laya accepted " << accepted << '/' << reranked.size()
+
+3. main.cc:134-178  score=0.5503  cosine=0.5503  lineage-adjusted=0.5503  relevance=related (confidence=0.398)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+int main(int argc, char* argv[])
+{
+    std::string repository_path = ".";
+    bool repo_was_set = false;
+    bool embeddings_enabled = true;
+    bool list_blobs = false;
+    bool interactive_enabled = true;
+    bool use_laya = true;
+    std::size_t top_k = 5;
+    const char* configured_laya_url = std::getenv("GITTRACE_LAYA_URL");
+    std::string laya_url = configured_laya_url && *configured_laya_url
+        ? configured_laya_url : "http://127.0.0.1:8787/rerank";
+
+    for (int i = 1; i < argc; ++i) {
+        const std::string arg = argv[i];
+        if (arg == "-h" || arg == "--help") {
+            print_usage(argv[0]);
+            return 0;
+        }
+        if (arg == "-r" || arg == "--repo") {
+            if (i + 1 >= argc) {
+                std::cerr << "Error: " << arg << " requires a repository path.\n";
+                print_usage(argv[0]);
+                return 2;
+            }
+            if (repo_was_set) {
+                std::cerr << "Error: repository path was specified more than once.\n";
+                return 2;
+            }
+            repository_path = argv[++i];
+            repo_was_set = true;
+            continue;
+        }
+        if (arg == "--no-embeddings") {
+            embeddings_enabled = false;
+            continue;
+        }
+        if (arg == "--list") {
+            list_blobs = true;
+            continue;
+        }
+        if (arg == "--no-interactive") {
+            interactive_enabled = false;
+            continue;
+        }
+
+4. test_cli.py:65-79  score=0.5783  cosine=0.5783  lineage-adjusted=0.5783  relevance=related (confidence=0.389)  commit=0674f66369180839f1a13e6878b2d9dfdd8f9cdc
+def test_scans_explicit_custom_repository(self):
+        with tempfile.TemporaryDirectory(prefix="gittrace-cli-test-") as temp_dir:
+            repository = self.make_repository(Path(temp_dir))
+            result = self.run_cli(
+                "--repo", repository,
+                "--no-embeddings",
+                "--no-interactive",
+                "--list",
+            )
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Opening repository:", result.stdout)
+        self.assertIn("probe.txt", result.stdout)
+        self.assertIn("Collected 1 unique text blob version(s)", result.stdout)
+        self.assertIn("Embeddings were skipped", result.stdout)
+
+5. main.cc:5-30  score=0.6037  cosine=0.6037  lineage-adjusted=0.6037  relevance=related (confidence=0.373)  commit=e2db25d8eb0fc8f3ea9263a531b2e72184eb11ae
+int main(int argc, char* argv[])
+{
+    if (argc > 2)
+    {
+        std::cerr << "Usage: " << argv[0] << " [repository-path]\n";
+        return 2;
+    }
+
+    const char* repositoryPath = argc == 2 ? argv[1] : ".";
+
+    GitTrace trace;
+    std::cout << "Opening repository: " << repositoryPath << '\n';
+    if (!trace.init(repositoryPath, true))
+    {
+        std::cerr << "Failed to initialize GitTrace. Check the repository path "
+                     "and embedding model configuration.\n";
+        return 1;
+    }
+
+    std::cout << "Reading Git history and parsing supported files...\n";
+    trace.beginGitTrace();
+
+    std::cout << "GitTrace finished. Collected " << trace.blobs.size()
+              << " unique text blob version(s).\n";
+    return 0;
+}
+Embedding backend: automatic device selection (4 threads).

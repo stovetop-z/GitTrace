@@ -1,0 +1,171 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: Which HTTP paths are registered for the server's embedding endpoints?
+Reranker assessing 10 candidates...
+Reranker accepted 8/10 candidates as relevant.
+
+1. tools/server/server-http.cpp:234-277  score=18.4712  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.534)  commit=e87b864202f4b8158392066364d6804f016e922a
+        SRV_TRC("api_keys: %zu keys loaded\n", params.api_keys.size());
+    }
+
+    //
+    // Middlewares
+    //
+
+    // Frontend paths - all embedded UI assets
+    static const std::unordered_set<std::string> frontend_paths = []() {
+        std::unordered_set<std::string> paths { "/" };
+        for (const llama_ui_asset & a : llama_ui_get_assets()) {
+            paths.insert("/" + a.name);
+        }
+        return paths;
+    }();
+
+    // Public endpoints - API routes plus all embedded UI assets
+    static const std::unordered_set<std::string> get_public_endpoints = []() {
+        std::unordered_set<std::string> endpoints {
+            "/health",
+            "/v1/health",
+        };
+        endpoints.insert(frontend_paths.begin(), frontend_paths.end());
+        return endpoints;
+    }();
+
+    auto middleware_validate_api_key = [api_keys = params.api_keys](const httplib::Request & req, httplib::Response & res) {
+        // If API key is not set, skip validation
+        if (api_keys.empty()) {
+            return true;
+        }
+
+        // If path is public or a UI asset, skip validation
+        if (get_public_endpoints.count(req.path)) {
+            return true;
+        }
+
+        // Check for API key in the Authorization header
+        std::string req_api_key = req.get_header_value("Authorization");
+        if (req_api_key.empty()) {
+            // retry with anthropic header
+            req_api_key = req.get_header_value("X-Api-Key");
+        }
+
+
+2. tools/server/server-http.cpp:814-850  score=17.3465  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.507)  commit=e87b864202f4b8158392066364d6804f016e922a
+void server_http_context::register_gcp_compat() const {
+    const gcp_params gcp;
+
+    if (!gcp.enabled) {
+        // do nothing
+        return;
+    }
+
+    if (handlers.count(gcp.path_predict)) {
+        SRV_ERR("AIP_PREDICT_ROUTE=%s conflicts with an existing llama-server route\n", gcp.path_predict.c_str());
+        exit(1);
+    }
+
+    // camelCase alias -> canonical path (first registration wins on collision)
+    // e.g. "chatCompletions" -> "/v1/chat/completions"
+    std::unordered_map<std::string, std::string> alias_to_path;
+    for (const auto & [path, _] : handlers) {
+        alias_to_path.emplace(path_to_gcp_format(path), path);
+    }
+
+    if (!gcp.path_health.empty()) {
+        const auto health_handler = handlers.find("/health");
+        GGML_ASSERT(health_handler != handlers.end());
+        get(gcp.path_health, health_handler->second);
+    }
+
+    post(gcp.path_predict, [this, alias_to_path = std::move(alias_to_path)](const server_http_req & req) -> server_http_res_ptr {
+        static const auto build_error = [](const std::string & message, error_type type) -> json {
+            return json {{"error", format_error_response(message, type)}};
+        };
+
+        json data;
+        try {
+            data = json::parse(req.body);
+        } catch (const std::exception & e) {
+            auto res = std::make_unique<server_http_res>();
+            res->status = 400;
+
+3. tools/server/server-http.cpp:729-745  score=14.6301  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.502)  commit=e87b864202f4b8158392066364d6804f016e922a
+        server_http_req_ptr request = std::make_unique<server_http_req>(server_http_req{
+            get_params(req),
+            get_headers(req),
+            req.path,
+            build_query_string(req),
+            body,
+            std::move(files),
+            req.is_connection_closed
+        });
+        server_http_res_ptr response = handler(*request);
+        process_handler_response(std::move(request), response, res);
+    };
+    const std::string full_path = path_prefix + path;
+    for (const auto & srv : pimpl->servers) {
+        srv->Post(full_path, callback);
+    }
+}
+
+4. tools/server/server-http.h:67-102  score=20.0701  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.489)  commit=e87b864202f4b8158392066364d6804f016e922a
+struct server_http_context {
+    class Impl;
+    std::unique_ptr<Impl> pimpl;
+
+    std::atomic<bool> is_ready = false;
+
+    // note: the handler should never throw exceptions
+    using handler_t = std::function<server_http_res_ptr(const server_http_req & req)>;
+    mutable std::unordered_map<std::string, handler_t> handlers;
+
+    std::string path_prefix;
+    int port    = 8080;
+    bool is_ssl = false;
+
+    server_http_context();
+    ~server_http_context();
+
+    bool init(const common_params & params);
+    bool start();
+    void stop() const;
+    void join();
+
+    void get(const std::string & path, const handler_t & handler) const;
+    void post(const std::string & path, const handler_t & handler) const;
+    void del(const std::string & path, const handler_t & handler) const;
+
+    // Register the Google Cloud Platform (Vertex AI) compat (AIP_PREDICT_ROUTE env var, or /predict)
+    // Must be called AFTER all other API routes are registered
+    void register_gcp_compat() const;
+
+    // for debugging
+    std::vector<std::string> listening_addresses;
+
+private:
+    bool init_listener(const common_params & params);
+}
+
+5. tools/server/server-http.cpp:675-694  score=14.7900  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.486)  commit=e87b864202f4b8158392066364d6804f016e922a
+void server_http_context::get(const std::string & path, const server_http_context::handler_t & handler) const {
+    handlers.emplace(path, handler);
+    auto callback = [handler](const httplib::Request & req, httplib::Response & res) {
+        server_http_req_ptr request = std::make_unique<server_http_req>(server_http_req{
+            get_params(req),
+            get_headers(req),
+            req.path,
+            build_query_string(req),
+            req.body,
+            {},
+            req.is_connection_closed
+        });
+        server_http_res_ptr response = handler(*request);
+        process_handler_response(std::move(request), response, res);
+    };
+    const std::string full_path = path_prefix + path;
+    for (const auto & srv : pimpl->servers) {
+        srv->Get(full_path, callback);
+    }
+}

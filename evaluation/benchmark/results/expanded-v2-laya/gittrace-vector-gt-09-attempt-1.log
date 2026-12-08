@@ -1,0 +1,175 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: If the relevance service is unreachable, what results does the command-line tool show?
+Reranker assessing 10 candidates...
+Reranker accepted 6/10 candidates as relevant.
+
+1. main.cc:129-162  score=0.5372  cosine=0.6057  lineage-adjusted=0.5372  relevance=related (confidence=0.426)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url)
+{
+    LayaClient laya(laya_url);
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+
+        const std::size_t candidate_k = use_laya
+            ? (top_k >= 16 ? 32 : top_k * 2)
+            : top_k;
+        const std::vector<ChunkMatch> matches = trace.searchChunks(query, candidate_k);
+        if (matches.empty()) {
+            std::cout << "No matching chunks found.\n";
+            continue;
+        }
+
+        if (use_laya) {
+            std::vector<LayaMatch> reranked;
+            std::string error;
+            std::cout << "Reranker assessing " << matches.size() << " candidates...\n";
+            if (laya.rerank(query, matches, reranked, error)) {
+                std::size_t accepted = 0;
+                for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+                std::cout << "Reranker accepted " << accepted << '/' << reranked.size()
+                          << " candidates as relevant.\n";
+                if (accepted == 0) {
+
+2. main.cc:75-108  score=0.6045  cosine=0.6045  lineage-adjusted=0.6045  relevance=related (confidence=0.420)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url)
+{
+    std::cout << "\nInteractive chunk search (enter :q to quit, :help for help).\n";
+    if (use_laya) std::cout << "Laya reranker: " << laya_url << '\n';
+    LayaClient laya(laya_url);
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+
+        const std::size_t candidate_k = use_laya
+            ? (top_k >= 16 ? 32 : top_k * 2)
+            : top_k;
+        const std::vector<ChunkMatch> matches = trace.searchChunks(query, candidate_k);
+        if (matches.empty()) {
+            std::cout << "No matching chunks found.\n";
+            continue;
+        }
+
+        if (use_laya) {
+            std::vector<LayaMatch> reranked;
+            std::string error;
+            std::cout << "Laya assessing " << matches.size() << " candidates...\n";
+            if (laya.rerank(query, matches, reranked, error)) {
+                std::size_t accepted = 0;
+                for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+                std::cout << "Laya accepted " << accepted << '/' << reranked.size()
+
+3. main.cc:16-32  score=0.5638  cosine=0.5638  lineage-adjusted=0.5638  relevance=related (confidence=0.419)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+void print_usage(const char* program)
+{
+    std::cout << "Usage: " << program << " [options] [repository-path]\n"
+              << "\nOptions:\n"
+              << "  -r, --repo PATH      Repository to scan (default: current directory)\n"
+              << "      --no-embeddings  Skip model loading and embedding generation\n"
+              << "      --list           Print each unique file version found\n"
+              << "      --top-k N        Number of similar chunks per query (default: 5)\n"
+              << "      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\n"
+              << "      --no-laya        Show vector results without Laya reranking\n"
+              << "      --no-interactive  Finish after indexing without starting the query prompt\n"
+              << "  -h, --help           Show this help\n"
+              << "\nExamples:\n"
+              << "  " << program << " --repo /path/to/project --top-k 8\n"
+              << "  " << program << " --repo /path/to/project --no-embeddings --list\n"
+              << "  " << program << " /path/to/project\n";
+}
+
+4. main.cc:398-436  score=0.5461  cosine=0.5461  lineage-adjusted=0.5461  relevance=related (confidence=0.417)  commit=43a49a5ab34127612f7926a775636172467c401d
+            use_retrieval_instruction = std::string(argv[++i]) == "instructed";
+            continue;
+        }
+        if (arg == "--retrieval-mode") {
+            if (i + 1 >= argc) {
+                std::cerr << "Error: --retrieval-mode requires vector, keyword, or hybrid.\n";
+                return 2;
+            }
+            const std::string mode = argv[++i];
+            if (mode == "vector") retrieval_mode = RetrievalMode::Vector;
+            else if (mode == "keyword") retrieval_mode = RetrievalMode::Keyword;
+            else if (mode == "hybrid") retrieval_mode = RetrievalMode::Hybrid;
+            else {
+                std::cerr << "Error: --retrieval-mode must be vector, keyword, or hybrid.\n";
+                return 2;
+            }
+            continue;
+        }
+        if (arg == "--query-expansion") {
+            expand_query_terms = true;
+            continue;
+        }
+        if (arg == "--query") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: --query requires non-empty text.\n";
+                return 2;
+            }
+            queries.emplace_back(argv[++i]);
+            continue;
+        }
+        if (arg == "--profile") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: --profile requires a file path.\n";
+                return 2;
+            }
+            profile_path = argv[++i];
+            continue;
+        }
+        if (arg == "--laya-url") {
+
+5. main.cc:75-107  score=0.5636  cosine=0.6355  lineage-adjusted=0.5636  relevance=related (confidence=0.412)  commit=0674f66369180839f1a13e6878b2d9dfdd8f9cdc
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url)
+{
+    std::cout << "\nInteractive chunk search (enter :q to quit, :help for help).\n";
+    if (use_laya) std::cout << "Relevance reranker: " << laya_url << '\n';
+    LayaClient laya(laya_url);
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+
+        const std::size_t candidate_k = use_laya
+            ? (top_k >= 16 ? 32 : top_k * 2)
+            : top_k;
+        const std::vector<ChunkMatch> matches = trace.searchChunks(query, candidate_k);
+        if (matches.empty()) {
+            std::cout << "No matching chunks found.\n";
+            continue;
+        }
+
+        if (use_laya) {
+            std::vector<LayaMatch> reranked;
+            std::string error;
+            std::cout << "Reranker assessing " << matches.size() << " candidates...\n";
+            if (laya.rerank(query, matches, reranked, error)) {
+                std::size_t accepted = 0;
+                for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+Embedding backend: automatic device selection (4 threads).

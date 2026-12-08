@@ -1,0 +1,1288 @@
+{
+  "repo": "gittrace",
+  "snapshot": "55aa19664c71ab3f481ad680e4e4a0d255b9c7a6",
+  "runs": {
+    "vector": {
+      "questions": [
+        {
+          "question_id": "gt-01",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 147,
+              "end_line": 170,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-02",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 50,
+              "end_line": 94,
+              "commit": "9d755e01956de1d5d8491876715b05d0f719bef5",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 134,
+              "end_line": 178,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "test_cli.py",
+              "start_line": 65,
+              "end_line": 79,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 5,
+              "end_line": 30,
+              "commit": "e2db25d8eb0fc8f3ea9263a531b2e72184eb11ae",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-03",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 5,
+              "end_line": 30,
+              "commit": "e2db25d8eb0fc8f3ea9263a531b2e72184eb11ae",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 28,
+              "end_line": 63,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 134,
+              "end_line": 178,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-04",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 98,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 50,
+              "end_line": 94,
+              "commit": "9d755e01956de1d5d8491876715b05d0f719bef5",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/chunkdb.h",
+              "start_line": 47,
+              "end_line": 61,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 499,
+              "end_line": 527,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.2,
+          "first_relevant_rank": 5
+        },
+        {
+          "question_id": "gt-05",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 228,
+              "end_line": 243,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 640,
+              "end_line": 654,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 35,
+              "end_line": 47,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 23,
+              "end_line": 67,
+              "commit": "9d755e01956de1d5d8491876715b05d0f719bef5",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-06",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunkdb.h",
+              "start_line": 47,
+              "end_line": 61,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-07",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 228,
+              "end_line": 243,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 129,
+              "end_line": 162,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 107,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 538,
+              "end_line": 557,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-08",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 538,
+              "end_line": 557,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 228,
+              "end_line": 243,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 107,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/chunkdb/chunkdb.h",
+              "start_line": 46,
+              "end_line": 48,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-09",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 129,
+              "end_line": 162,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 16,
+              "end_line": 32,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 398,
+              "end_line": 436,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 107,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        }
+      ],
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.022222222222222223,
+        "recall_at_5": 0.1111111111111111,
+        "mrr": 0.022222222222222223
+      }
+    },
+    "keyword": {
+      "questions": [
+        {
+          "question_id": "gt-01",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunk.h",
+              "start_line": 8,
+              "end_line": 40,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunkdb.h",
+              "start_line": 11,
+              "end_line": 45,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/chunk.h",
+              "start_line": 46,
+              "end_line": 52,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 177,
+              "end_line": 177,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-02",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 25,
+              "end_line": 61,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 243,
+              "end_line": 279,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "first_relevant_rank": 2
+        },
+        {
+          "question_id": "gt-03",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 93,
+              "end_line": 109,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/retrieval.cpp",
+              "start_line": 45,
+              "end_line": 70,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "test.cpp",
+              "start_line": 28,
+              "end_line": 63,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-04",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 18,
+              "end_line": 23,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 21,
+              "end_line": 26,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 115,
+              "end_line": 148,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 320,
+              "end_line": 345,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "laya_service.py",
+              "start_line": 178,
+              "end_line": 204,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-05",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 640,
+              "end_line": 654,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 72,
+              "end_line": 83,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/index_store.h",
+              "start_line": 24,
+              "end_line": 30,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 33,
+              "end_line": 55,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-06",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 49,
+              "end_line": 53,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 91,
+              "end_line": 111,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-07",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 28,
+              "end_line": 63,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/retrieval.cpp",
+              "start_line": 147,
+              "end_line": 160,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "first_relevant_rank": 2
+        },
+        {
+          "question_id": "gt-08",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 287,
+              "end_line": 314,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 153,
+              "end_line": 185,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 203,
+              "end_line": 226,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 228,
+              "end_line": 243,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 398,
+              "end_line": 436,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-09",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "laya_service.py",
+              "start_line": 95,
+              "end_line": 128,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        }
+      ],
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.044444444444444446,
+        "recall_at_5": 0.2222222222222222,
+        "mrr": 0.1111111111111111
+      }
+    },
+    "hybrid": {
+      "questions": [
+        {
+          "question_id": "gt-01",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/chunk.h",
+              "start_line": 46,
+              "end_line": 52,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/chunkdb.cpp",
+              "start_line": 147,
+              "end_line": 170,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-02",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 50,
+              "end_line": 94,
+              "commit": "9d755e01956de1d5d8491876715b05d0f719bef5",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 25,
+              "end_line": 61,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "test_cli.py",
+              "start_line": 65,
+              "end_line": 87,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "test_cli.py",
+              "start_line": 65,
+              "end_line": 79,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-03",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 5,
+              "end_line": 30,
+              "commit": "e2db25d8eb0fc8f3ea9263a531b2e72184eb11ae",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 68,
+              "end_line": 92,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "test.cpp",
+              "start_line": 28,
+              "end_line": 63,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 25,
+              "end_line": 61,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-04",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 64,
+              "end_line": 98,
+              "commit": "d77c3ccebcd22970ed4b21c58d35a810b60fa72b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 472,
+              "end_line": 498,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 499,
+              "end_line": 527,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 528,
+              "end_line": 557,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 5,
+              "end_line": 30,
+              "commit": "e2db25d8eb0fc8f3ea9263a531b2e72184eb11ae",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "first_relevant_rank": 2
+        },
+        {
+          "question_id": "gt-05",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "test.cpp",
+              "start_line": 93,
+              "end_line": 127,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 113,
+              "end_line": 140,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "GitTrace/gittrace.cpp",
+              "start_line": 640,
+              "end_line": 654,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 35,
+              "end_line": 47,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "test_cli.py",
+              "start_line": 127,
+              "end_line": 134,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-06",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "GitTrace/chunkdb/index_store.cpp",
+              "start_line": 211,
+              "end_line": 236,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 93,
+              "end_line": 127,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-07",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 228,
+              "end_line": 243,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "test.cpp",
+              "start_line": 28,
+              "end_line": 63,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 108,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 75,
+              "end_line": 107,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-08",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "main.cc",
+              "start_line": 153,
+              "end_line": 185,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 538,
+              "end_line": 557,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 203,
+              "end_line": 226,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "main.cc",
+              "start_line": 228,
+              "end_line": 243,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "main.cc",
+              "start_line": 398,
+              "end_line": 436,
+              "commit": "43a49a5ab34127612f7926a775636172467c401d",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "gt-09",
+          "repo": "gittrace",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "laya_service.py",
+              "start_line": 95,
+              "end_line": 128,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "main.cc",
+              "start_line": 16,
+              "end_line": 32,
+              "commit": "0674f66369180839f1a13e6878b2d9dfdd8f9cdc",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "main.cc",
+              "start_line": 16,
+              "end_line": 32,
+              "commit": "7c1352366b18c9a85aa07e624cffa11e43b1cd1b",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        }
+      ],
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.044444444444444446,
+        "recall_at_5": 0.1111111111111111,
+        "mrr": 0.05555555555555555
+      }
+    }
+  }
+}

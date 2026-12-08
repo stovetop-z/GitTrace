@@ -1,0 +1,72 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How does unsigned decimal formatting write digits in pairs?
+Reranker assessing 10 candidates...
+Reranker accepted 10/10 candidates as relevant.
+
+1. include/fmt/chrono.h:1799-1809  score=14.4574  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.464)  commit=64db979e38ec644b1798e41610b28c8d2c8a2739
+void write(Rep value, int width, pad_type pad = pad_type::zero) {
+    write_sign();
+    if (isnan(value)) return write_nan();
+    uint32_or_64_or_128_t<int> n =
+        to_unsigned(to_nonnegative_int(value, max_value<int>()));
+    int num_digits = detail::count_digits(n);
+    if (width > num_digits) {
+      out = detail::write_padding(out, pad, width - num_digits);
+    }
+    out = format_decimal<char_type>(out, n, num_digits);
+  }
+
+2. include/fmt/chrono.h:1795-1805  score=14.4574  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.459)  commit=3607e92dc95ccfa4a08534a9738efd8be41138d9
+void write(Rep value, int width, pad_type pad = pad_type::zero) {
+    write_sign();
+    if (isnan(value)) return write_nan();
+    uint32_or_64_or_128_t<int> n =
+        to_unsigned(to_nonnegative_int(value, max_value<int>()));
+    int num_digits = detail::count_digits(n);
+    if (width > num_digits) {
+      out = detail::write_padding(out, pad, width - num_digits);
+    }
+    out = format_decimal<char_type>(out, n, num_digits);
+  }
+
+3. include/fmt/chrono.h:1795-1805  score=14.4574  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.459)  commit=989826ce50e39985ecbb56719b1396ffe6ed08ae
+void write(Rep value, int width, pad_type pad = pad_type::zero) {
+    write_sign();
+    if (isnan(value)) return write_nan();
+    uint32_or_64_or_128_t<int> n =
+        to_unsigned(to_nonnegative_int(value, max_value<int>()));
+    int num_digits = detail::count_digits(n);
+    if (width > num_digits) {
+      out = detail::write_padding(out, pad, width - num_digits);
+    }
+    out = format_decimal<char_type>(out, n, num_digits);
+  }
+
+4. include/fmt/chrono.h:1795-1805  score=14.4574  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.459)  commit=b9e0e94a016b0f93c1bf8d7b0d609b346ab16959
+void write(Rep value, int width, pad_type pad = pad_type::zero) {
+    write_sign();
+    if (isnan(value)) return write_nan();
+    uint32_or_64_or_128_t<int> n =
+        to_unsigned(to_nonnegative_int(value, max_value<int>()));
+    int num_digits = detail::count_digits(n);
+    if (width > num_digits) {
+      out = detail::write_padding(out, pad, width - num_digits);
+    }
+    out = format_decimal<char_type>(out, n, num_digits);
+  }
+
+5. include/fmt/chrono.h:1779-1789  score=14.4574  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.455)  commit=6d69f0c5f26657b9ae8643db868f21de05870ead
+void write(Rep value, int width, pad_type pad = pad_type::zero) {
+    write_sign();
+    if (isnan(value)) return write_nan();
+    uint32_or_64_or_128_t<int> n =
+        to_unsigned(to_nonnegative_int(value, max_value<int>()));
+    int num_digits = detail::count_digits(n);
+    if (width > num_digits) {
+      out = detail::write_padding(out, pad, width - num_digits);
+    }
+    out = format_decimal<char_type>(out, n, num_digits);
+  }

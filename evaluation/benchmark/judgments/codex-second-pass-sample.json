@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "reviewer": "Codex second-pass AI audit (not human or independent)",
+  "inputs": {
+    "questions_sha256": "23eab664b8990cbbeec35a8671e7a23c45b018ad17f09f2c488c89136309b8a6",
+    "candidate_capture_sha256": "e8d48182c9013fc3f1d70521086ea53eb932f5acb95ed001010d0870c7194d6f"
+  },
+  "judgments": {
+    "gt-01:30": {
+      "question_id": "gt-01",
+      "id": "30",
+      "label": "related",
+      "reason": "Historical search ranks cosine similarity but does not apply or describe lineage depth.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618338+00:00"
+    },
+    "gt-01:81": {
+      "question_id": "gt-01",
+      "id": "81",
+      "label": "irrelevant",
+      "reason": "Search declarations alone do not explain similarity or lineage adjustment.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618454+00:00"
+    },
+    "gt-04:174": {
+      "question_id": "gt-04",
+      "id": "174",
+      "label": "related",
+      "reason": "Historical blob-hash reuse is relevant context but does not distinguish identical blobs at different paths.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618456+00:00"
+    },
+    "gt-04:163": {
+      "question_id": "gt-04",
+      "id": "163",
+      "label": "related",
+      "reason": "History traversal and the seen-blobs set provide context for reuse, but do not show path-sensitive identity.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618457+00:00"
+    },
+    "gt-07:48": {
+      "question_id": "gt-07",
+      "id": "48",
+      "label": "related",
+      "reason": "Uses and orders lexical scores but omits the BM25 term scoring calculation.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618458+00:00"
+    },
+    "gt-07:77": {
+      "question_id": "gt-07",
+      "id": "77",
+      "label": "irrelevant",
+      "reason": "Search API declarations do not explain BM25 scoring.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618459+00:00"
+    },
+    "llama-01:1325": {
+      "question_id": "llama-01",
+      "id": "1325",
+      "label": "related",
+      "reason": "Iterates loaded GGUF metadata but does not show opening the main file or indexing tensors.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618461+00:00"
+    },
+    "llama-01:175": {
+      "question_id": "llama-01",
+      "id": "175",
+      "label": "irrelevant",
+      "reason": "Configures model examples and provides no GGUF loading or indexing logic.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618462+00:00"
+    },
+    "llama-04:854": {
+      "question_id": "llama-04",
+      "id": "854",
+      "label": "related",
+      "reason": "Advances grammar stacks, which is relevant to grammar state, but does not show candidate-token rejection.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618464+00:00"
+    },
+    "llama-04:2749": {
+      "question_id": "llama-04",
+      "id": "2749",
+      "label": "irrelevant",
+      "reason": "Server batch processing does not explain grammar-based rejection.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618465+00:00"
+    },
+    "llama-07:2825": {
+      "question_id": "llama-07",
+      "id": "2825",
+      "label": "irrelevant",
+      "reason": "Counts prompt tokens and constructs an HTTP response; no chat-template buffer handling.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618466+00:00"
+    },
+    "llama-07:2582": {
+      "question_id": "llama-07",
+      "id": "2582",
+      "label": "related",
+      "reason": "Shows the configuration controlling Jinja use but does not handle the output buffer.",
+      "reviewed_at_utc": "2026-12-08T00:45:39.618468+00:00"
+    }
+  }
+}

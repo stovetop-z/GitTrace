@@ -1,0 +1,53 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How are the alignment characters mapped to left, right, and center alignment?
+Reranker assessing 10 candidates...
+Reranker accepted 9/10 candidates as relevant.
+
+1. include/fmt/base.h:761-763  score=0.3882  cosine=0.3882  lineage-adjusted=0.3882  relevance=related (confidence=0.453)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+constexpr auto align() const -> align {
+    return static_cast<fmt::align>((data_ & align_mask) >> align_shift);
+  }
+
+2. include/fmt/base.h:1301-1308  score=0.4882  cosine=0.4882  lineage-adjusted=0.4882  relevance=related (confidence=0.449)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+
+3. include/fmt/base.h:1301-1308  score=0.4330  cosine=0.4882  lineage-adjusted=0.4330  relevance=related (confidence=0.449)  commit=251320fcb7feb20f03afab7bbdede9501c2a28ce
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+
+4. include/fmt/base.h:1301-1308  score=0.3840  cosine=0.4882  lineage-adjusted=0.3840  relevance=related (confidence=0.449)  commit=db30fb3b816709907d6a446f3b1c1d0552eba9ed
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+
+5. include/fmt/base.h:1301-1308  score=0.4324  cosine=0.4875  lineage-adjusted=0.4324  relevance=related (confidence=0.449)  commit=5676e408f54383024e7ef8d20a253d9de891e1c2
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+Embedding backend: automatic device selection (4 threads).

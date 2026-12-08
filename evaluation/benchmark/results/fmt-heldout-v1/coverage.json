@@ -1,0 +1,273 @@
+{
+  "spans": [
+    {
+      "question_id": "fmt-01",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/base.h",
+        "start_line": 1318,
+        "end_line": 1325,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 2
+    },
+    {
+      "question_id": "fmt-02",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/base.h",
+        "start_line": 1417,
+        "end_line": 1438,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-02",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/base.h",
+        "start_line": 1359,
+        "end_line": 1375,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 4
+    },
+    {
+      "question_id": "fmt-02",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/base.h",
+        "start_line": 1382,
+        "end_line": 1414,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-03",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/base.h",
+        "start_line": 1583,
+        "end_line": 1598,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 2
+    },
+    {
+      "question_id": "fmt-04",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/args.h",
+        "start_line": 181,
+        "end_line": 196,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-04",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/args.h",
+        "start_line": 78,
+        "end_line": 96,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-05",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/format.h",
+        "start_line": 1770,
+        "end_line": 1783,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-05",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/format.h",
+        "start_line": 1681,
+        "end_line": 1705,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-05",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/format.h",
+        "start_line": 1707,
+        "end_line": 1719,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-05",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/format.h",
+        "start_line": 1732,
+        "end_line": 1767,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-05",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/format.h",
+        "start_line": 2113,
+        "end_line": 2138,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-06",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/chrono.h",
+        "start_line": 538,
+        "end_line": 572,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 8
+    },
+    {
+      "question_id": "fmt-07",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/chrono.h",
+        "start_line": 589,
+        "end_line": 622,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 8
+    },
+    {
+      "question_id": "fmt-08",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "src/os.cc",
+        "start_line": 172,
+        "end_line": 178,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-09",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/ranges.h",
+        "start_line": 346,
+        "end_line": 349,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-09",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/base.h",
+        "start_line": 945,
+        "end_line": 953,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-09",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/ranges.h",
+        "start_line": 110,
+        "end_line": 114,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 2
+    },
+    {
+      "question_id": "fmt-10",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "include/fmt/format.h",
+        "start_line": 1176,
+        "end_line": 1198,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-11",
+      "unit": "designated_evidence",
+      "span": {
+        "path": "src/os.cc",
+        "start_line": 180,
+        "end_line": 186,
+        "commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+      },
+      "overlapping_chunks": 1
+    },
+    {
+      "question_id": "fmt-12",
+      "unit": "before",
+      "span": {
+        "path": "include/fmt/chrono.h",
+        "start_line": 916,
+        "end_line": 922,
+        "commit": "f10b6dd8166d1b49e1b2e7511ceae063bb24edf7"
+      },
+      "overlapping_chunks": 2
+    },
+    {
+      "question_id": "fmt-12",
+      "unit": "before",
+      "span": {
+        "path": "include/fmt/chrono.h",
+        "start_line": 961,
+        "end_line": 966,
+        "commit": "f10b6dd8166d1b49e1b2e7511ceae063bb24edf7"
+      },
+      "overlapping_chunks": 3
+    },
+    {
+      "question_id": "fmt-12",
+      "unit": "after",
+      "span": {
+        "path": "include/fmt/chrono.h",
+        "start_line": 914,
+        "end_line": 920,
+        "commit": "f086dc0d275ab2f152d2e81d4398e5a8bcd0d897"
+      },
+      "overlapping_chunks": 2
+    },
+    {
+      "question_id": "fmt-12",
+      "unit": "after",
+      "span": {
+        "path": "include/fmt/chrono.h",
+        "start_line": 959,
+        "end_line": 964,
+        "commit": "f086dc0d275ab2f152d2e81d4398e5a8bcd0d897"
+      },
+      "overlapping_chunks": 3
+    }
+  ],
+  "total_spans": 24,
+  "uncovered_spans": 0,
+  "total_units": 13,
+  "uncovered_units": [],
+  "note": "Overlap and occurrence do not prove that a chunk contains the entire span or a complete answer."
+}

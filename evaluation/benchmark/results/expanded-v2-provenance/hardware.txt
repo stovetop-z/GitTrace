@@ -1,0 +1,5 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+machdep.cpu.brand_string: Apple M3
+hw.memsize: 8589934592

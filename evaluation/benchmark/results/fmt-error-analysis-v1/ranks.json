@@ -1,0 +1,239 @@
+{
+  "index_stats": {
+    "chunks": 20569,
+    "nonzero_depths": 18526,
+    "maximum_depth": 22
+  },
+  "top_k": 1000,
+  "conditions": {
+    "vector-normal": {
+      "seconds": 0.05408599998918362,
+      "queries": {
+        "fmt-01": {
+          "first_definite_rank": {
+            "designated_evidence": null
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-02": {
+          "first_definite_rank": {
+            "designated_evidence": null
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-03": {
+          "first_definite_rank": {
+            "designated_evidence": 701
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-06": {
+          "first_definite_rank": {
+            "designated_evidence": null
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-07": {
+          "first_definite_rank": {
+            "designated_evidence": null
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-10": {
+          "first_definite_rank": {
+            "designated_evidence": null
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-12": {
+          "first_definite_rank": {
+            "before": 57,
+            "after": 14
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        }
+      }
+    },
+    "vector-zero_depth": {
+      "seconds": 0.54029291702318,
+      "queries": {
+        "fmt-12": {
+          "first_definite_rank": {
+            "before": 6,
+            "after": 12
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        }
+      }
+    },
+    "keyword-normal": {
+      "seconds": 0.8698282499972265,
+      "queries": {
+        "fmt-01": {
+          "first_definite_rank": {
+            "designated_evidence": 13
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 814
+        },
+        "fmt-02": {
+          "first_definite_rank": {
+            "designated_evidence": 62
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-03": {
+          "first_definite_rank": {
+            "designated_evidence": 56
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-06": {
+          "first_definite_rank": {
+            "designated_evidence": 6
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-07": {
+          "first_definite_rank": {
+            "designated_evidence": 44
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-10": {
+          "first_definite_rank": {
+            "designated_evidence": 133
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-12": {
+          "first_definite_rank": {
+            "before": 11,
+            "after": 6
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        }
+      }
+    },
+    "keyword-zero_depth": {
+      "seconds": 0.24164950000704266,
+      "queries": {
+        "fmt-12": {
+          "first_definite_rank": {
+            "before": 11,
+            "after": 6
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        }
+      }
+    },
+    "hybrid-normal": {
+      "seconds": 1.3093607499904465,
+      "queries": {
+        "fmt-01": {
+          "first_definite_rank": {
+            "designated_evidence": 46
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-02": {
+          "first_definite_rank": {
+            "designated_evidence": 145
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-03": {
+          "first_definite_rank": {
+            "designated_evidence": 141
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-06": {
+          "first_definite_rank": {
+            "designated_evidence": 20
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-07": {
+          "first_definite_rank": {
+            "designated_evidence": 108
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-10": {
+          "first_definite_rank": {
+            "designated_evidence": 322
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        },
+        "fmt-12": {
+          "first_definite_rank": {
+            "before": 16,
+            "after": 12
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        }
+      }
+    },
+    "hybrid-zero_depth": {
+      "seconds": 0.45721529200091027,
+      "queries": {
+        "fmt-12": {
+          "first_definite_rank": {
+            "before": 11,
+            "after": 18
+          },
+          "ambiguous": [],
+          "unmapped_ranks": [],
+          "returned": 1000
+        }
+      }
+    }
+  },
+  "method": "normal: seven misses; zero-depth: historical question only. Both rerun without reranking, same binary and CPU environment. Display identities with multiple index IDs are marked ambiguous, not silently disambiguated."
+}

@@ -1,0 +1,6 @@
+# Only the library headers and implementation; independent of question labels.
+/*
+!/include/
+!/src/
+/include/*
+!/include/fmt/

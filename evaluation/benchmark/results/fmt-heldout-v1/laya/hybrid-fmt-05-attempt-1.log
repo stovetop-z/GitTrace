@@ -1,0 +1,65 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: How does debug-style string formatting quote and escape a string?
+Reranker assessing 10 candidates...
+Reranker accepted 10/10 candidates as relevant.
+
+1. include/fmt/format.h:1772-1785  score=0.0220  cosine=0.3597  lineage-adjusted=0.2830  relevance=direct (confidence=0.405)  commit=b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e
+auto write_escaped_string(OutputIt out, basic_string_view<Char> str)
+    -> OutputIt {
+  *out++ = static_cast<Char>('"');
+  auto begin = str.begin(), end = str.end();
+  do {
+    auto escape = find_escape(begin, end);
+    out = copy<Char>(begin, escape.begin, out);
+    begin = escape.end;
+    if (!begin) break;
+    out = write_escaped_cp<OutputIt, Char>(out, escape);
+  } while (begin != end);
+  *out++ = static_cast<Char>('"');
+  return out;
+}
+
+2. include/fmt/ranges.h:401-403  score=0.0209  cosine=0.4073  lineage-adjusted=0.4073  relevance=related (confidence=0.457)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto write_debug_string(Output& out, It, Sentinel) const -> Output {
+    return out;
+  }
+
+3. include/fmt/ranges.h:390-397  score=0.0198  cosine=0.3806  lineage-adjusted=0.3376  relevance=related (confidence=0.442)  commit=37e64747189aa75082630ac01404666d7186ba80
+auto write_debug_string(Output& out, It it, Sentinel end) const -> Output {
+    auto buf = basic_memory_buffer<Char>();
+    for (; it != end; ++it) buf.push_back(*it);
+    auto specs = format_specs();
+    specs.set_type(presentation_type::debug);
+    return detail::write<Char>(
+        out, basic_string_view<Char>(buf.data(), buf.size()), specs);
+  }
+
+4. include/fmt/ranges.h:390-397  score=0.0214  cosine=0.3770  lineage-adjusted=0.3770  relevance=related (confidence=0.442)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto write_debug_string(Output& out, It it, Sentinel end) const -> Output {
+    auto buf = basic_memory_buffer<Char>();
+    for (; it != end; ++it) buf.push_back(*it);
+    auto specs = format_specs();
+    specs.set_type(presentation_type::debug);
+    return detail::write<Char>(
+        out, basic_string_view<Char>(buf.data(), buf.size()), specs);
+  }
+
+5. include/fmt/format.h:1770-1783  score=0.0294  cosine=0.3586  lineage-adjusted=0.3586  relevance=related (confidence=0.423)  commit=9cf9f38eded63e5e0fb95cd536ba51be601d7fa2
+auto write_escaped_string(OutputIt out, basic_string_view<Char> str)
+    -> OutputIt {
+  *out++ = static_cast<Char>('"');
+  auto begin = str.begin(), end = str.end();
+  do {
+    auto escape = find_escape(begin, end);
+    out = copy<Char>(begin, escape.begin, out);
+    begin = escape.end;
+    if (!begin) break;
+    out = write_escaped_cp<OutputIt, Char>(out, escape);
+  } while (begin != end);
+  *out++ = static_cast<Char>('"');
+  return out;
+}
+Embedding backend: automatic device selection (4 threads).

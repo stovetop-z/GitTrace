@@ -1,0 +1,23 @@
+{
+  "reviewer": "project owner (user)",
+  "reviewed_at_utc": "2026-12-08T01:34:37.460390+00:00",
+  "reported_feedback": "The project owner reviewed and agreed with the proxy assessment.",
+  "scope": "Overall agreement with the 12-question proxy assessment, as reported by the project owner.",
+  "method": "Reviewed the existing AI-authored assessment; not a blinded independent annotation. No separate per-question or candidate-level judgments were supplied.",
+  "questions_sha256": "40cdeb764ba9e45e671e230e0542cb0f1531afbc3905a1b15af85138c7fc5004",
+  "evidence_sha256": "4e9a5770ad28f8c29fb1866ff55c14c0e4f9c3d25eed383f663ee643afa51b2f",
+  "question_ids": [
+    "fmt-01",
+    "fmt-02",
+    "fmt-03",
+    "fmt-04",
+    "fmt-05",
+    "fmt-06",
+    "fmt-07",
+    "fmt-08",
+    "fmt-09",
+    "fmt-10",
+    "fmt-11",
+    "fmt-12"
+  ]
+}

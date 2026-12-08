@@ -1,0 +1,19 @@
+vector-normal
+Traceback (most recent call last):
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/heldout-fmt/analyze_misses.py", line 47, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/heldout-fmt/analyze_misses.py", line 44, in main
+    parsed=b.parse_outputs(log.read_text(),subset);result['conditions'][stem]={'seconds':time.monotonic()-start,'queries':{q['id']:rank_matches(q,parsed[q['id']],db) for q in subset}}
+                                                                                                                                   ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/heldout-fmt/analyze_misses.py", line 11, in rank_matches
+    ids=[x[0] for x in db.execute('select id from chunks where filepath=? and start_line=? and end_line=? and commit_sha=?',(c['path'],c['start_line'],c['end_line'],c['commit']))]
+         ~^^^
+KeyboardInterrupt
+vector-normal
+vector-zero_depth
+keyword-normal
+keyword-zero_depth
+hybrid-normal
+hybrid-zero_depth
+Completed rank analysis

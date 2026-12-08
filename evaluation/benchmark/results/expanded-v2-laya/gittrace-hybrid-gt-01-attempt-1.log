@@ -1,0 +1,43 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+Reranker assessing 10 candidates...
+Reranker accepted 2/10 candidates as relevant.
+
+1. GitTrace/chunkdb/chunk.h:46-52  score=0.0290  cosine=0.5450  lineage-adjusted=0.4834  relevance=related (confidence=0.435)  commit=43a49a5ab34127612f7926a775636172467c401d
+struct ChunkMatch
+{
+    const Chunk* chunk;
+    float raw_cosine_similarity = 0.0f;
+    float similarity = 0.0f; // Cosine multiplied by the lineage-depth adjustment.
+    float retrieval_score = 0.0f;
+}
+
+2. GitTrace/chunkdb/chunkdb.cpp:147-170  score=0.0263  cosine=0.5124  lineage-adjusted=0.5124  relevance=related (confidence=0.423)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+void ChunkDB::inferLineages()
+{
+    std::vector<std::size_t> chronological(chunks.size());
+    for (std::size_t i = 0; i < chronological.size(); ++i) chronological[i] = i;
+    std::stable_sort(chronological.begin(), chronological.end(), [&](std::size_t a, std::size_t b) {
+        if (chunks[a].filepath != chunks[b].filepath) return chunks[a].filepath < chunks[b].filepath;
+        return chunks[a].commit_time < chunks[b].commit_time;
+    });
+
+    for (std::size_t position = 0; position < chronological.size(); ++position) {
+        Chunk& current = chunks[chronological[position]];
+        float best_score = 0.78f;
+        const Chunk* best_parent = nullptr;
+        for (std::size_t prior = position; prior > 0; --prior) {
+            const Chunk& candidate = chunks[chronological[prior - 1]];
+            if (candidate.filepath != current.filepath) break;
+            if (candidate.commit_time >= current.commit_time ||
+                candidate.syntax_type != current.syntax_type) continue;
+            const float semantic = cosineSimilarity(current.embedding, candidate.embedding);
+            const uint32_t delta = current.syntax_ordinal > candidate.syntax_ordinal
+                ? current.syntax_ordinal - candidate.syntax_ordinal
+                : candidate.syntax_ordinal - current.syntax_ordinal;
+            const float topology = 1.0f / (1.0f + 0.15f * static_cast<float>(delta));
+            const float score = 0.85f * semantic + 0.15f * topology;
+Embedding backend: automatic device selection (4 threads).

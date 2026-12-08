@@ -1,0 +1,40 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How do the format-specification parsers record dynamic width and precision argument references?
+Reranker assessing 10 candidates...
+Reranker accepted 4/10 candidates as relevant.
+
+1. include/fmt/compile.h:274-278  score=0.5015  cosine=0.5015  lineage-adjusted=0.5015  relevance=related (confidence=0.443)  commit=d5b866e2421786a661448a41fb6dfb7fe2457f53
+struct parse_specs_result {
+  formatter<T, Char> fmt;
+  size_t end;
+  int next_arg_id;
+}
+
+2. include/fmt/base.h:1360-1363  score=0.4747  cosine=0.4747  lineage-adjusted=0.4747  relevance=related (confidence=0.437)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct parse_dynamic_spec_result {
+  const Char* end;
+  arg_id_kind kind;
+}
+
+3. include/fmt/base.h:1257-1260  score=0.5034  cosine=0.5034  lineage-adjusted=0.5034  relevance=related (confidence=0.407)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct dynamic_format_specs : format_specs {
+  arg_ref<Char> width_ref;
+  arg_ref<Char> precision_ref;
+}
+
+4. include/fmt/base.h:1452-1462  score=0.5124  cosine=0.5124  lineage-adjusted=0.5124  relevance=related (confidence=0.391)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct {
+    const Char*& begin;
+    format_specs& specs;
+    type arg_type;
+
+    FMT_CONSTEXPR auto operator()(pres pres_type, int set) -> const Char* {
+      if (!in(arg_type, set)) report_error("invalid format specifier");
+      specs.set_type(pres_type);
+      return begin + 1;
+    }
+  }
+Embedding backend: automatic device selection (4 threads).

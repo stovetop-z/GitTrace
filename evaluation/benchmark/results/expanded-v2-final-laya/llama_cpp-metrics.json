@@ -1,0 +1,1485 @@
+{
+  "repo": "llama_cpp",
+  "snapshot": "e87b864202f4b8158392066364d6804f016e922a",
+  "runs": {
+    "vector": {
+      "questions": [
+        {
+          "question_id": "llama-01",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-context.cpp",
+              "start_line": 3109,
+              "end_line": 3114,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-context.cpp",
+              "start_line": 2754,
+              "end_line": 2759,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-sampler.cpp",
+              "start_line": 578,
+              "end_line": 581,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-model-saver.cpp",
+              "start_line": 199,
+              "end_line": 224,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/arg.cpp",
+              "start_line": 4618,
+              "end_line": 4647,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-02",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1003,
+              "end_line": 1023,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1117,
+              "end_line": 1135,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 145,
+              "end_line": 178,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 34,
+              "end_line": 64,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-03",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-graph.h",
+              "start_line": 35,
+              "end_line": 35,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "common/sampling.cpp",
+              "start_line": 290,
+              "end_line": 316,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 34,
+              "end_line": 64,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "tools/server/server-task.cpp",
+              "start_line": 782,
+              "end_line": 795,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/chat-auto-parser.h",
+              "start_line": 256,
+              "end_line": 277,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-04",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-common.cpp",
+              "start_line": 1839,
+              "end_line": 1872,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "common/sampling.cpp",
+              "start_line": 290,
+              "end_line": 316,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 5139,
+              "end_line": 5170,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 34,
+              "end_line": 64,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/peg-parser.cpp",
+              "start_line": 1502,
+              "end_line": 1519,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-05",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-kv-cache.h",
+              "start_line": 152,
+              "end_line": 191,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-06",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-common.cpp",
+              "start_line": 1839,
+              "end_line": 1872,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 4232,
+              "end_line": 4237,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3413,
+              "end_line": 3448,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/arg.cpp",
+              "start_line": 3209,
+              "end_line": 3239,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3570,
+              "end_line": 3599,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-07",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/chat-auto-parser-generator.cpp",
+              "start_line": 125,
+              "end_line": 136,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 34,
+              "end_line": 64,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 5139,
+              "end_line": 5170,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/parsers/cohere2moe.cpp",
+              "start_line": 74,
+              "end_line": 101,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/chat.cpp",
+              "start_line": 940,
+              "end_line": 966,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-08",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1092,
+              "end_line": 1116,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 977,
+              "end_line": 1002,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1015,
+              "end_line": 1044,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1045,
+              "end_line": 1079,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 34,
+              "end_line": 64,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-09",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/sampling.cpp",
+              "start_line": 399,
+              "end_line": 438,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-sampler.cpp",
+              "start_line": 578,
+              "end_line": 581,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "common/sampling.h",
+              "start_line": 44,
+              "end_line": 44,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "tools/server/server-schema.cpp",
+              "start_line": 510,
+              "end_line": 517,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/sampling.cpp",
+              "start_line": 766,
+              "end_line": 776,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        }
+      ],
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "mrr": 0.0
+      }
+    },
+    "keyword": {
+      "questions": [
+        {
+          "question_id": "llama-01",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/common.cpp",
+              "start_line": 1914,
+              "end_line": 1951,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 691,
+              "end_line": 721,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama.cpp",
+              "start_line": 447,
+              "end_line": 458,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 659,
+              "end_line": 690,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 532,
+              "end_line": 570,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.2,
+          "first_relevant_rank": 5
+        },
+        {
+          "question_id": "llama-02",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 1471,
+              "end_line": 1491,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 1667,
+              "end_line": 1695,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 633,
+              "end_line": 658,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama.cpp",
+              "start_line": 489,
+              "end_line": 497,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 571,
+              "end_line": 600,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 0.2,
+          "first_relevant_rank": 5
+        },
+        {
+          "question_id": "llama-03",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-context.cpp",
+              "start_line": 3709,
+              "end_line": 3734,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-context.cpp",
+              "start_line": 3786,
+              "end_line": 3810,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-model.cpp",
+              "start_line": 2443,
+              "end_line": 2474,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-model.cpp",
+              "start_line": 2475,
+              "end_line": 2508,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-graph.cpp",
+              "start_line": 2611,
+              "end_line": 2652,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "first_relevant_rank": 2
+        },
+        {
+          "question_id": "llama-04",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-grammar.h",
+              "start_line": 126,
+              "end_line": 148,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-grammar.h",
+              "start_line": 57,
+              "end_line": 62,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-grammar.cpp",
+              "start_line": 1061,
+              "end_line": 1100,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-grammar.cpp",
+              "start_line": 944,
+              "end_line": 961,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-grammar.cpp",
+              "start_line": 1461,
+              "end_line": 1474,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "first_relevant_rank": 3
+        },
+        {
+          "question_id": "llama-05",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-kv-cache-dsv4.cpp",
+              "start_line": 1767,
+              "end_line": 1780,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-kv-cache-dsv4.h",
+              "start_line": 237,
+              "end_line": 266,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-kv-cache.cpp",
+              "start_line": 2171,
+              "end_line": 2199,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-kv-cache.cpp",
+              "start_line": 2376,
+              "end_line": 2411,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-kv-cache.cpp",
+              "start_line": 543,
+              "end_line": 568,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-06",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 1939,
+              "end_line": 1979,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 1980,
+              "end_line": 2009,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3413,
+              "end_line": 3448,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3250,
+              "end_line": 3277,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 1835,
+              "end_line": 1877,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-07",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/chat-auto-parser-helpers.cpp",
+              "start_line": 332,
+              "end_line": 360,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 1424,
+              "end_line": 1449,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 1450,
+              "end_line": 1473,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/chat.cpp",
+              "start_line": 1402,
+              "end_line": 1432,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 5,
+              "path": "common/chat.cpp",
+              "start_line": 1434,
+              "end_line": 1439,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.25,
+          "first_relevant_rank": 4
+        },
+        {
+          "question_id": "llama-08",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-http.cpp",
+              "start_line": 234,
+              "end_line": 277,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "tools/server/server-http.cpp",
+              "start_line": 814,
+              "end_line": 850,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-http.cpp",
+              "start_line": 729,
+              "end_line": 745,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "tools/server/server-http.h",
+              "start_line": 67,
+              "end_line": 102,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "tools/server/server-http.cpp",
+              "start_line": 675,
+              "end_line": 694,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-09",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/sampling.cpp",
+              "start_line": 399,
+              "end_line": 438,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-sampler.cpp",
+              "start_line": 838,
+              "end_line": 853,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "common/sampling.cpp",
+              "start_line": 766,
+              "end_line": 776,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/speculative.cpp",
+              "start_line": 1393,
+              "end_line": 1426,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/speculative.cpp",
+              "start_line": 1388,
+              "end_line": 1423,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        }
+      ],
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.1111111111111111,
+        "recall_at_5": 0.5,
+        "mrr": 0.16481481481481483
+      }
+    },
+    "hybrid": {
+      "questions": [
+        {
+          "question_id": "llama-01",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 806,
+              "end_line": 837,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 1289,
+              "end_line": 1330,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 691,
+              "end_line": 721,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 776,
+              "end_line": 805,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 659,
+              "end_line": 690,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-02",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 633,
+              "end_line": 658,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama.cpp",
+              "start_line": 473,
+              "end_line": 487,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1003,
+              "end_line": 1023,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-model-loader.cpp",
+              "start_line": 571,
+              "end_line": 600,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 0.25,
+          "first_relevant_rank": 4
+        },
+        {
+          "question_id": "llama-03",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/speculative.h",
+              "start_line": 53,
+              "end_line": 72,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-memory-hybrid-idx.cpp",
+              "start_line": 106,
+              "end_line": 133,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "common/parsers/qwen3-coder.cpp",
+              "start_line": 34,
+              "end_line": 64,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-memory-hybrid-iswa.cpp",
+              "start_line": 105,
+              "end_line": 128,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/parsers/ministral3.cpp",
+              "start_line": 32,
+              "end_line": 67,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-04",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-grammar.h",
+              "start_line": 57,
+              "end_line": 62,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-grammar.cpp",
+              "start_line": 1061,
+              "end_line": 1100,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-grammar.cpp",
+              "start_line": 1461,
+              "end_line": 1474,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-grammar.cpp",
+              "start_line": 1359,
+              "end_line": 1400,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/sampling.cpp",
+              "start_line": 290,
+              "end_line": 316,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "first_relevant_rank": 2
+        },
+        {
+          "question_id": "llama-05",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-kv-cache.cpp",
+              "start_line": 2171,
+              "end_line": 2199,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-kv-cache.cpp",
+              "start_line": 898,
+              "end_line": 933,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-kv-cache.h",
+              "start_line": 152,
+              "end_line": 191,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-memory-hybrid-idx.cpp",
+              "start_line": 221,
+              "end_line": 251,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-kv-cache.h",
+              "start_line": 192,
+              "end_line": 223,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-06",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 4232,
+              "end_line": 4237,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3413,
+              "end_line": 3448,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 1797,
+              "end_line": 1834,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3570,
+              "end_line": 3599,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "src/llama-vocab.cpp",
+              "start_line": 3449,
+              "end_line": 3480,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-07",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 1424,
+              "end_line": 1449,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 1448,
+              "end_line": 1467,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 1450,
+              "end_line": 1473,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/chat.cpp",
+              "start_line": 1402,
+              "end_line": 1432,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            },
+            {
+              "rank": 5,
+              "path": "common/chat.cpp",
+              "start_line": 1369,
+              "end_line": 1401,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": true,
+              "matched_qrels": [
+                0
+              ]
+            }
+          ],
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.25,
+          "first_relevant_rank": 4
+        },
+        {
+          "question_id": "llama-08",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "tools/server/server-context.cpp",
+              "start_line": 5022,
+              "end_line": 5060,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "tools/server/server-tools.cpp",
+              "start_line": 1092,
+              "end_line": 1116,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-http.cpp",
+              "start_line": 814,
+              "end_line": 850,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "tools/server/server-context.h",
+              "start_line": 149,
+              "end_line": 177,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "tools/server/server-http.h",
+              "start_line": 67,
+              "end_line": 102,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "question_id": "llama-09",
+          "repo": "llama_cpp",
+          "retrieved": [
+            {
+              "rank": 1,
+              "path": "common/sampling.cpp",
+              "start_line": 399,
+              "end_line": 438,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 2,
+              "path": "common/sampling.h",
+              "start_line": 44,
+              "end_line": 44,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 3,
+              "path": "tools/server/server-schema.cpp",
+              "start_line": 510,
+              "end_line": 517,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 4,
+              "path": "common/sampling.cpp",
+              "start_line": 766,
+              "end_line": 776,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            },
+            {
+              "rank": 5,
+              "path": "common/speculative.cpp",
+              "start_line": 1393,
+              "end_line": 1426,
+              "commit": "e87b864202f4b8158392066364d6804f016e922a",
+              "relevant": false,
+              "matched_qrels": []
+            }
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "first_relevant_rank": null
+        }
+      ],
+      "aggregate": {
+        "questions": 9,
+        "precision_at_5": 0.08888888888888889,
+        "recall_at_5": 0.2777777777777778,
+        "mrr": 0.1111111111111111
+      }
+    }
+  }
+}

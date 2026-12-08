@@ -1,0 +1,3 @@
+017ba7651c186c80bfb744bb3683d364def0ffc90df86e023e7d7b1b4f52ac44  evaluation/benchmark/results/expanded-v2-provenance/GitTrace-macos-arm64
+cc1b9c936e806c5b3a4fa437903cd538ff9839e948870cb44be49825fe00fee1  GitTrace/chunkdb/embedder/jina-embeddings-v2-base-code-Q4_K_M.gguf
+23eab664b8990cbbeec35a8671e7a23c45b018ad17f09f2c488c89136309b8a6  evaluation/benchmark/frozen-v1/questions.jsonl

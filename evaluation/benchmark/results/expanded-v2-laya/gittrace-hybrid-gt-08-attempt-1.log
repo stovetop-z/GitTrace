@@ -1,0 +1,150 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+Reranker assessing 10 candidates...
+Reranker accepted 5/10 candidates as relevant.
+
+1. main.cc:153-185  score=0.0285  cosine=0.6368  lineage-adjusted=0.5009  relevance=related (confidence=0.422)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,
+               bool use_laya, const std::string& laya_url,
+               bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+               bool expand_query_terms, LayaClient& laya)
+{
+    QueryTimer query_timer;
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    const std::size_t candidate_k = use_laya
+        ? (top_k >= 16 ? 32 : top_k * 2)
+        : top_k;
+    const std::vector<ChunkMatch> matches = trace.searchChunks(
+        query, candidate_k, use_retrieval_instruction, retrieval_mode,
+        expand_query_terms);
+    if (matches.empty()) {
+        std::cout << "No matching chunks found.\n";
+        return;
+    }
+
+    if (use_laya) {
+        std::vector<LayaMatch> reranked;
+        std::string error;
+        std::cout << "Reranker assessing " << matches.size() << " candidates...\n";
+        if (laya.rerank(query, matches, reranked, error)) {
+            std::size_t accepted = 0;
+            for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+            std::cout << "Reranker accepted " << accepted << '/' << reranked.size()
+                      << " candidates as relevant.\n";
+            if (accepted == 0) {
+                std::cout << "No chunks passed the relevance filter.\n";
+                return;
+            }
+            std::size_t rank = 0;
+
+2. main.cc:538-557  score=0.0266  cosine=0.5544  lineage-adjusted=0.5544  relevance=related (confidence=0.411)  commit=43a49a5ab34127612f7926a775636172467c401d
+                             use_retrieval_instruction, retrieval_mode,
+                             expand_query_terms);
+    } else if (embeddings_enabled && interactive_enabled) {
+        run_query_prompt(trace, top_k, use_laya, laya_url, use_retrieval_instruction,
+                         retrieval_mode, expand_query_terms);
+    } else {
+        std::cout << "Loading complete. See dev.log for details.\n";
+    }
+    if (metrics.embedding_threads > 0) {
+        std::cout << "Embedding backend: " << metrics.embedding_backend
+                  << " (" << metrics.embedding_threads << " threads).\n";
+    }
+    if (!profile_path.empty() &&
+        !write_profile(profile_path, normalized_path.string(), init_ms,
+                       trace.getMetrics(), query_timings_ms)) {
+        std::cerr << "Could not write profile output to " << profile_path << ".\n";
+        return 1;
+    }
+    return 0;
+}
+
+3. main.cc:203-226  score=0.0268  cosine=0.6094  lineage-adjusted=0.4793  relevance=related (confidence=0.407)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url,
+                      bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+                      bool expand_query_terms)
+{
+    LayaClient laya(laya_url);
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    std::cout << "Retrieval mode: " << mode_name << '\n';
+    std::cout << "Query expansion: " << (expand_query_terms ? "on" : "off") << '\n';
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+        run_query(trace, query, top_k, use_laya, laya_url,
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+    }
+}
+
+4. main.cc:228-243  score=0.0297  cosine=0.5458  lineage-adjusted=0.5458  relevance=related (confidence=0.405)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queries,
+                          std::size_t top_k, bool use_laya, const std::string& laya_url,
+                          bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+                          bool expand_query_terms)
+{
+    LayaClient laya(laya_url);
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    std::cout << "Retrieval mode: " << mode_name << '\n';
+    std::cout << "Query expansion: " << (expand_query_terms ? "on" : "off") << '\n';
+    for (const std::string& query : queries) {
+        std::cout << "\nQuery: " << query << '\n';
+        run_query(trace, query, top_k, use_laya, laya_url,
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+    }
+}
+
+5. main.cc:398-436  score=0.0320  cosine=0.5651  lineage-adjusted=0.5651  relevance=related (confidence=0.361)  commit=43a49a5ab34127612f7926a775636172467c401d
+            use_retrieval_instruction = std::string(argv[++i]) == "instructed";
+            continue;
+        }
+        if (arg == "--retrieval-mode") {
+            if (i + 1 >= argc) {
+                std::cerr << "Error: --retrieval-mode requires vector, keyword, or hybrid.\n";
+                return 2;
+            }
+            const std::string mode = argv[++i];
+            if (mode == "vector") retrieval_mode = RetrievalMode::Vector;
+            else if (mode == "keyword") retrieval_mode = RetrievalMode::Keyword;
+            else if (mode == "hybrid") retrieval_mode = RetrievalMode::Hybrid;
+            else {
+                std::cerr << "Error: --retrieval-mode must be vector, keyword, or hybrid.\n";
+                return 2;
+            }
+            continue;
+        }
+        if (arg == "--query-expansion") {
+            expand_query_terms = true;
+            continue;
+        }
+        if (arg == "--query") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: --query requires non-empty text.\n";
+                return 2;
+            }
+            queries.emplace_back(argv[++i]);
+            continue;
+        }
+        if (arg == "--profile") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: --profile requires a file path.\n";
+                return 2;
+            }
+            profile_path = argv[++i];
+            continue;
+        }
+        if (arg == "--laya-url") {
+Embedding backend: automatic device selection (4 threads).

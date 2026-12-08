@@ -1,0 +1,108 @@
+llama_cpp-vector-llama-01-attempt-1
+  Running llama_cpp-vector-llama-01-attempt-1
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+  Finished llama_cpp-vector-llama-01-attempt-1 in 18.3s (exit 0)
+llama_cpp-vector-llama-02-attempt-1
+  Running llama_cpp-vector-llama-02-attempt-1
+    Query: How does the loader discover and validate the files that make up a split model?
+  Finished llama_cpp-vector-llama-02-attempt-1 in 2.7s (exit 0)
+llama_cpp-vector-llama-03-attempt-1
+  Running llama_cpp-vector-llama-03-attempt-1
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+  Finished llama_cpp-vector-llama-03-attempt-1 in 1.9s (exit 0)
+llama_cpp-vector-llama-04-attempt-1
+  Running llama_cpp-vector-llama-04-attempt-1
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+  Finished llama_cpp-vector-llama-04-attempt-1 in 2.8s (exit 0)
+llama_cpp-vector-llama-05-attempt-1
+  Running llama_cpp-vector-llama-05-attempt-1
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+  Finished llama_cpp-vector-llama-05-attempt-1 in 2.0s (exit 0)
+llama_cpp-vector-llama-06-attempt-1
+  Running llama_cpp-vector-llama-06-attempt-1
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+  Finished llama_cpp-vector-llama-06-attempt-1 in 2.4s (exit 0)
+llama_cpp-vector-llama-07-attempt-1
+  Running llama_cpp-vector-llama-07-attempt-1
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+  Finished llama_cpp-vector-llama-07-attempt-1 in 2.0s (exit 0)
+llama_cpp-vector-llama-08-attempt-1
+  Running llama_cpp-vector-llama-08-attempt-1
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+  Finished llama_cpp-vector-llama-08-attempt-1 in 1.2s (exit 0)
+llama_cpp-vector-llama-09-attempt-1
+  Running llama_cpp-vector-llama-09-attempt-1
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp-vector-llama-09-attempt-1 in 2.5s (exit 0)
+llama_cpp-keyword-llama-01-attempt-1
+  Running llama_cpp-keyword-llama-01-attempt-1
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+  Finished llama_cpp-keyword-llama-01-attempt-1 in 1.7s (exit 0)
+llama_cpp-keyword-llama-02-attempt-1
+  Running llama_cpp-keyword-llama-02-attempt-1
+    Query: How does the loader discover and validate the files that make up a split model?
+  Finished llama_cpp-keyword-llama-02-attempt-1 in 1.5s (exit 0)
+llama_cpp-keyword-llama-03-attempt-1
+  Running llama_cpp-keyword-llama-03-attempt-1
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+  Finished llama_cpp-keyword-llama-03-attempt-1 in 1.5s (exit 0)
+llama_cpp-keyword-llama-04-attempt-1
+  Running llama_cpp-keyword-llama-04-attempt-1
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+  Finished llama_cpp-keyword-llama-04-attempt-1 in 1.5s (exit 0)
+llama_cpp-keyword-llama-05-attempt-1
+  Running llama_cpp-keyword-llama-05-attempt-1
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+  Finished llama_cpp-keyword-llama-05-attempt-1 in 1.1s (exit 0)
+llama_cpp-keyword-llama-06-attempt-1
+  Running llama_cpp-keyword-llama-06-attempt-1
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+  Finished llama_cpp-keyword-llama-06-attempt-1 in 1.1s (exit 0)
+llama_cpp-keyword-llama-07-attempt-1
+  Running llama_cpp-keyword-llama-07-attempt-1
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+  Finished llama_cpp-keyword-llama-07-attempt-1 in 1.1s (exit 0)
+llama_cpp-keyword-llama-08-attempt-1
+  Running llama_cpp-keyword-llama-08-attempt-1
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+  Finished llama_cpp-keyword-llama-08-attempt-1 in 1.1s (exit 0)
+llama_cpp-keyword-llama-09-attempt-1
+  Running llama_cpp-keyword-llama-09-attempt-1
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp-keyword-llama-09-attempt-1 in 1.0s (exit 0)
+llama_cpp-hybrid-llama-01-attempt-1
+  Running llama_cpp-hybrid-llama-01-attempt-1
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+  Finished llama_cpp-hybrid-llama-01-attempt-1 in 2.0s (exit 0)
+llama_cpp-hybrid-llama-02-attempt-1
+  Running llama_cpp-hybrid-llama-02-attempt-1
+    Query: How does the loader discover and validate the files that make up a split model?
+  Finished llama_cpp-hybrid-llama-02-attempt-1 in 1.4s (exit 0)
+llama_cpp-hybrid-llama-03-attempt-1
+  Running llama_cpp-hybrid-llama-03-attempt-1
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+  Finished llama_cpp-hybrid-llama-03-attempt-1 in 1.6s (exit 0)
+llama_cpp-hybrid-llama-04-attempt-1
+  Running llama_cpp-hybrid-llama-04-attempt-1
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+  Finished llama_cpp-hybrid-llama-04-attempt-1 in 1.7s (exit 0)
+llama_cpp-hybrid-llama-05-attempt-1
+  Running llama_cpp-hybrid-llama-05-attempt-1
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+  Finished llama_cpp-hybrid-llama-05-attempt-1 in 3.2s (exit 0)
+llama_cpp-hybrid-llama-06-attempt-1
+  Running llama_cpp-hybrid-llama-06-attempt-1
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+  Finished llama_cpp-hybrid-llama-06-attempt-1 in 2.7s (exit 0)
+llama_cpp-hybrid-llama-07-attempt-1
+  Running llama_cpp-hybrid-llama-07-attempt-1
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+  Finished llama_cpp-hybrid-llama-07-attempt-1 in 2.0s (exit 0)
+llama_cpp-hybrid-llama-08-attempt-1
+  Running llama_cpp-hybrid-llama-08-attempt-1
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+  Finished llama_cpp-hybrid-llama-08-attempt-1 in 2.1s (exit 0)
+llama_cpp-hybrid-llama-09-attempt-1
+  Running llama_cpp-hybrid-llama-09-attempt-1
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp-hybrid-llama-09-attempt-1 in 1.6s (exit 0)

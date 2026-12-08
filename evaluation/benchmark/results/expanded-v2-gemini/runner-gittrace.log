@@ -1,0 +1,24 @@
+gittrace-vector-gt-01-attempt-1
+  Running gittrace-vector-gt-01-attempt-1
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+  Finished gittrace-vector-gt-01-attempt-1 in 29.1s (exit 0)
+gittrace-vector-gt-02-attempt-1
+  Running gittrace-vector-gt-02-attempt-1
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+  Finished gittrace-vector-gt-02-attempt-1 in 19.5s (exit 0)
+gittrace-vector-gt-03-attempt-1
+  Running gittrace-vector-gt-03-attempt-1
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+  Finished gittrace-vector-gt-03-attempt-1 in 20.3s (exit 0)
+gittrace-vector-gt-04-attempt-1
+  Running gittrace-vector-gt-04-attempt-1
+Traceback (most recent call last):
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/expanded-v2/run_rerank_subset.py", line 33, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/expanded-v2/run_rerank_subset.py", line 22, in main
+    text=b.run_cli(command,log,stem)
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/run_benchmark.py", line 133, in run_cli
+    for line in proc.stdout:
+                ^^^^^^^^^^^
+KeyboardInterrupt

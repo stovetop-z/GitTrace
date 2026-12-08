@@ -1,0 +1,18 @@
+{
+  "gittrace_build_source_revision": "9d396948360ca09f0d90326ff770977beca94778",
+  "llama_build_source_revision": "a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44",
+  "gittrace_snapshot": "55aa19664c71ab3f481ad680e4e4a0d255b9c7a6",
+  "llama_snapshot": "e87b864202f4b8158392066364d6804f016e922a",
+  "laya_checkpoint_revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "embedding_model": "jina-embeddings-v2-base-code-Q4_K_M.gguf",
+  "embedding_sha256": "cc1b9c936e806c5b3a4fa437903cd538ff9839e948870cb44be49825fe00fee1",
+  "query_format": "instructed",
+  "query_expansion": false,
+  "candidate_pool": 10,
+  "top_k": 5,
+  "min_relevance": "related",
+  "max_len": 256,
+  "gemini_batch_gap_seconds": 8,
+  "note": "Main comparisons score the actual Laya request pool and replay the identical request to Gemini. Original SDK transcripts are not captured."
+}

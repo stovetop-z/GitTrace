@@ -1,0 +1,157 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+Reranker assessing 10 candidates...
+Reranker accepted 6/10 candidates as relevant.
+
+1. GitTrace/chunkdb/chunkdb.cpp:287-314  score=10.7244  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.430)  commit=43a49a5ab34127612f7926a775636172467c401d
+std::vector<ChunkMatch> ChunkDB::search(const std::string& query, std::size_t k,
+                                        bool use_retrieval_instruction,
+                                        RetrievalMode mode,
+                                        bool expand_query_terms)
+{
+    static constexpr char retrieval_instruction[] =
+        "Given a question about a software repository, retrieve code snippets that are appropriate responses to the question.";
+    std::vector<float> query_embedding;
+    if (mode != RetrievalMode::Keyword) {
+        const std::string embedding_input = use_retrieval_instruction
+            ? "<instruct>" + std::string(retrieval_instruction) + "\n<query>" + query
+            : query;
+        query_embedding = embed(embedding_input, true, false);
+        if (query_embedding.empty()) return {};
+    }
+    if (k == 0) return {};
+
+    std::vector<ChunkMatch> matches;
+    matches.reserve(chunks.size());
+    for (const Chunk& chunk : chunks) {
+        const float decay = mode == RetrievalMode::Keyword
+            ? 1.0f : std::exp(-0.12f * static_cast<float>(chunk.lineage_depth));
+        const float raw_cosine_similarity = mode == RetrievalMode::Keyword
+            ? 0.0f : cosineSimilarity(query_embedding, chunk.embedding);
+        const float adjusted_similarity = raw_cosine_similarity * decay;
+        matches.push_back({&chunk, raw_cosine_similarity, adjusted_similarity, 0.0f});
+    }
+
+
+2. main.cc:153-185  score=15.2000  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.422)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_query(GitTrace& trace, const std::string& query, std::size_t top_k,
+               bool use_laya, const std::string& laya_url,
+               bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+               bool expand_query_terms, LayaClient& laya)
+{
+    QueryTimer query_timer;
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    const std::size_t candidate_k = use_laya
+        ? (top_k >= 16 ? 32 : top_k * 2)
+        : top_k;
+    const std::vector<ChunkMatch> matches = trace.searchChunks(
+        query, candidate_k, use_retrieval_instruction, retrieval_mode,
+        expand_query_terms);
+    if (matches.empty()) {
+        std::cout << "No matching chunks found.\n";
+        return;
+    }
+
+    if (use_laya) {
+        std::vector<LayaMatch> reranked;
+        std::string error;
+        std::cout << "Reranker assessing " << matches.size() << " candidates...\n";
+        if (laya.rerank(query, matches, reranked, error)) {
+            std::size_t accepted = 0;
+            for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+            std::cout << "Reranker accepted " << accepted << '/' << reranked.size()
+                      << " candidates as relevant.\n";
+            if (accepted == 0) {
+                std::cout << "No chunks passed the relevance filter.\n";
+                return;
+            }
+            std::size_t rank = 0;
+
+3. main.cc:203-226  score=13.3789  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.407)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url,
+                      bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+                      bool expand_query_terms)
+{
+    LayaClient laya(laya_url);
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    std::cout << "Retrieval mode: " << mode_name << '\n';
+    std::cout << "Query expansion: " << (expand_query_terms ? "on" : "off") << '\n';
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+        run_query(trace, query, top_k, use_laya, laya_url,
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+    }
+}
+
+4. main.cc:228-243  score=14.4012  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.405)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queries,
+                          std::size_t top_k, bool use_laya, const std::string& laya_url,
+                          bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+                          bool expand_query_terms)
+{
+    LayaClient laya(laya_url);
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    std::cout << "Retrieval mode: " << mode_name << '\n';
+    std::cout << "Query expansion: " << (expand_query_terms ? "on" : "off") << '\n';
+    for (const std::string& query : queries) {
+        std::cout << "\nQuery: " << query << '\n';
+        run_query(trace, query, top_k, use_laya, laya_url,
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+    }
+}
+
+5. main.cc:398-436  score=18.1388  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.361)  commit=43a49a5ab34127612f7926a775636172467c401d
+            use_retrieval_instruction = std::string(argv[++i]) == "instructed";
+            continue;
+        }
+        if (arg == "--retrieval-mode") {
+            if (i + 1 >= argc) {
+                std::cerr << "Error: --retrieval-mode requires vector, keyword, or hybrid.\n";
+                return 2;
+            }
+            const std::string mode = argv[++i];
+            if (mode == "vector") retrieval_mode = RetrievalMode::Vector;
+            else if (mode == "keyword") retrieval_mode = RetrievalMode::Keyword;
+            else if (mode == "hybrid") retrieval_mode = RetrievalMode::Hybrid;
+            else {
+                std::cerr << "Error: --retrieval-mode must be vector, keyword, or hybrid.\n";
+                return 2;
+            }
+            continue;
+        }
+        if (arg == "--query-expansion") {
+            expand_query_terms = true;
+            continue;
+        }
+        if (arg == "--query") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: --query requires non-empty text.\n";
+                return 2;
+            }
+            queries.emplace_back(argv[++i]);
+            continue;
+        }
+        if (arg == "--profile") {
+            if (i + 1 >= argc || argv[i + 1][0] == '\0') {
+                std::cerr << "Error: --profile requires a file path.\n";
+                return 2;
+            }
+            profile_path = argv[++i];
+            continue;
+        }
+        if (arg == "--laya-url") {

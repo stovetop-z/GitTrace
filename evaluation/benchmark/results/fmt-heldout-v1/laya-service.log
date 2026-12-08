@@ -1,0 +1,46 @@
+INFO:     Started server process [1717]
+INFO:     Waiting for application startup.
+/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/laya/agent.py:1945: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18818 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64977 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64986 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64990 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64993 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64997 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65002 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65005 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65007 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65011 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65014 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65017 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65020 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65023 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65025 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65027 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65030 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65036 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65038 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65040 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65042 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65044 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65046 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65048 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65052 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65054 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65056 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65060 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65062 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65064 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65066 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65068 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65073 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65076 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65078 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65080 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65083 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1717]

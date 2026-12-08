@@ -1,0 +1,182 @@
+[  0%] Building CXX object llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o
+[  2%] Building C object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[  2%] Building C object llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o
+[  2%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[  3%] Building C object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[  3%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[  3%] Building CXX object llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o
+[  4%] Building C object llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha256/sha256.c.o
+[  5%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[  6%] Linking CXX static library libvendor-hash.a
+[  6%] Built target vendor-hash
+[  6%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[  7%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[  8%] Building C object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[  8%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[  9%] Linking CXX shared library ../../../bin/libggml-base.dylib
+[  9%] Built target ggml-base
+[  9%] Generate embedded Metal library for wkv
+[ 10%] Generate embedded Metal library for argsort
+[ 10%] Building C object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[ 10%] Building CXX object llama.cpp/ggml/src/ggml-blas/CMakeFiles/ggml-blas.dir/ggml-blas.cpp.o
+[ 12%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[ 12%] Generate embedded Metal library for binbcast
+[ 13%] Generate embedded Metal library for conv
+[ 14%] Generate embedded Metal library for fa_aux
+[ 14%] Generate embedded Metal library for fa_f16
+[ 15%] Generate embedded Metal library for fa_f32
+[ 16%] Generate embedded Metal library for fa_q4_0
+[ 16%] Generate embedded Metal library for fa_q4_1
+[ 17%] Generate embedded Metal library for fa_q5_0
+[ 17%] Generate embedded Metal library for fa_q5_1
+[ 18%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[ 19%] Generate embedded Metal library for fa_q8_0
+[ 19%] Generate embedded Metal library for fa_vec_f16
+[ 20%] Generate embedded Metal library for fa_vec_f32
+[ 21%] Generate embedded Metal library for fa_vec_q4_0
+[ 21%] Generate embedded Metal library for fa_vec_q4_1
+[ 21%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[ 22%] Generate embedded Metal library for fa_vec_q5_0
+[ 22%] Generate embedded Metal library for fa_vec_q5_1
+[ 23%] Generate embedded Metal library for fa_vec_q8_0
+[ 24%] Generate embedded Metal library for gated_delta_net
+[ 25%] Generate embedded Metal library for misc
+[ 26%] Generate embedded Metal library for mul_mm
+[ 27%] Linking CXX shared library ../../../../bin/libggml-blas.dylib
+[ 27%] Generate embedded Metal library for mul_mv
+[ 28%] Generate embedded Metal library for norm
+[ 28%] Generate embedded Metal library for pool
+[ 28%] Built target ggml-blas
+[ 29%] Generate embedded Metal library for quantize
+[ 30%] Building C object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[ 31%] Generate embedded Metal library for reduce
+[ 32%] Generate embedded Metal library for rope
+[ 32%] Generate embedded Metal library for softmax
+[ 32%] Generate embedded Metal library for solve_tri
+[ 32%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[ 33%] Generate embedded Metal library for ssm
+[ 33%] Generate embedded Metal library for tri
+[ 33%] Generate embedded Metal library for unary
+[ 33%] Generate embedded Metal library for upscale
+[ 33%] Building CXX object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal.cpp.o
+[ 34%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[ 34%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[ 35%] Building C object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-device.m.o
+[ 36%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[ 37%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[ 37%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[ 38%] Building CXX object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-device.cpp.o
+[ 39%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[ 39%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[ 39%] Building CXX object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-common.cpp.o
+[ 40%] Building C object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-context.m.o
+[ 41%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[ 41%] Building CXX object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-fusion.cpp.o
+[ 42%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o
+[ 42%] Building C object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
+[ 43%] Building CXX object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-ops.cpp.o
+[ 44%] Building CXX object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/ggml-metal-tuning.cpp.o
+[ 44%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_aux.s.o
+[ 45%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_f16.s.o
+[ 45%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_f32.s.o
+[ 46%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q4_0.s.o
+[ 46%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q4_1.s.o
+[ 47%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q5_0.s.o
+[ 48%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q5_1.s.o
+[ 49%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
+[ 49%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_q8_0.s.o
+[ 50%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_f16.s.o
+[ 50%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_f32.s.o
+[ 51%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q4_0.s.o
+[ 51%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q4_1.s.o
+[ 52%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q5_0.s.o
+[ 53%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q5_1.s.o
+[ 53%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-fa_vec_q8_0.s.o
+[ 54%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-mul_mv.s.o
+[ 54%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-mul_mm.s.o
+[ 55%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-quantize.s.o
+[ 56%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-softmax.s.o
+[ 56%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-norm.s.o
+[ 57%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-unary.s.o
+[ 57%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-binbcast.s.o
+[ 58%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-reduce.s.o
+[ 58%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-tri.s.o
+[ 59%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-ssm.s.o
+[ 60%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-wkv.s.o
+[ 60%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-gated_delta_net.s.o
+[ 61%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-solve_tri.s.o
+[ 61%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-rope.s.o
+[ 62%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-conv.s.o
+[ 62%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-upscale.s.o
+[ 63%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-argsort.s.o
+[ 64%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-pool.s.o
+[ 64%] Building ASM object llama.cpp/ggml/src/ggml-metal/CMakeFiles/ggml-metal.dir/autogenerated/ggml-metal-embed-misc.s.o
+[ 65%] Linking CXX shared library ../../../../bin/libggml-metal.dylib
+[ 65%] Built target ggml-metal
+[ 65%] Linking CXX shared library ../../../bin/libggml-cpu.dylib
+[ 65%] Built target ggml-cpu
+[ 66%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[ 66%] Building CXX object llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[ 67%] Linking CXX shared library ../../../bin/libggml.dylib
+[ 67%] Built target ggml
+[ 67%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o
+[ 67%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o
+[ 69%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o
+[ 69%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o
+[ 70%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o
+[ 70%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o
+[ 71%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o
+[ 71%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o
+[ 72%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o
+[ 73%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o
+[ 73%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama.cpp.o
+[ 74%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[ 74%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[ 75%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[ 75%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[ 76%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-context.cpp.o
+[ 77%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[ 77%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[ 78%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[ 78%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[ 79%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[ 79%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-io.cpp.o
+[ 80%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[ 81%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[ 81%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[ 82%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o
+[ 82%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[ 83%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[ 84%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[ 84%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[ 85%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[ 85%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o
+[ 86%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[ 86%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[ 87%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[ 88%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[ 88%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-model.cpp.o
+[ 89%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[ 89%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[ 90%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[ 90%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[ 91%] Building CXX object llama.cpp/src/CMakeFiles/llama.dir/unicode.cpp.o
+[ 92%] Linking CXX shared library ../../bin/libllama.dylib
+[ 92%] Built target llama
+[ 92%] Building CXX object CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/chunkdb.cpp.o
+[ 92%] Building CXX object CMakeFiles/GitTrace.dir/main.cc.o
+[ 94%] Building CXX object CMakeFiles/GitTrace.dir/GitTrace/laya_client.cpp.o
+[ 94%] Building CXX object CMakeFiles/GitTraceRetrievalTest.dir/test.cpp.o
+[ 95%] Building CXX object CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/retrieval.cpp.o
+[ 95%] Building CXX object CMakeFiles/GitTrace.dir/GitTrace/chunkdb/chunkdb.cpp.o
+[ 95%] Building CXX object CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/chunkdb/index_store.cpp.o
+[ 96%] Building CXX object CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/gittrace.cpp.o
+[ 97%] Building CXX object CMakeFiles/GitTrace.dir/GitTrace/chunkdb/retrieval.cpp.o
+[ 98%] Building CXX object CMakeFiles/GitTraceRetrievalTest.dir/GitTrace/utils/treesitter.cpp.o
+[ 98%] Building CXX object CMakeFiles/GitTrace.dir/GitTrace/chunkdb/index_store.cpp.o
+[ 99%] Building CXX object CMakeFiles/GitTrace.dir/GitTrace/gittrace.cpp.o
+[100%] Building CXX object CMakeFiles/GitTrace.dir/GitTrace/utils/treesitter.cpp.o
+[100%] Linking CXX executable GitTraceRetrievalTest
+[100%] Built target GitTraceRetrievalTest
+[100%] Linking CXX executable GitTrace
+[100%] Built target GitTrace

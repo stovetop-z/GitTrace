@@ -1,0 +1,37 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How does debug-style string formatting quote and escape a string?
+Reranker assessing 10 candidates...
+Reranker accepted 9/10 candidates as relevant.
+
+1. include/fmt/ranges.h:401-403  score=0.3628  cosine=0.4090  lineage-adjusted=0.3628  relevance=related (confidence=0.457)  commit=37e64747189aa75082630ac01404666d7186ba80
+auto write_debug_string(Output& out, It, Sentinel) const -> Output {
+    return out;
+  }
+
+2. include/fmt/ranges.h:401-403  score=0.4073  cosine=0.4073  lineage-adjusted=0.4073  relevance=related (confidence=0.457)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto write_debug_string(Output& out, It, Sentinel) const -> Output {
+    return out;
+  }
+
+3. include/fmt/ranges.h:390-397  score=0.3770  cosine=0.3770  lineage-adjusted=0.3770  relevance=related (confidence=0.442)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto write_debug_string(Output& out, It it, Sentinel end) const -> Output {
+    auto buf = basic_memory_buffer<Char>();
+    for (; it != end; ++it) buf.push_back(*it);
+    auto specs = format_specs();
+    specs.set_type(presentation_type::debug);
+    return detail::write<Char>(
+        out, basic_string_view<Char>(buf.data(), buf.size()), specs);
+  }
+
+4. include/fmt/base.h:2401-2401  score=0.3721  cosine=0.3721  lineage-adjusted=0.3721  relevance=related (confidence=0.428)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+inline void vprint_mojibake(FILE*, string_view, const format_args&, bool) {}
+
+5. include/fmt/std.h:160-163  score=0.4260  cosine=0.4260  lineage-adjusted=0.4260  relevance=related (confidence=0.425)  commit=e98155a6fbc9eedcd82e79ecdf808cfa829f5d0f
+                         basic_string_view<Char>(quoted.data(), quoted.size()),
+                         specs);
+  }
+}
+Embedding backend: automatic device selection (4 threads).

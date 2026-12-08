@@ -1,0 +1,73 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+Reranker assessing 10 candidates...
+Reranker accepted 2/10 candidates as relevant.
+
+1. GitTrace/chunkdb/index_store.cpp:211-236  score=0.0320  cosine=0.5533  lineage-adjusted=0.5533  relevance=related (confidence=0.447)  commit=43a49a5ab34127612f7926a775636172467c401d
+Status inspect(const std::string& path, const std::string& manifest)
+{
+    Status status;
+    status.exists = std::filesystem::exists(path);
+    if (!status.exists) { status.detail = "index file not found"; return status; }
+    Database database;
+    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {
+        status.detail = database.handle ? sqlite3_errmsg(database.handle) : "could not open index";
+        return status;
+    }
+    sqlite3_stmt* statement = nullptr;
+    std::string error;
+    if (!current_schema(database.handle, error)) { status.detail = error; return status; }
+    if (!prepare(database.handle, "SELECT value FROM manifest WHERE key='fingerprint'",
+                 &statement, error)) { status.detail = error; return status; }
+    const int result = sqlite3_step(statement);
+    status.compatible = result == SQLITE_ROW && manifest == column_text(statement, 0);
+    sqlite3_finalize(statement);
+    if (result != SQLITE_ROW) { status.detail = "index manifest is missing"; return status; }
+    if (!prepare(database.handle, "SELECT count(*) FROM chunks", &statement, error)) {
+        status.detail = error; return status;
+    }
+    if (sqlite3_step(statement) == SQLITE_ROW)
+        status.chunks = static_cast<std::size_t>(sqlite3_column_int64(statement, 0));
+    sqlite3_finalize(statement);
+    status.detail = status.compatible ? "compatible with current repository and index settings"
+
+2. test.cpp:93-127  score=0.0265  cosine=0.5256  lineage-adjusted=0.5256  relevance=related (confidence=0.430)  commit=43a49a5ab34127612f7926a775636172467c401d
+static bool indexStoreRoundTripPass(const fs::path& path)
+{
+    {
+        gittrace::index::WriterLock first;
+        gittrace::index::WriterLock second;
+        std::string lock_error;
+        if (!first.acquire(path.string() + ".lock-test", 100, lock_error)) {
+            std::cerr << "Could not acquire SQLite writer lock fixture: " << lock_error << '\n';
+            return false;
+        }
+        if (second.acquire(path.string() + ".lock-test", 5, lock_error)) {
+            std::cerr << "Concurrent SQLite writer lock was incorrectly granted\n";
+            return false;
+        }
+    }
+    {
+        gittrace::index::WriterLock recovered;
+        std::string lock_error;
+        if (!recovered.acquire(path.string() + ".lock-test", 100, lock_error)) {
+            std::cerr << "SQLite writer lock did not release after owner exit: " << lock_error << '\n';
+            return false;
+        }
+    }
+    std::vector<Chunk> source;
+    Chunk chunk(7, {0.25f, -0.5f, 1.0f}, "int answer() { return 42; }\n",
+                "commit-full-sha", "src/answer.cpp", 3, 3, 1234, "function_definition", 2, 1);
+    GitOccurrence occurrence;
+    occurrence.commit_sha = "commit-full-sha";
+    occurrence.tree_sha = "tree-full-sha";
+    occurrence.filepath = "src/answer.cpp";
+    occurrence.blob_oid = "blob-full-sha";
+    occurrence.commit_time = 1234;
+    occurrence.author_name = "GitTrace Test";
+    occurrence.author_email = "test@example.invalid";
+    chunk.occurrences.push_back(occurrence);
+Embedding backend: automatic device selection (4 threads).

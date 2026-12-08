@@ -1,0 +1,72 @@
+
+gittrace: 9 questions at 55aa19664c71ab3f481ad680e4e4a0d255b9c7a6
+  Running gittrace/vector/no_rerank
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+    Query: What happens when startup finds a compatible saved index in SQLite?
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace/vector/no_rerank in 2.0s (exit 0)
+  Running gittrace/keyword/no_rerank
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+    Query: What happens when startup finds a compatible saved index in SQLite?
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace/keyword/no_rerank in 0.1s (exit 0)
+  Running gittrace/hybrid/no_rerank
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+    Query: What happens when startup finds a compatible saved index in SQLite?
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace/hybrid/no_rerank in 1.4s (exit 0)
+
+llama_cpp: 9 questions at 36724776ba535fea35412a51b8441287c8c31725
+  Running llama_cpp/vector/no_rerank
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+    Query: How does the loader discover and validate the files that make up a split model?
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp/vector/no_rerank in 2.6s (exit 0)
+  Running llama_cpp/keyword/no_rerank
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+    Query: How does the loader discover and validate the files that make up a split model?
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp/keyword/no_rerank in 0.8s (exit 0)
+  Running llama_cpp/hybrid/no_rerank
+    Query: When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+    Query: How does the loader discover and validate the files that make up a split model?
+    Query: Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+    Query: How does grammar-constrained decoding decide which candidate tokens to reject?
+    Query: How does the KV cache search for a slot that can hold a microbatch?
+    Query: How does the public tokenizer pass options for adding and recognizing special tokens?
+    Query: In the non-Jinja chat template path, how is an output buffer that is too small handled?
+    Query: Which HTTP paths are registered for the server's embedding endpoints?
+    Query: How are individual sampling stages appended to the sampler chain?
+  Finished llama_cpp/hybrid/no_rerank in 3.3s (exit 0)
+
+Wrote /Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/results/expanded-v2-pilot-baseline/report.md

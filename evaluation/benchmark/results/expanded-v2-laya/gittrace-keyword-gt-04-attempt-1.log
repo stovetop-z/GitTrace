@@ -1,0 +1,116 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+Reranker assessing 10 candidates...
+Reranker accepted 8/10 candidates as relevant.
+
+1. test.cpp:18-23  score=8.9112  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.450)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+static bool writeFile(const fs::path& path, const std::string& contents)
+{
+    std::ofstream out(path, std::ios::binary);
+    out << contents;
+    return out.good();
+}
+
+2. test.cpp:21-26  score=8.9112  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.444)  commit=43a49a5ab34127612f7926a775636172467c401d
+static bool writeFile(const fs::path& path, const std::string& contents)
+{
+    std::ofstream out(path, std::ios::binary);
+    out << contents;
+    return out.good();
+}
+
+3. GitTrace/gittrace.cpp:115-148  score=8.6597  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.427)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+            auto tree_recursive = [](const char* root, const git_tree_entry* entry, void* payload) -> int 
+            {
+                if(git_tree_entry_type(entry) != GIT_OBJECT_BLOB)
+                {
+                    return 0;
+                }
+
+                Context* wcontext = static_cast<Context*>(payload);
+                
+                // Generate the string representation of the current blob's OID
+                const git_oid* entry_oid = git_tree_entry_id(entry);
+                char blob_sha[41] = {0};
+                git_oid_tostr(blob_sha, sizeof(blob_sha), entry_oid);
+                std::string blob_hash(blob_sha);
+
+                const std::string filepath = std::string(root) + git_tree_entry_name(entry);
+                int ignored = 0;
+                if (git_ignore_path_is_ignored(&ignored, wcontext->repo, filepath.c_str()) == 0 && ignored) {
+                    return 0;
+                }
+
+                // Skip this file if we have already processed this exact byte-for-byte state
+                if (wcontext->processed_blobs->find(blob_hash) != wcontext->processed_blobs->end()) 
+                {
+                    return 0; 
+                }
+                wcontext->processed_blobs->insert(blob_hash);
+
+                git_blob* blob = nullptr;
+                if(git_blob_lookup(&blob, wcontext->repo, entry_oid) == 0)
+                {
+                    if(!git_blob_is_binary(blob))
+                    {
+                        Blob b;
+
+4. GitTrace/gittrace.cpp:320-345  score=9.4728  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.407)  commit=43a49a5ab34127612f7926a775636172467c401d
+    std::unordered_map<std::string, std::vector<std::size_t>> cached_chunk_indexes;
+    if (activate_chunkdb && use_index_cache && !force_rebuild && !manifest.empty()) {
+        std::vector<Chunk> cached_chunks;
+        std::string cache_error;
+        const auto cache_started = std::chrono::steady_clock::now();
+        if (gittrace::index::load(index_path.string(), manifest, cached_chunks, cache_error)) {
+            chunkdb.replaceChunks(std::move(cached_chunks));
+            metrics.cache_load_ms = std::chrono::duration<double, std::milli>(
+                std::chrono::steady_clock::now() - cache_started).count();
+            metrics.cache_hit = true;
+            metrics.chunks_created = chunkdb.getChunks().size();
+            std::set<std::string> cached_file_states;
+            for (const Chunk& chunk : chunkdb.getChunks()) {
+                for (const GitOccurrence& occurrence : chunk.occurrences) {
+                    std::string identity = occurrence.blob_oid;
+                    identity.push_back('\0');
+                    identity += occurrence.filepath;
+                    cached_file_states.insert(std::move(identity));
+                }
+            }
+            metrics.unique_file_versions = cached_file_states.size();
+            std::cout << "Loaded " << metrics.chunks_created << " chunks from "
+                      << index_path.string() << "\n";
+            return true;
+        }
+        const std::string exact_error = cache_error;
+
+5. laya_service.py:178-204  score=9.6048  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.394)  commit=43a49a5ab34127612f7926a775636172467c401d
+def rerank(body: RerankRequest, request: Request) -> dict[str, object]:
+    try:
+        started = time.perf_counter()
+        if request.app.state.backend == "laya":
+            agent = getattr(request.app.state, "agent", None)
+            if agent is None:
+                raise HTTPException(status_code=503, detail="Laya model is not ready")
+            states = [{"body": (
+                f"User query:\n{body.query}\n\n"
+                f"Candidate file: {c.path}\n"
+                f"Candidate lines: {c.start_line or 0}-{c.end_line or 0}\n"
+                f"Candidate content:\n{c.text}"
+            )} for c in body.candidates]
+            with request.app.state.inference_lock:
+                predictions = agent.predict_batch(
+                    states, QUESTIONS, batch_size=min(MAX_CANDIDATES, len(states)), max_len=body.max_len
+                )
+            choices = [p.get("answers", {}).get("relevance", {}) for p in predictions]
+        else:
+            client = getattr(request.app.state, "gemini", None)
+            if client is None:
+                raise HTTPException(status_code=503, detail="Gemini client is not ready")
+            choices = _gemini_predictions(body, client, request.app.state.model_id)
+        logger.info("Reranked %d candidates with %s in %.2fs", len(body.candidates), request.app.state.backend, time.perf_counter() - started)
+    except Exception as exc:
+        if isinstance(exc, HTTPException):
+            raise

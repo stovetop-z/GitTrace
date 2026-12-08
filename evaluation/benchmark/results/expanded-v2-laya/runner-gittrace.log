@@ -1,0 +1,108 @@
+gittrace-vector-gt-01-attempt-1
+  Running gittrace-vector-gt-01-attempt-1
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+  Finished gittrace-vector-gt-01-attempt-1 in 8.6s (exit 0)
+gittrace-vector-gt-02-attempt-1
+  Running gittrace-vector-gt-02-attempt-1
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+  Finished gittrace-vector-gt-02-attempt-1 in 7.2s (exit 0)
+gittrace-vector-gt-03-attempt-1
+  Running gittrace-vector-gt-03-attempt-1
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+  Finished gittrace-vector-gt-03-attempt-1 in 4.8s (exit 0)
+gittrace-vector-gt-04-attempt-1
+  Running gittrace-vector-gt-04-attempt-1
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+  Finished gittrace-vector-gt-04-attempt-1 in 3.2s (exit 0)
+gittrace-vector-gt-05-attempt-1
+  Running gittrace-vector-gt-05-attempt-1
+    Query: What happens when startup finds a compatible saved index in SQLite?
+  Finished gittrace-vector-gt-05-attempt-1 in 2.6s (exit 0)
+gittrace-vector-gt-06-attempt-1
+  Running gittrace-vector-gt-06-attempt-1
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+  Finished gittrace-vector-gt-06-attempt-1 in 2.5s (exit 0)
+gittrace-vector-gt-07-attempt-1
+  Running gittrace-vector-gt-07-attempt-1
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+  Finished gittrace-vector-gt-07-attempt-1 in 1.8s (exit 0)
+gittrace-vector-gt-08-attempt-1
+  Running gittrace-vector-gt-08-attempt-1
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+  Finished gittrace-vector-gt-08-attempt-1 in 2.8s (exit 0)
+gittrace-vector-gt-09-attempt-1
+  Running gittrace-vector-gt-09-attempt-1
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace-vector-gt-09-attempt-1 in 2.4s (exit 0)
+gittrace-keyword-gt-01-attempt-1
+  Running gittrace-keyword-gt-01-attempt-1
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+  Finished gittrace-keyword-gt-01-attempt-1 in 1.6s (exit 0)
+gittrace-keyword-gt-02-attempt-1
+  Running gittrace-keyword-gt-02-attempt-1
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+  Finished gittrace-keyword-gt-02-attempt-1 in 1.3s (exit 0)
+gittrace-keyword-gt-03-attempt-1
+  Running gittrace-keyword-gt-03-attempt-1
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+  Finished gittrace-keyword-gt-03-attempt-1 in 1.3s (exit 0)
+gittrace-keyword-gt-04-attempt-1
+  Running gittrace-keyword-gt-04-attempt-1
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+  Finished gittrace-keyword-gt-04-attempt-1 in 1.9s (exit 0)
+gittrace-keyword-gt-05-attempt-1
+  Running gittrace-keyword-gt-05-attempt-1
+    Query: What happens when startup finds a compatible saved index in SQLite?
+  Finished gittrace-keyword-gt-05-attempt-1 in 1.8s (exit 0)
+gittrace-keyword-gt-06-attempt-1
+  Running gittrace-keyword-gt-06-attempt-1
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+  Finished gittrace-keyword-gt-06-attempt-1 in 1.3s (exit 0)
+gittrace-keyword-gt-07-attempt-1
+  Running gittrace-keyword-gt-07-attempt-1
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+  Finished gittrace-keyword-gt-07-attempt-1 in 1.0s (exit 0)
+gittrace-keyword-gt-08-attempt-1
+  Running gittrace-keyword-gt-08-attempt-1
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+  Finished gittrace-keyword-gt-08-attempt-1 in 1.3s (exit 0)
+gittrace-keyword-gt-09-attempt-1
+  Running gittrace-keyword-gt-09-attempt-1
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace-keyword-gt-09-attempt-1 in 1.9s (exit 0)
+gittrace-hybrid-gt-01-attempt-1
+  Running gittrace-hybrid-gt-01-attempt-1
+    Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+  Finished gittrace-hybrid-gt-01-attempt-1 in 4.2s (exit 0)
+gittrace-hybrid-gt-02-attempt-1
+  Running gittrace-hybrid-gt-02-attempt-1
+    Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+  Finished gittrace-hybrid-gt-02-attempt-1 in 2.9s (exit 0)
+gittrace-hybrid-gt-03-attempt-1
+  Running gittrace-hybrid-gt-03-attempt-1
+    Query: During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+  Finished gittrace-hybrid-gt-03-attempt-1 in 2.2s (exit 0)
+gittrace-hybrid-gt-04-attempt-1
+  Running gittrace-hybrid-gt-04-attempt-1
+    Query: How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+  Finished gittrace-hybrid-gt-04-attempt-1 in 4.6s (exit 0)
+gittrace-hybrid-gt-05-attempt-1
+  Running gittrace-hybrid-gt-05-attempt-1
+    Query: What happens when startup finds a compatible saved index in SQLite?
+  Finished gittrace-hybrid-gt-05-attempt-1 in 2.0s (exit 0)
+gittrace-hybrid-gt-06-attempt-1
+  Running gittrace-hybrid-gt-06-attempt-1
+    Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+  Finished gittrace-hybrid-gt-06-attempt-1 in 1.8s (exit 0)
+gittrace-hybrid-gt-07-attempt-1
+  Running gittrace-hybrid-gt-07-attempt-1
+    Query: How does the lexical search lane calculate BM25 scores for query terms?
+  Finished gittrace-hybrid-gt-07-attempt-1 in 1.9s (exit 0)
+gittrace-hybrid-gt-08-attempt-1
+  Running gittrace-hybrid-gt-08-attempt-1
+    Query: How does hybrid retrieval combine the vector ranking with the keyword ranking?
+  Finished gittrace-hybrid-gt-08-attempt-1 in 3.0s (exit 0)
+gittrace-hybrid-gt-09-attempt-1
+  Running gittrace-hybrid-gt-09-attempt-1
+    Query: If the relevance service is unreachable, what results does the command-line tool show?
+  Finished gittrace-hybrid-gt-09-attempt-1 in 2.9s (exit 0)

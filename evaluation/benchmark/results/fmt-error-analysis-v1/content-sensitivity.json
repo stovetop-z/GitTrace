@@ -1,0 +1,1977 @@
+{
+  "method": "Snapshot only: a candidate additionally matches if its complete captured text appears verbatim in the snapshot at the same path and overlaps a labeled span there. History question stays occurrence-exact. This is exploratory, not a human-adjudicated ground truth.",
+  "aggregates": {
+    "vector_none": {
+      "original_p5": 0.03333333333333333,
+      "alternate_p5": 0.16666666666666666,
+      "original_recall5": 0.16666666666666666,
+      "alternate_recall5": 0.4166666666666667,
+      "original_rr5": 0.16666666666666666,
+      "alternate_rr5": 0.3333333333333333
+    },
+    "vector_laya": {
+      "original_p5": 0.03333333333333333,
+      "alternate_p5": 0.16666666666666666,
+      "original_recall5": 0.16666666666666666,
+      "alternate_recall5": 0.3333333333333333,
+      "original_rr5": 0.048611111111111105,
+      "alternate_rr5": 0.17361111111111113
+    },
+    "vector_gemini": {
+      "original_p5": 0.03333333333333333,
+      "alternate_p5": 0.2833333333333333,
+      "original_recall5": 0.16666666666666666,
+      "alternate_recall5": 0.5833333333333334,
+      "original_rr5": 0.16666666666666666,
+      "alternate_rr5": 0.5833333333333334
+    },
+    "keyword_none": {
+      "original_p5": 0.09999999999999999,
+      "alternate_p5": 0.13333333333333333,
+      "original_recall5": 0.3333333333333333,
+      "alternate_recall5": 0.3333333333333333,
+      "original_rr5": 0.2152777777777778,
+      "alternate_rr5": 0.2222222222222222
+    },
+    "keyword_laya": {
+      "original_p5": 0.08333333333333333,
+      "alternate_p5": 0.2333333333333333,
+      "original_recall5": 0.4166666666666667,
+      "alternate_recall5": 0.5,
+      "original_rr5": 0.15277777777777776,
+      "alternate_rr5": 0.3055555555555555
+    },
+    "keyword_gemini": {
+      "original_p5": 0.11666666666666665,
+      "alternate_p5": 0.26666666666666666,
+      "original_recall5": 0.4166666666666667,
+      "alternate_recall5": 0.5,
+      "original_rr5": 0.3333333333333333,
+      "alternate_rr5": 0.5
+    },
+    "hybrid_none": {
+      "original_p5": 0.08333333333333333,
+      "alternate_p5": 0.21666666666666667,
+      "original_recall5": 0.25,
+      "alternate_recall5": 0.5,
+      "original_rr5": 0.20833333333333334,
+      "alternate_rr5": 0.40277777777777773
+    },
+    "hybrid_laya": {
+      "original_p5": 0.05000000000000001,
+      "alternate_p5": 0.16666666666666666,
+      "original_recall5": 0.25,
+      "alternate_recall5": 0.4166666666666667,
+      "original_rr5": 0.08333333333333333,
+      "alternate_rr5": 0.25
+    },
+    "hybrid_gemini": {
+      "original_p5": 0.09999999999999999,
+      "alternate_p5": 0.3,
+      "original_recall5": 0.3333333333333333,
+      "alternate_recall5": 0.5833333333333334,
+      "original_rr5": 0.2777777777777778,
+      "alternate_rr5": 0.5833333333333334
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.6,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.5,
+      "additional_matches": [
+        {
+          "rank": 2,
+          "id": "1825",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 4,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 5,
+          "id": "3472",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.8,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.5,
+      "additional_matches": [
+        {
+          "rank": 2,
+          "id": "1825",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 3,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 4,
+          "id": "7585",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "db30fb3b816709907d6a446f3b1c1d0552eba9ed"
+        },
+        {
+          "rank": 5,
+          "id": "3472",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.6,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "1825",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 2,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 3,
+          "id": "3472",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.2,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "1834",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.4,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.5,
+      "additional_matches": [
+        {
+          "rank": 2,
+          "id": "1847",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 3,
+          "id": "1849",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.8,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "3494",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        },
+        {
+          "rank": 2,
+          "id": "1847",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 3,
+          "id": "1026",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 4,
+          "id": "1850",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 1.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "3494",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        },
+        {
+          "rank": 2,
+          "id": "1847",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 3,
+          "id": "1026",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 4,
+          "id": "1849",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 5,
+          "id": "1850",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.4,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "18339",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        },
+        {
+          "rank": 2,
+          "id": "18334",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.3333333333333333,
+      "alternate_rr5": 0.3333333333333333,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.6,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "20063",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        },
+        {
+          "rank": 2,
+          "id": "20032",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        },
+        {
+          "rank": 4,
+          "id": "19863",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.8,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "20063",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        },
+        {
+          "rank": 2,
+          "id": "19863",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 3,
+          "id": "1773",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 5,
+          "id": "20032",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.25,
+      "alternate_rr5": 0.25,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "vector",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "vector",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "vector",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.6,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "184",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "0843317e084048f4ef3e0b1d583ed24462a07c61"
+        },
+        {
+          "rank": 2,
+          "id": "595",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "191c504b10c8874200983c5e4fb84cdfa5edce36"
+        },
+        {
+          "rank": 3,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.6,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "184",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "0843317e084048f4ef3e0b1d583ed24462a07c61"
+        },
+        {
+          "rank": 2,
+          "id": "595",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "191c504b10c8874200983c5e4fb84cdfa5edce36"
+        },
+        {
+          "rank": 3,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.6,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.5,
+      "alternate_rr5": 0.5,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.6,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.25,
+      "alternate_rr5": 0.3333333333333333,
+      "additional_matches": [
+        {
+          "rank": 3,
+          "id": "16303",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 5,
+          "id": "17323",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "67d9e49322884798a49b41689eeca3891d2340be"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 1.0,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.25,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "19354",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e"
+        },
+        {
+          "rank": 2,
+          "id": "16300",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 3,
+          "id": "16303",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 5,
+          "id": "17831",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "906eaf2ddb0f598d48055187558dc4780ca23c00"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 1.0,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.5,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "16303",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 3,
+          "id": "17323",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "67d9e49322884798a49b41689eeca3891d2340be"
+        },
+        {
+          "rank": 4,
+          "id": "17831",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "906eaf2ddb0f598d48055187558dc4780ca23c00"
+        },
+        {
+          "rank": 5,
+          "id": "18339",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.5,
+      "alternate_rr5": 0.5,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.25,
+      "alternate_rr5": 0.3333333333333333,
+      "additional_matches": [
+        {
+          "rank": 3,
+          "id": "19863",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 5,
+          "id": "20063",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.5,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "19863",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 3,
+          "id": "20063",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.3333333333333333,
+      "alternate_rr5": 0.3333333333333333,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.3333333333333333,
+      "alternate_rr5": 0.3333333333333333,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "keyword",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "keyword",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "keyword",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.4,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.3333333333333333,
+      "additional_matches": [
+        {
+          "rank": 3,
+          "id": "1825",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 4,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 1.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "1825",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 2,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 3,
+          "id": "7585",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "db30fb3b816709907d6a446f3b1c1d0552eba9ed"
+        },
+        {
+          "rank": 4,
+          "id": "3472",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        },
+        {
+          "rank": 5,
+          "id": "5117",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "7f7695524a4bc3c9b7883afcc86ba61421989b7f"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-01",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 1.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "1825",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        },
+        {
+          "rank": 2,
+          "id": "1004",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "251320fcb7feb20f03afab7bbdede9501c2a28ce"
+        },
+        {
+          "rank": 3,
+          "id": "7585",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "db30fb3b816709907d6a446f3b1c1d0552eba9ed"
+        },
+        {
+          "rank": 4,
+          "id": "3472",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "5676e408f54383024e7ef8d20a253d9de891e1c2"
+        },
+        {
+          "rank": 5,
+          "id": "5117",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "7f7695524a4bc3c9b7883afcc86ba61421989b7f"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-02",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-03",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.2,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "1849",
+          "path": "include/fmt/base.h",
+          "displayed_commit": "373855c1b0ec3e5e66003e94aa65344bf53078a8"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.6,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.5,
+      "alternate_rr5": 0.5,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-04",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.6,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.8,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "18339",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        },
+        {
+          "rank": 2,
+          "id": "16303",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 3,
+          "id": "18338",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        },
+        {
+          "rank": 5,
+          "id": "19354",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.4,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "19354",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e"
+        },
+        {
+          "rank": 5,
+          "id": "18339",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-05",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.8,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "19354",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e"
+        },
+        {
+          "rank": 2,
+          "id": "18339",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        },
+        {
+          "rank": 3,
+          "id": "16303",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        },
+        {
+          "rank": 4,
+          "id": "18338",
+          "path": "include/fmt/format.h",
+          "displayed_commit": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-06",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-07",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.25,
+      "alternate_rr5": 0.25,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-08",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.4,
+      "original_recall5": 0.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "20063",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        },
+        {
+          "rank": 2,
+          "id": "19863",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-09",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.6,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.3333333333333333,
+      "alternate_rr5": 1.0,
+      "additional_matches": [
+        {
+          "rank": 1,
+          "id": "20063",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7"
+        },
+        {
+          "rank": 2,
+          "id": "19863",
+          "path": "include/fmt/ranges.h",
+          "displayed_commit": "37e64747189aa75082630ac01404666d7186ba80"
+        }
+      ]
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-10",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.5,
+      "alternate_rr5": 0.5,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 0.25,
+      "alternate_rr5": 0.25,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-11",
+      "kind": "snapshot",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.2,
+      "alternate_p5": 0.2,
+      "original_recall5": 1.0,
+      "alternate_recall5": 1.0,
+      "original_rr5": 1.0,
+      "alternate_rr5": 1.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "hybrid",
+      "condition": "none",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "hybrid",
+      "condition": "laya",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    },
+    {
+      "question_id": "fmt-12",
+      "kind": "history",
+      "mode": "hybrid",
+      "condition": "gemini",
+      "original_p5": 0.0,
+      "alternate_p5": 0.0,
+      "original_recall5": 0.0,
+      "alternate_recall5": 0.0,
+      "original_rr5": 0.0,
+      "alternate_rr5": 0.0,
+      "additional_matches": []
+    }
+  ]
+}

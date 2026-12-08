@@ -1,0 +1,105 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: What happens when startup finds a compatible saved index in SQLite?
+Reranker assessing 10 candidates...
+Reranker accepted 4/10 candidates as relevant.
+
+1. main.cc:228-243  score=0.5170  cosine=0.5170  lineage-adjusted=0.5170  relevance=related (confidence=0.426)  commit=43a49a5ab34127612f7926a775636172467c401d
+void run_one_shot_queries(GitTrace& trace, const std::vector<std::string>& queries,
+                          std::size_t top_k, bool use_laya, const std::string& laya_url,
+                          bool use_retrieval_instruction, RetrievalMode retrieval_mode,
+                          bool expand_query_terms)
+{
+    LayaClient laya(laya_url);
+    const char* mode_name = retrieval_mode == RetrievalMode::Keyword ? "keyword"
+        : retrieval_mode == RetrievalMode::Vector ? "vector" : "hybrid";
+    std::cout << "Retrieval mode: " << mode_name << '\n';
+    std::cout << "Query expansion: " << (expand_query_terms ? "on" : "off") << '\n';
+    for (const std::string& query : queries) {
+        std::cout << "\nQuery: " << query << '\n';
+        run_query(trace, query, top_k, use_laya, laya_url,
+                  use_retrieval_instruction, retrieval_mode, expand_query_terms, laya);
+    }
+}
+
+2. GitTrace/gittrace.cpp:640-654  score=0.5140  cosine=0.5140  lineage-adjusted=0.5140  relevance=related (confidence=0.403)  commit=43a49a5ab34127612f7926a775636172467c401d
+std::string GitTrace::indexStatus() const
+{
+    if (!repo || !repo_path) return "Repository is not initialized";
+    const char* workdir = git_repository_workdir(repo);
+    const std::filesystem::path root = workdir && *workdir
+        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
+    const std::filesystem::path path = index_path_override.empty()
+        ? root / ".gittrace" / "index.sqlite"
+        : std::filesystem::absolute(index_path_override);
+    const auto status = gittrace::index::inspect(path.string(), cache_manifest(repo, root));
+    if (!status.exists) return "No local index at " + path.string() + " (" + status.detail + ")";
+    return std::string(status.compatible ? "Index ready" : "Index stale") + ": " +
+           std::to_string(status.chunks) + " chunks at " + path.string() +
+           " (" + status.detail + ")";
+}
+
+3. GitTrace/chunkdb/index_store.cpp:35-47  score=0.5139  cosine=0.5139  lineage-adjusted=0.5139  relevance=related (confidence=0.387)  commit=43a49a5ab34127612f7926a775636172467c401d
+bool current_schema(sqlite3* db, std::string& error)
+{
+    sqlite3_stmt* statement = nullptr;
+    if (!prepare(db, "PRAGMA user_version", &statement, error)) return false;
+    const int result = sqlite3_step(statement);
+    const int version = result == SQLITE_ROW ? sqlite3_column_int(statement, 0) : -1;
+    sqlite3_finalize(statement);
+    if (version != 1) {
+        error = "unsupported SQLite index schema version " + std::to_string(version);
+        return false;
+    }
+    return true;
+}
+
+4. main.cc:23-67  score=0.5211  cosine=0.5211  lineage-adjusted=0.5211  relevance=related (confidence=0.380)  commit=9d755e01956de1d5d8491876715b05d0f719bef5
+int main()
+{
+    ChunkDB db;
+
+    std::cout << "Initializing ChunkDB...\n";
+    if (!db.init())
+    {
+        std::cerr << "FAIL: ChunkDB could not initialize. Check that the model "
+                     "file is available at the configured path.\n";
+        return 1;
+    }
+    std::cout << "PASS: ChunkDB initialized\n";
+
+    // Store a few sample chunks, then embed a related query without storing it.
+    const std::vector<std::string> samples = {
+        "A binary search finds an item in a sorted array.",
+        "A hash table maps keys to values using a hash function.",
+        "A linked list stores nodes connected by pointers."
+    };
+
+    for (std::size_t i = 0; i < samples.size(); ++i)
+    {
+        const auto embedding = db.embed(samples[i]);
+        if (!checkEmbedding("sample " + std::to_string(i + 1), embedding))
+        {
+            return 1;
+        }
+    }
+
+    const std::string query = "Search a sorted array efficiently.";
+    const auto queryEmbedding = db.embed(query, true, false);
+    if (!checkEmbedding("query", queryEmbedding))
+    {
+        return 1;
+    }
+
+    const auto matches = db.getSimilarChunks(queryEmbedding, 3);
+    std::cout << "Similarity search returned " << matches.size() << " result(s):\n";
+    for (const Chunk* chunk : matches)
+    {
+        if (chunk == nullptr)
+        {
+            std::cerr << "FAIL: similarity search returned a null chunk\n";
+            return 1;
+        }
+Embedding backend: automatic device selection (4 threads).

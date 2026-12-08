@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/fmtlib/fmt",
+  "upstream_commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21",
+  "tree": "8c2c445c4fb81ad4d799193ba4bcb2de48af0ee6",
+  "reachable_history": "100 commits, shallow",
+  "corpus_roots": [
+    "include/fmt/",
+    "src/"
+  ],
+  "model": "jina-embeddings-v2-base-code-Q4_K_M.gguf",
+  "query_format": "instructed",
+  "query_expansion": false,
+  "candidate_pool": 10,
+  "top_k": 5,
+  "conditions": [
+    "none",
+    "laya",
+    "gemini"
+  ],
+  "retrieval_modes": [
+    "vector",
+    "keyword",
+    "hybrid"
+  ],
+  "human_review": "project owner agreed with AI review; not blind or independent",
+  "relevance": "Candidate overlaps a designated span in the same path and has an index occurrence at that span commit. For snapshot questions, any labeled span counts as the same single evidence unit; historical question has before and after units. Overlaps may be partial; unmatched are unjudged and scored nonrelevant.",
+  "metrics": "P@5 counts matching chunks divided by 5, including unfilled positions. Recall@5 counts covered evidence units divided by unit count. MRR@5 uses first matched rank; historical completeness@5 requires both units. Scores do not establish answer correctness."
+}

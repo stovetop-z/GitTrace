@@ -1,0 +1,91 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+Reranker assessing 10 candidates...
+Reranker accepted 4/10 candidates as relevant.
+
+1. GitTrace/chunkdb/chunk.h:8-40  score=10.2814  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.533)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+struct Chunk
+{
+    uint32_t id;
+    std::vector<float> embedding;
+    std::string input;
+    std::string commit_sha;
+    std::string filepath;
+    uint32_t start_line;
+    uint32_t end_line;
+    int64_t commit_time;
+    std::string syntax_type;
+    uint32_t lineage_depth = 0;
+    uint32_t syntax_ordinal = 0;
+
+    Chunk(uint32_t id, const std::vector<float>& embedding, const std::string& input,
+          const std::string& commit_sha, const std::string& filepath,
+          uint32_t start_line, uint32_t end_line, int64_t commit_time = 0,
+          const std::string& syntax_type = {}, uint32_t lineage_depth = 0,
+          uint32_t syntax_ordinal = 0)
+    {
+        this->id = id;
+        this->embedding = embedding;
+        this->input = input;
+        this->commit_sha = commit_sha;
+        this->filepath = filepath;
+        this->start_line = start_line;
+        this->end_line = end_line;
+        this->commit_time = commit_time;
+        this->syntax_type = syntax_type;
+        this->lineage_depth = lineage_depth;
+        this->syntax_ordinal = syntax_ordinal;
+    }
+}
+
+2. GitTrace/chunkdb/chunkdb.h:11-45  score=14.1195  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.502)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+class ChunkDB
+{
+private:
+    std::vector<Chunk> chunks;
+    llama_model_params mparams;
+    llama_context_params cparams;
+    const llama_vocab* vcb = nullptr;
+    llama_context* ctx = nullptr;
+    llama_model* model = nullptr;
+
+    uint32_t curr_seq_id;
+
+    const char* model_path = "GitTrace/chunkdb/embedder/bge-code-v1-q8_0.gguf";
+
+    void chunkify(const std::vector<float>& embedding, const std::string& input,
+                  const std::string& commit_sha, const std::string& filepath,
+                  uint32_t start_line, uint32_t end_line, int64_t commit_time,
+                  const std::string& syntax_type, uint32_t lineage_depth,
+                  uint32_t syntax_ordinal);
+    void inferLineages();
+    std::vector<llama_token> tokenize(const std::string& input, bool add_special);
+    float cosineSimilarity(const std::vector<float>& v1, const std::vector<float>& v2);
+
+public:
+    ChunkDB();
+    ~ChunkDB();
+
+    bool init();
+    std::vector<float> embed(const std::string& input, bool add_special = true, bool store = true,
+                             const std::string& commit_sha = {}, const std::string& filepath = {},
+                             uint32_t start_line = 0, uint32_t end_line = 0,
+                             int64_t commit_time = 0, const std::string& syntax_type = {},
+                             uint32_t lineage_depth = 0, uint32_t syntax_ordinal = 0);
+    void alignHistoricalChunks();
+
+
+3. GitTrace/chunkdb/chunk.h:46-52  score=18.9983  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.435)  commit=43a49a5ab34127612f7926a775636172467c401d
+struct ChunkMatch
+{
+    const Chunk* chunk;
+    float raw_cosine_similarity = 0.0f;
+    float similarity = 0.0f; // Cosine multiplied by the lineage-depth adjustment.
+    float retrieval_score = 0.0f;
+}
+
+4. GitTrace/chunkdb/chunkdb.cpp:177-177  score=11.1354  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.412)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+void ChunkDB::alignHistoricalChunks() { inferLineages(); }

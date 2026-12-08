@@ -1,0 +1,26 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: How do the format-specification parsers record dynamic width and precision argument references?
+Reranker assessing 10 candidates...
+Reranker accepted 3/10 candidates as relevant.
+
+1. include/fmt/base.h:1257-1260  score=0.0188  cosine=0.5061  lineage-adjusted=0.4489  relevance=related (confidence=0.407)  commit=5676e408f54383024e7ef8d20a253d9de891e1c2
+struct dynamic_format_specs : format_specs {
+  arg_ref<Char> width_ref;
+  arg_ref<Char> precision_ref;
+}
+
+2. include/fmt/base.h:1257-1260  score=0.0229  cosine=0.5034  lineage-adjusted=0.5034  relevance=related (confidence=0.407)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct dynamic_format_specs : format_specs {
+  arg_ref<Char> width_ref;
+  arg_ref<Char> precision_ref;
+}
+
+3. include/fmt/base.h:1257-1260  score=0.0188  cosine=0.5034  lineage-adjusted=0.4465  relevance=related (confidence=0.407)  commit=251320fcb7feb20f03afab7bbdede9501c2a28ce
+struct dynamic_format_specs : format_specs {
+  arg_ref<Char> width_ref;
+  arg_ref<Char> precision_ref;
+}
+Embedding backend: automatic device selection (4 threads).

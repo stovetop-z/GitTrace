@@ -1,0 +1,85 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+Reranker assessing 10 candidates...
+Reranker accepted 2/10 candidates as relevant.
+
+1. GitTrace/gittrace.cpp:25-61  score=13.7974  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.452)  commit=d77c3ccebcd22970ed4b21c58d35a810b60fa72b
+bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)
+{
+    if(initialized) return true;
+
+    if((!path || strlen(path) < 1)) 
+    {
+        std::cerr << "No path provided.\n";
+        return false;
+    }
+    repo_path = new char[strlen(path) + 1];
+    strcpy(repo_path, path);
+    this->activate_chunkdb = activate_chunkdb;
+
+    git_libgit2_init();
+    error = git_repository_open(&repo, repo_path);
+    if(error < 0)
+    {
+        const git_error* e = git_error_last();
+        std::cerr << "Error opening repo: " << repo_path << "\n";
+        return false;
+    }
+    const char* workdir = git_repository_workdir(repo);
+    const std::filesystem::path repository_root = workdir && *workdir
+        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
+    const std::filesystem::path ignore_path = repository_root / ".gittraceignore";
+    std::ifstream ignore_file(ignore_path, std::ios::binary);
+    if (ignore_file) {
+        std::string rules((std::istreambuf_iterator<char>(ignore_file)),
+                          std::istreambuf_iterator<char>());
+        if (!rules.empty() && rules.back() != '\n') rules.push_back('\n');
+        if (!rules.empty() && git_ignore_add_rule(repo, rules.c_str()) < 0) {
+            const git_error* e = git_error_last();
+            std::cerr << "Could not load " << ignore_path << ": "
+                      << (e ? e->message : "invalid ignore rule") << '\n';
+            return false;
+        }
+    }
+
+2. GitTrace/gittrace.cpp:243-279  score=13.7974  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.437)  commit=43a49a5ab34127612f7926a775636172467c401d
+bool GitTrace::init(const char* path = nullptr, bool activate_chunkdb = true)
+{
+    if(initialized) return true;
+
+    if((!path || strlen(path) < 1)) 
+    {
+        std::cerr << "No path provided.\n";
+        return false;
+    }
+    repo_path = new char[strlen(path) + 1];
+    strcpy(repo_path, path);
+    this->activate_chunkdb = activate_chunkdb;
+
+    git_libgit2_init();
+    error = git_repository_open(&repo, repo_path);
+    if(error < 0)
+    {
+        const git_error* e = git_error_last();
+        std::cerr << "Error opening repo: " << repo_path << "\n";
+        return false;
+    }
+    const char* workdir = git_repository_workdir(repo);
+    const std::filesystem::path repository_root = workdir && *workdir
+        ? std::filesystem::path(workdir) : std::filesystem::path(repo_path);
+    const std::filesystem::path ignore_path = repository_root / ".gittraceignore";
+    std::ifstream ignore_file(ignore_path, std::ios::binary);
+    if (ignore_file) {
+        std::string rules((std::istreambuf_iterator<char>(ignore_file)),
+                          std::istreambuf_iterator<char>());
+        if (!rules.empty() && rules.back() != '\n') rules.push_back('\n');
+        if (!rules.empty() && git_ignore_add_rule(repo, rules.c_str()) < 0) {
+            const git_error* e = git_error_last();
+            std::cerr << "Could not load " << ignore_path << ": "
+                      << (e ? e->message : "invalid ignore rule") << '\n';
+            return false;
+        }
+    }

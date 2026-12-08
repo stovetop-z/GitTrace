@@ -1,0 +1,55 @@
+1/54 How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+2/54 Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+3/54 During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+4/54 How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+5/54 What happens when startup finds a compatible saved index in SQLite?
+6/54 How is a newly written SQLite index swapped into place without exposing a partial file?
+7/54 How does the lexical search lane calculate BM25 scores for query terms?
+8/54 How does hybrid retrieval combine the vector ranking with the keyword ranking?
+9/54 If the relevance service is unreachable, what results does the command-line tool show?
+10/54 How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+11/54 Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+12/54 During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+13/54 How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+14/54 What happens when startup finds a compatible saved index in SQLite?
+15/54 How is a newly written SQLite index swapped into place without exposing a partial file?
+16/54 How does the lexical search lane calculate BM25 scores for query terms?
+17/54 How does hybrid retrieval combine the vector ranking with the keyword ranking?
+18/54 If the relevance service is unreachable, what results does the command-line tool show?
+19/54 How is cosine similarity adjusted using lineage depth when ranking historical chunks?
+20/54 Where does GitTrace load the repository-specific .gittraceignore rules before scanning?
+21/54 During a history tree walk, how does GitTrace skip a path excluded by ignore rules?
+22/54 How does GitTrace distinguish identical blob contents at different paths when reusing file states?
+23/54 What happens when startup finds a compatible saved index in SQLite?
+24/54 How is a newly written SQLite index swapped into place without exposing a partial file?
+25/54 How does the lexical search lane calculate BM25 scores for query terms?
+26/54 How does hybrid retrieval combine the vector ranking with the keyword ranking?
+27/54 If the relevance service is unreachable, what results does the command-line tool show?
+28/54 When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+29/54 How does the loader discover and validate the files that make up a split model?
+30/54 Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+31/54 How does grammar-constrained decoding decide which candidate tokens to reject?
+32/54 How does the KV cache search for a slot that can hold a microbatch?
+33/54 How does the public tokenizer pass options for adding and recognizing special tokens?
+34/54 In the non-Jinja chat template path, how is an output buffer that is too small handled?
+35/54 Which HTTP paths are registered for the server's embedding endpoints?
+36/54 How are individual sampling stages appended to the sampler chain?
+37/54 When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+38/54 How does the loader discover and validate the files that make up a split model?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+39/54 Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+40/54 How does grammar-constrained decoding decide which candidate tokens to reject?
+41/54 How does the KV cache search for a slot that can hold a microbatch?
+42/54 How does the public tokenizer pass options for adding and recognizing special tokens?
+43/54 In the non-Jinja chat template path, how is an output buffer that is too small handled?
+44/54 Which HTTP paths are registered for the server's embedding endpoints?
+45/54 How are individual sampling stages appended to the sampler chain?
+46/54 When loading the main GGUF file, how are its metadata and tensor entries opened and indexed?
+47/54 How does the loader discover and validate the files that make up a split model?
+48/54 Which flash attention and cache configurations are rejected or automatically adjusted during context initialization?
+49/54 How does grammar-constrained decoding decide which candidate tokens to reject?
+50/54 How does the KV cache search for a slot that can hold a microbatch?
+51/54 How does the public tokenizer pass options for adding and recognizing special tokens?
+52/54 In the non-Jinja chat template path, how is an output buffer that is too small handled?
+53/54 Which HTTP paths are registered for the server's embedding endpoints?
+54/54 How are individual sampling stages appended to the sampler chain?

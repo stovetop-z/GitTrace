@@ -1,0 +1,9 @@
+Test project /private/tmp/gittrace-expanded-v2/build
+    Start 1: GitTraceRetrievalTest
+1/2 Test #1: GitTraceRetrievalTest ............   Passed    1.09 sec
+    Start 2: GitTraceCliTest
+2/2 Test #2: GitTraceCliTest ..................   Passed    0.44 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   1.54 sec

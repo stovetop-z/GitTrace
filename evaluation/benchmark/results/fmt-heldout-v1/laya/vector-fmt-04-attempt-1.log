@@ -1,0 +1,77 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: When a named argument is added to a dynamic argument store, how are its name and value stored?
+Reranker assessing 10 candidates...
+Reranker accepted 10/10 candidates as relevant.
+
+1. include/fmt/base.h:1342-1358  score=0.4599  cosine=0.5185  lineage-adjusted=0.4599  relevance=related (confidence=0.370)  commit=5676e408f54383024e7ef8d20a253d9de891e1c2
+struct dynamic_spec_handler {
+  parse_context<Char>& ctx;
+  arg_ref<Char>& ref;
+  arg_id_kind& kind;
+
+  FMT_CONSTEXPR void on_index(int id) {
+    ref = id;
+    kind = arg_id_kind::index;
+    ctx.check_arg_id(id);
+    ctx.check_dynamic_spec(id);
+  }
+  FMT_CONSTEXPR void on_name(basic_string_view<Char> id) {
+    ref = id;
+    kind = arg_id_kind::name;
+    ctx.check_arg_id(id);
+  }
+}
+
+2. include/fmt/base.h:1342-1358  score=0.5162  cosine=0.5162  lineage-adjusted=0.5162  relevance=related (confidence=0.370)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct dynamic_spec_handler {
+  parse_context<Char>& ctx;
+  arg_ref<Char>& ref;
+  arg_id_kind& kind;
+
+  FMT_CONSTEXPR void on_index(int id) {
+    ref = id;
+    kind = arg_id_kind::index;
+    ctx.check_arg_id(id);
+    ctx.check_dynamic_spec(id);
+  }
+  FMT_CONSTEXPR void on_name(basic_string_view<Char> id) {
+    ref = id;
+    kind = arg_id_kind::name;
+    ctx.check_arg_id(id);
+  }
+}
+
+3. include/fmt/base.h:1342-1358  score=0.4578  cosine=0.5162  lineage-adjusted=0.4578  relevance=related (confidence=0.370)  commit=251320fcb7feb20f03afab7bbdede9501c2a28ce
+struct dynamic_spec_handler {
+  parse_context<Char>& ctx;
+  arg_ref<Char>& ref;
+  arg_id_kind& kind;
+
+  FMT_CONSTEXPR void on_index(int id) {
+    ref = id;
+    kind = arg_id_kind::index;
+    ctx.check_arg_id(id);
+    ctx.check_dynamic_spec(id);
+  }
+  FMT_CONSTEXPR void on_name(basic_string_view<Char> id) {
+    ref = id;
+    kind = arg_id_kind::name;
+    ctx.check_arg_id(id);
+  }
+}
+
+4. include/fmt/base.h:1062-1065  score=0.5281  cosine=0.5281  lineage-adjusted=0.5281  relevance=related (confidence=0.369)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct named_arg_info {
+  const Char* name;
+  int id;
+}
+
+5. include/fmt/base.h:1062-1065  score=0.4684  cosine=0.5281  lineage-adjusted=0.4684  relevance=related (confidence=0.369)  commit=5676e408f54383024e7ef8d20a253d9de891e1c2
+struct named_arg_info {
+  const Char* name;
+  int id;
+}
+Embedding backend: automatic device selection (4 threads).

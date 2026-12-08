@@ -1,0 +1,82 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: If the relevance service is unreachable, what results does the command-line tool show?
+Reranker assessing 10 candidates...
+Reranker accepted 3/10 candidates as relevant.
+
+1. laya_service.py:95-128  score=0.0251  cosine=0.3849  lineage-adjusted=0.3849  relevance=direct (confidence=0.354)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+def rerank(body: RerankRequest, request: Request) -> dict[str, object]:
+    agent = getattr(request.app.state, "agent", None)
+    if agent is None:
+        raise HTTPException(status_code=503, detail="Laya model is not ready")
+
+    states = []
+    for candidate in body.candidates:
+        state = (
+            f"User query:\n{body.query}\n\n"
+            f"Candidate file: {candidate.path}\n"
+            f"Candidate lines: {candidate.start_line or 0}-{candidate.end_line or 0}\n"
+            f"Candidate content:\n{candidate.text}"
+        )
+        states.append({"body": state})
+
+    try:
+        # Laya supports batched predictions and returns answers in input order.
+        started = time.perf_counter()
+        with request.app.state.inference_lock:
+            predictions = agent.predict_batch(
+                states,
+                QUESTIONS,
+                batch_size=min(MAX_CANDIDATES, len(states)),
+                max_len=body.max_len,
+            )
+        logger.info("Reranked %d candidates in %.2fs", len(states), time.perf_counter() - started)
+    except Exception as exc:
+        logger.exception("Laya reranking failed")
+        raise HTTPException(status_code=502, detail="Laya reranking failed") from exc
+
+    min_rank = {"direct": 0, "related": 1, "any": 2}[body.min_relevance]
+    results = []
+    for candidate, prediction in zip(body.candidates, predictions):
+        answer = prediction.get("answers", {}).get("relevance", {})
+
+2. main.cc:16-32  score=0.0243  cosine=0.5656  lineage-adjusted=0.5017  relevance=related (confidence=0.419)  commit=0674f66369180839f1a13e6878b2d9dfdd8f9cdc
+void print_usage(const char* program)
+{
+    std::cout << "Usage: " << program << " [options] [repository-path]\n"
+              << "\nOptions:\n"
+              << "  -r, --repo PATH      Repository to scan (default: current directory)\n"
+              << "      --no-embeddings  Skip model loading and embedding generation\n"
+              << "      --list           Print each unique file version found\n"
+              << "      --top-k N        Number of similar chunks per query (default: 5)\n"
+              << "      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\n"
+              << "      --no-laya        Show vector results without Laya reranking\n"
+              << "      --no-interactive  Finish after indexing without starting the query prompt\n"
+              << "  -h, --help           Show this help\n"
+              << "\nExamples:\n"
+              << "  " << program << " --repo /path/to/project --top-k 8\n"
+              << "  " << program << " --repo /path/to/project --no-embeddings --list\n"
+              << "  " << program << " /path/to/project\n";
+}
+
+3. main.cc:16-32  score=0.0268  cosine=0.5638  lineage-adjusted=0.5638  relevance=related (confidence=0.419)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+void print_usage(const char* program)
+{
+    std::cout << "Usage: " << program << " [options] [repository-path]\n"
+              << "\nOptions:\n"
+              << "  -r, --repo PATH      Repository to scan (default: current directory)\n"
+              << "      --no-embeddings  Skip model loading and embedding generation\n"
+              << "      --list           Print each unique file version found\n"
+              << "      --top-k N        Number of similar chunks per query (default: 5)\n"
+              << "      --laya-url URL   Laya reranker URL (default: http://127.0.0.1:8787/rerank)\n"
+              << "      --no-laya        Show vector results without Laya reranking\n"
+              << "      --no-interactive  Finish after indexing without starting the query prompt\n"
+              << "  -h, --help           Show this help\n"
+              << "\nExamples:\n"
+              << "  " << program << " --repo /path/to/project --top-k 8\n"
+              << "  " << program << " --repo /path/to/project --no-embeddings --list\n"
+              << "  " << program << " /path/to/project\n";
+}
+Embedding backend: automatic device selection (4 threads).

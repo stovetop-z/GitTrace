@@ -1,0 +1,116 @@
+Loading...
+Retrieval mode: hybrid
+Query expansion: off
+
+Query: When a named argument is added to a dynamic argument store, how are its name and value stored?
+Reranker assessing 10 candidates...
+Reranker accepted 9/10 candidates as relevant.
+
+1. include/fmt/args.h:106-148  score=0.0217  cosine=0.3396  lineage-adjusted=0.3396  relevance=related (confidence=0.378)  commit=40626af88bd7df9a5fb80be7b25ac85b122d6c21
+  friend class basic_format_args<Context>;
+
+  auto data() const -> const basic_format_arg<Context>* {
+    return named_info_.empty() ? data_.data() : data_.data() + 1;
+  }
+
+  template <typename T> void emplace_arg(const T& arg) {
+    data_.emplace_back(arg);
+  }
+
+  template <typename T>
+  void emplace_arg(const detail::named_arg<char_type, T>& arg) {
+    if (named_info_.empty())
+      data_.insert(data_.begin(), basic_format_arg<Context>(nullptr, 0));
+    data_.emplace_back(detail::unwrap(arg.value));
+    auto pop_one = [](std::vector<basic_format_arg<Context>>* data) {
+      data->pop_back();
+    };
+    std::unique_ptr<std::vector<basic_format_arg<Context>>, decltype(pop_one)>
+        guard{&data_, pop_one};
+    named_info_.push_back({arg.name, static_cast<int>(data_.size() - 2u)});
+    data_[0] = {named_info_.data(), named_info_.size()};
+    guard.release();
+  }
+
+ public:
+  constexpr dynamic_format_arg_store() = default;
+
+  operator basic_format_args<Context>() const {
+    return basic_format_args<Context>(data(), static_cast<int>(data_.size()),
+                                      !named_info_.empty());
+  }
+
+  /**
+   * Adds an argument into the dynamic store for later passing to a formatting
+   * function.
+   *
+   * Note that custom types and string types (but not string views) are copied
+   * into the store dynamically allocating memory if necessary.
+   *
+   * **Example**:
+   *
+   *     fmt::dynamic_format_arg_store<fmt::format_context> store;
+
+2. include/fmt/args.h:190-216  score=0.0296  cosine=0.4358  lineage-adjusted=0.4358  relevance=related (confidence=0.374)  commit=40626af88bd7df9a5fb80be7b25ac85b122d6c21
+    if (detail::const_check(need_copy<T>::value)) {
+      emplace_arg(
+          fmt::arg(arg_name, dynamic_args_.push<stored_t<T>>(arg.value)));
+    } else {
+      emplace_arg(fmt::arg(arg_name, arg.value));
+    }
+  }
+
+  /// Erase all elements from the store.
+  void clear() {
+    data_.clear();
+    named_info_.clear();
+    dynamic_args_ = {};
+  }
+
+  /// Reserves space to store at least `new_cap` arguments including
+  /// `new_cap_named` named arguments.
+  void reserve(size_t new_cap, size_t new_cap_named) {
+    FMT_ASSERT(new_cap >= new_cap_named,
+               "set of arguments includes set of named arguments");
+    data_.reserve(new_cap);
+    named_info_.reserve(new_cap_named);
+  }
+
+  /// Returns the number of elements in the store.
+  size_t size() const noexcept { return data_.size(); }
+}
+
+3. include/fmt/base.h:1042-1048  score=0.0177  cosine=0.3744  lineage-adjusted=0.3744  relevance=related (confidence=0.370)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct named_arg : view {
+  const Char* name;
+  const T& value;
+
+  named_arg(const Char* n, const T& v) : name(n), value(v) {}
+  static_assert(!is_named_arg<T>::value, "nested named arguments");
+}
+
+4. include/fmt/base.h:1342-1358  score=0.0172  cosine=0.5162  lineage-adjusted=0.5162  relevance=related (confidence=0.370)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct dynamic_spec_handler {
+  parse_context<Char>& ctx;
+  arg_ref<Char>& ref;
+  arg_id_kind& kind;
+
+  FMT_CONSTEXPR void on_index(int id) {
+    ref = id;
+    kind = arg_id_kind::index;
+    ctx.check_arg_id(id);
+    ctx.check_dynamic_spec(id);
+  }
+  FMT_CONSTEXPR void on_name(basic_string_view<Char> id) {
+    ref = id;
+    kind = arg_id_kind::name;
+    ctx.check_arg_id(id);
+  }
+}
+
+5. include/fmt/base.h:1062-1065  score=0.0179  cosine=0.5281  lineage-adjusted=0.5281  relevance=related (confidence=0.369)  commit=373855c1b0ec3e5e66003e94aa65344bf53078a8
+struct named_arg_info {
+  const Char* name;
+  int id;
+}
+Embedding backend: automatic device selection (4 threads).

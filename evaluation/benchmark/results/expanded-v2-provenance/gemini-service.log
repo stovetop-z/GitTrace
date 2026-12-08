@@ -1,0 +1,115 @@
+INFO:     Started server process [98732]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18789 (Press CTRL+C to quit)
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+INFO:     127.0.0.1:63701 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63728 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63761 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63783 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63809 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63819 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63827 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63836 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63903 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63929 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63960 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63990 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64001 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64013 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64019 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64028 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64033 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64042 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64052 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64056 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64063 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64080 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64089 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64097 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64107 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64112 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64119 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64124 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64134 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64140 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64146 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64153 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64157 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64164 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64169 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64193 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64221 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64260 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64274 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64284 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64294 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64303 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64310 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64315 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64325 - "POST /rerank HTTP/1.1" 200 OK
+gemini reranking failed
+Traceback (most recent call last):
+  File "/private/tmp/gittrace-expanded-v2/gemini-service/laya_service.py", line 201, in rerank
+    choices = _gemini_predictions(body, client, request.app.state.model_id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/gemini-service/laya_service.py", line 156, in _gemini_predictions
+    response = client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/models.py", line 6269, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/models.py", line 4706, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 1757, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 1544, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-benchmark-python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-benchmark-python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 1521, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/errors.py", line 173, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/private/tmp/gittrace-expanded-v2/venv/lib/python3.12/site-packages/google/genai/errors.py", line 204, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+INFO:     127.0.0.1:64329 - "POST /rerank HTTP/1.1" 502 Bad Gateway
+INFO:     127.0.0.1:64334 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64347 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64352 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64364 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64370 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64378 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64386 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64395 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64402 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64413 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64419 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64425 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64432 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64437 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64445 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64451 - "POST /rerank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64457 - "POST /rerank HTTP/1.1" 200 OK

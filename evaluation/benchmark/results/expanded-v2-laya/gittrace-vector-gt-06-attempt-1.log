@@ -1,0 +1,89 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How is a newly written SQLite index swapped into place without exposing a partial file?
+Reranker assessing 10 candidates...
+Reranker accepted 3/10 candidates as relevant.
+
+1. GitTrace/chunkdb/index_store.cpp:211-236  score=0.5533  cosine=0.5533  lineage-adjusted=0.5533  relevance=related (confidence=0.447)  commit=43a49a5ab34127612f7926a775636172467c401d
+Status inspect(const std::string& path, const std::string& manifest)
+{
+    Status status;
+    status.exists = std::filesystem::exists(path);
+    if (!status.exists) { status.detail = "index file not found"; return status; }
+    Database database;
+    if (sqlite3_open_v2(path.c_str(), &database.handle, SQLITE_OPEN_READONLY, nullptr) != SQLITE_OK) {
+        status.detail = database.handle ? sqlite3_errmsg(database.handle) : "could not open index";
+        return status;
+    }
+    sqlite3_stmt* statement = nullptr;
+    std::string error;
+    if (!current_schema(database.handle, error)) { status.detail = error; return status; }
+    if (!prepare(database.handle, "SELECT value FROM manifest WHERE key='fingerprint'",
+                 &statement, error)) { status.detail = error; return status; }
+    const int result = sqlite3_step(statement);
+    status.compatible = result == SQLITE_ROW && manifest == column_text(statement, 0);
+    sqlite3_finalize(statement);
+    if (result != SQLITE_ROW) { status.detail = "index manifest is missing"; return status; }
+    if (!prepare(database.handle, "SELECT count(*) FROM chunks", &statement, error)) {
+        status.detail = error; return status;
+    }
+    if (sqlite3_step(statement) == SQLITE_ROW)
+        status.chunks = static_cast<std::size_t>(sqlite3_column_int64(statement, 0));
+    sqlite3_finalize(statement);
+    status.detail = status.compatible ? "compatible with current repository and index settings"
+
+2. GitTrace/chunkdb/chunkdb.h:47-61  score=0.5392  cosine=0.5392  lineage-adjusted=0.5392  relevance=related (confidence=0.398)  commit=43a49a5ab34127612f7926a775636172467c401d
+                             int64_t commit_time = 0, const std::string& syntax_type = {},
+                             uint32_t lineage_depth = 0, uint32_t syntax_ordinal = 0,
+                             const std::vector<GitOccurrence>& occurrences = {});
+    void alignHistoricalChunks();
+    const std::vector<Chunk>& getChunks() const { return chunks; }
+    std::vector<Chunk>& getMutableChunks() { return chunks; }
+    void replaceChunks(std::vector<Chunk> loaded_chunks);
+    void pruneChunksWithoutOccurrences();
+
+    std::vector<Chunk*> getSimilarChunks(const std::vector<float>& embedding, uint8_t k = 3);
+    std::vector<ChunkMatch> search(const std::string& query, std::size_t k = 5,
+                                   bool use_retrieval_instruction = true,
+                                   RetrievalMode mode = RetrievalMode::Hybrid,
+                                   bool expand_query_terms = false);
+}
+
+3. main.cc:75-108  score=0.5455  cosine=0.5455  lineage-adjusted=0.5455  relevance=related (confidence=0.381)  commit=7c1352366b18c9a85aa07e624cffa11e43b1cd1b
+void run_query_prompt(GitTrace& trace, std::size_t top_k,
+                      bool use_laya, const std::string& laya_url)
+{
+    std::cout << "\nInteractive chunk search (enter :q to quit, :help for help).\n";
+    if (use_laya) std::cout << "Laya reranker: " << laya_url << '\n';
+    LayaClient laya(laya_url);
+    std::string query;
+    while (true) {
+        std::cout << "query> " << std::flush;
+        if (!std::getline(std::cin, query)) break;
+        if (query == ":q" || query == ":quit" || query == "exit") break;
+        if (query == ":help") {
+            std::cout << "Type a natural-language or code query. Use :q to quit.\n";
+            continue;
+        }
+        if (query.empty()) continue;
+
+        const std::size_t candidate_k = use_laya
+            ? (top_k >= 16 ? 32 : top_k * 2)
+            : top_k;
+        const std::vector<ChunkMatch> matches = trace.searchChunks(query, candidate_k);
+        if (matches.empty()) {
+            std::cout << "No matching chunks found.\n";
+            continue;
+        }
+
+        if (use_laya) {
+            std::vector<LayaMatch> reranked;
+            std::string error;
+            std::cout << "Laya assessing " << matches.size() << " candidates...\n";
+            if (laya.rerank(query, matches, reranked, error)) {
+                std::size_t accepted = 0;
+                for (const LayaMatch& match : reranked) if (match.accepted) ++accepted;
+                std::cout << "Laya accepted " << accepted << '/' << reranked.size()
+Embedding backend: automatic device selection (4 threads).

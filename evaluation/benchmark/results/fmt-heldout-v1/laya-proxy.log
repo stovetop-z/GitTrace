@@ -1,0 +1,45 @@
+127.0.0.1 - - [07/Dec/2026 17:58:22] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:28] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:32] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:36] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:39] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:43] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:44] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:46] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:47] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:49] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:51] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:52] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:54] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:55] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:56] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:57] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:58:59] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:00] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:01] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:02] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:04] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:05] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:06] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:07] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:09] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:12] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:13] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:14] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:16] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:17] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:19] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:22] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:24] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:25] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:27] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:30] "POST /rerank HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/capture_reranker.py", line 51, in <module>
+    HTTPServer(('127.0.0.1', args.listen_port), Handler).serve_forever()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 232, in serve_forever
+    ready = selector.select(poll_interval)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt

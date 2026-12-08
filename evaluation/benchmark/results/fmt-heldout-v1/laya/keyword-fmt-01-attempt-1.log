@@ -1,0 +1,109 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How are the alignment characters mapped to left, right, and center alignment?
+Reranker assessing 10 candidates...
+Reranker accepted 10/10 candidates as relevant.
+
+1. include/fmt/base.h:1314-1321  score=17.5715  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.454)  commit=0843317e084048f4ef3e0b1d583ed24462a07c61
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+
+2. include/fmt/base.h:1313-1320  score=17.5715  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.450)  commit=191c504b10c8874200983c5e4fb84cdfa5edce36
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+
+3. include/fmt/base.h:1301-1308  score=17.5715  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.449)  commit=251320fcb7feb20f03afab7bbdede9501c2a28ce
+FMT_CONSTEXPR inline auto parse_align(char c) -> align {
+  switch (c) {
+  case '<': return align::left;
+  case '>': return align::right;
+  case '^': return align::center;
+  }
+  return align::none;
+}
+
+4. include/fmt/format.h:2176-2209  score=21.6843  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.441)  commit=b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e
+FMT_CONSTEXPR auto parse_align(const Char* begin, const Char* end,
+                               format_specs& specs) -> const Char* {
+  FMT_ASSERT(begin != end, "");
+  auto alignment = align::none;
+  auto p = begin + code_point_length(begin);
+  if (end - p <= 0) p = begin;
+  for (;;) {
+    switch (to_ascii(*p)) {
+    case '<': alignment = align::left; break;
+    case '>': alignment = align::right; break;
+    case '^': alignment = align::center; break;
+    }
+    if (alignment != align::none) {
+      if (p != begin) {
+        auto c = *begin;
+        if (c == '}') return begin;
+        if (c == '{') {
+          report_error("invalid fill character '{'");
+          return begin;
+        }
+        specs.set_fill(basic_string_view<Char>(begin, to_unsigned(p - begin)));
+        begin = p + 1;
+      } else {
+        ++begin;
+      }
+      break;
+    } else if (p == begin) {
+      break;
+    }
+    p = begin;
+  }
+  specs.set_align(alignment);
+  return begin;
+}
+
+5. include/fmt/format.h:2174-2207  score=21.6843  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.438)  commit=37e64747189aa75082630ac01404666d7186ba80
+FMT_CONSTEXPR auto parse_align(const Char* begin, const Char* end,
+                               format_specs& specs) -> const Char* {
+  FMT_ASSERT(begin != end, "");
+  auto alignment = align::none;
+  auto p = begin + code_point_length(begin);
+  if (end - p <= 0) p = begin;
+  for (;;) {
+    switch (to_ascii(*p)) {
+    case '<': alignment = align::left; break;
+    case '>': alignment = align::right; break;
+    case '^': alignment = align::center; break;
+    }
+    if (alignment != align::none) {
+      if (p != begin) {
+        auto c = *begin;
+        if (c == '}') return begin;
+        if (c == '{') {
+          report_error("invalid fill character '{'");
+          return begin;
+        }
+        specs.set_fill(basic_string_view<Char>(begin, to_unsigned(p - begin)));
+        begin = p + 1;
+      } else {
+        ++begin;
+      }
+      break;
+    } else if (p == begin) {
+      break;
+    }
+    p = begin;
+  }
+  specs.set_align(alignment);
+  return begin;
+}

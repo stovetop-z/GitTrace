@@ -1,0 +1,50 @@
+Loading...
+Retrieval mode: vector
+Query expansion: off
+
+Query: How does UTC time conversion choose platform functions and handle an unsupported time value?
+Reranker assessing 10 candidates...
+Reranker accepted 9/10 candidates as relevant.
+
+1. include/fmt/chrono.h:943-954  score=0.5284  cosine=0.5284  lineage-adjusted=0.5284  relevance=related (confidence=0.484)  commit=989826ce50e39985ecbb56719b1396ffe6ed08ae
+  FMT_CONSTEXPR void on_datetime(numeric_system) {}
+  FMT_CONSTEXPR void on_loc_date(numeric_system) {}
+  FMT_CONSTEXPR void on_loc_time(numeric_system) {}
+  FMT_CONSTEXPR void on_us_date() {}
+  FMT_CONSTEXPR void on_iso_date() {}
+  FMT_CONSTEXPR void on_12_hour_time() {}
+  FMT_CONSTEXPR void on_24_hour_time() {}
+  FMT_CONSTEXPR void on_iso_time() {}
+  FMT_CONSTEXPR void on_am_pm() {}
+  FMT_CONSTEXPR void on_utc_offset(numeric_system) {}
+  FMT_CONSTEXPR void on_tz_name() {}
+}
+
+2. include/fmt/chrono.h:896-912  score=0.5445  cosine=0.5445  lineage-adjusted=0.5445  relevance=related (confidence=0.481)  commit=989826ce50e39985ecbb56719b1396ffe6ed08ae
+  FMT_CONSTEXPR void on_12_hour(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_minute(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_second(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_datetime(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_loc_date(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_loc_time(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_us_date() { unsupported(); }
+  FMT_CONSTEXPR void on_iso_date() { unsupported(); }
+  FMT_CONSTEXPR void on_12_hour_time() { unsupported(); }
+  FMT_CONSTEXPR void on_24_hour_time() { unsupported(); }
+  FMT_CONSTEXPR void on_iso_time() { unsupported(); }
+  FMT_CONSTEXPR void on_am_pm() { unsupported(); }
+  FMT_CONSTEXPR void on_duration_value() { unsupported(); }
+  FMT_CONSTEXPR void on_duration_unit() { unsupported(); }
+  FMT_CONSTEXPR void on_utc_offset(numeric_system) { unsupported(); }
+  FMT_CONSTEXPR void on_tz_name() { unsupported(); }
+}
+
+3. include/fmt/chrono.h:950-950  score=0.5013  cosine=0.5013  lineage-adjusted=0.5013  relevance=related (confidence=0.447)  commit=989826ce50e39985ecbb56719b1396ffe6ed08ae
+FMT_CONSTEXPR void on_iso_time() {}
+
+4. include/fmt/chrono.h:899-899  score=0.5012  cosine=0.5012  lineage-adjusted=0.5012  relevance=related (confidence=0.445)  commit=989826ce50e39985ecbb56719b1396ffe6ed08ae
+FMT_CONSTEXPR void on_datetime(numeric_system) { unsupported(); }
+
+5. include/fmt/chrono.h:1588-1588  score=0.5013  cosine=0.5013  lineage-adjusted=0.5013  relevance=related (confidence=0.435)  commit=989826ce50e39985ecbb56719b1396ffe6ed08ae
+FMT_CONSTEXPR void on_iso_time() {}
+Embedding backend: automatic device selection (4 threads).

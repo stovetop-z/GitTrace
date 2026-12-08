@@ -1,0 +1,53 @@
+1/36 How are the alignment characters mapped to left, right, and center alignment?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+2/36 How do the format-specification parsers record dynamic width and precision argument references?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+3/36 How does the replacement-field parser handle an empty replacement field and an escaped opening brace?
+4/36 When a named argument is added to a dynamic argument store, how are its name and value stored?
+5/36 How does debug-style string formatting quote and escape a string?
+6/36 How does local time conversion choose platform functions and handle an unsupported time value?
+7/36 How does UTC time conversion choose platform functions and handle an unsupported time value?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+8/36 What happens when buffered_file cannot open the requested file?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+9/36 How does the range trait exclude types recognized by to_string_view?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+10/36 How does unsigned decimal formatting write digits in pairs?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+11/36 What does buffered_file::close do after attempting to close a file, and how does it report an error?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+12/36 In commit f086dc0d275ab2f152d2e81d4398e5a8bcd0d897, how did tm_format_checker change its representation and checks for a missing timezone compared with its parent?
+13/36 How are the alignment characters mapped to left, right, and center alignment?
+14/36 How do the format-specification parsers record dynamic width and precision argument references?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+15/36 How does the replacement-field parser handle an empty replacement field and an escaped opening brace?
+16/36 When a named argument is added to a dynamic argument store, how are its name and value stored?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+17/36 How does debug-style string formatting quote and escape a string?
+18/36 How does local time conversion choose platform functions and handle an unsupported time value?
+19/36 How does UTC time conversion choose platform functions and handle an unsupported time value?
+20/36 What happens when buffered_file cannot open the requested file?
+21/36 How does the range trait exclude types recognized by to_string_view?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+22/36 How does unsigned decimal formatting write digits in pairs?
+23/36 What does buffered_file::close do after attempting to close a file, and how does it report an error?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+24/36 In commit f086dc0d275ab2f152d2e81d4398e5a8bcd0d897, how did tm_format_checker change its representation and checks for a missing timezone compared with its parent?
+25/36 How are the alignment characters mapped to left, right, and center alignment?
+26/36 How do the format-specification parsers record dynamic width and precision argument references?
+27/36 How does the replacement-field parser handle an empty replacement field and an escaped opening brace?
+28/36 When a named argument is added to a dynamic argument store, how are its name and value stored?
+29/36 How does debug-style string formatting quote and escape a string?
+30/36 How does local time conversion choose platform functions and handle an unsupported time value?
+31/36 How does UTC time conversion choose platform functions and handle an unsupported time value?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+attempt 2 failed: HTTPError: HTTP Error 502: Bad Gateway
+32/36 What happens when buffered_file cannot open the requested file?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+attempt 2 failed: HTTPError: HTTP Error 502: Bad Gateway
+33/36 How does the range trait exclude types recognized by to_string_view?
+34/36 How does unsigned decimal formatting write digits in pairs?
+attempt 1 failed: HTTPError: HTTP Error 502: Bad Gateway
+attempt 2 failed: HTTPError: HTTP Error 502: Bad Gateway
+35/36 What does buffered_file::close do after attempting to close a file, and how does it report an error?
+36/36 In commit f086dc0d275ab2f152d2e81d4398e5a8bcd0d897, how did tm_format_checker change its representation and checks for a missing timezone compared with its parent?

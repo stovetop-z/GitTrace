@@ -1,0 +1,62 @@
+127.0.0.1 - - [07/Dec/2026 17:58:34] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 17:58:58] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:07] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 17:59:30] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 17:59:52] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:00:10] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:00:39] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:01:04] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:01:23] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:01:51] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:02:09] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:02:32] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:02:41] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:03:05] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:03:14] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:03:40] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:03:58] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:04:21] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:04:40] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:04:59] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:05:17] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:05:46] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:06:11] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:06:29] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:06:53] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:07:16] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:07:39] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:07:58] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:08:16] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:08:31] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:08:54] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:09:12] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:09:21] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:09:44] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:10:02] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:10:27] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:10:45] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:11:08] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:11:26] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:11:44] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:12:02] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:12:11] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:12:25] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:12:49] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:12:58] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:13:11] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:13:35] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:14:02] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:14:12] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:14:26] "POST /rerank HTTP/1.1" 502 -
+127.0.0.1 - - [07/Dec/2026 18:14:55] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:15:18] "POST /rerank HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:15:36] "POST /rerank HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Users/stovetop/Projects/personal/GitTrace/evaluation/benchmark/capture_reranker.py", line 51, in <module>
+    HTTPServer(('127.0.0.1', args.listen_port), Handler).serve_forever()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 232, in serve_forever
+    ready = selector.select(poll_interval)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt

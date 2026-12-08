@@ -1,0 +1,75 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How does the range trait exclude types recognized by to_string_view?
+Reranker assessing 10 candidates...
+Reranker accepted 8/10 candidates as relevant.
+
+1. include/fmt/ranges.h:809-813  score=11.9022  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.431)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+auto join(Range&& r, string_view sep)
+    -> join_view<decltype(detail::range_begin(r)),
+                 decltype(detail::range_end(r))> {
+  return {detail::range_begin(r), detail::range_end(r), sep};
+}
+
+2. include/fmt/ranges.h:375-415  score=11.1836  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.408)  commit=37e64747189aa75082630ac01404666d7186ba80
+struct range_formatter<
+    T, Char,
+    enable_if_t<conjunction<std::is_same<T, remove_cvref_t<T>>,
+                            is_formattable<T, Char>>::value>> {
+ private:
+  detail::range_formatter_type<Char, T> underlying_;
+  basic_string_view<Char> separator_ = detail::string_literal<Char, ',', ' '>{};
+  basic_string_view<Char> opening_bracket_ =
+      detail::string_literal<Char, '['>{};
+  basic_string_view<Char> closing_bracket_ =
+      detail::string_literal<Char, ']'>{};
+  bool is_debug = false;
+
+  template <typename Output, typename It, typename Sentinel, typename U = T,
+            FMT_ENABLE_IF(std::is_same<U, Char>::value)>
+  auto write_debug_string(Output& out, It it, Sentinel end) const -> Output {
+    auto buf = basic_memory_buffer<Char>();
+    for (; it != end; ++it) buf.push_back(*it);
+    auto specs = format_specs();
+    specs.set_type(presentation_type::debug);
+    return detail::write<Char>(
+        out, basic_string_view<Char>(buf.data(), buf.size()), specs);
+  }
+
+  template <typename Output, typename It, typename Sentinel, typename U = T,
+            FMT_ENABLE_IF(!std::is_same<U, Char>::value)>
+  auto write_debug_string(Output& out, It, Sentinel) const -> Output {
+    return out;
+  }
+
+ public:
+  FMT_CONSTEXPR range_formatter() {}
+
+  FMT_CONSTEXPR auto underlying() -> detail::range_formatter_type<Char, T>& {
+    return underlying_;
+  }
+
+  FMT_CONSTEXPR void set_separator(basic_string_view<Char> sep) {
+    separator_ = sep;
+  }
+
+
+3. include/fmt/ranges.h:346-349  score=11.2217  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.365)  commit=37e64747189aa75082630ac01404666d7186ba80
+struct is_range {
+  static constexpr const bool value =
+      detail::is_range_<T>::value && !detail::has_to_string_view<T>::value;
+}
+
+4. include/fmt/ranges.h:346-349  score=11.2217  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.365)  commit=40626af88bd7df9a5fb80be7b25ac85b122d6c21
+struct is_range {
+  static constexpr const bool value =
+      detail::is_range_<T>::value && !detail::has_to_string_view<T>::value;
+}
+
+5. include/fmt/ranges.h:346-349  score=11.2217  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.365)  commit=f841ae61e2928d4f2c9adc7afa9d9f2eb47edec7
+struct is_range {
+  static constexpr const bool value =
+      detail::is_range_<T>::value && !detail::has_to_string_view<T>::value;
+}

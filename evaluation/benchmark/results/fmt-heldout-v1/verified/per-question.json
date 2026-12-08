@@ -1,0 +1,4086 @@
+[
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "18381",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1825",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "16345",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "3472",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1733",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1825",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "7585",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "3472",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1825",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "3472",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18381",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "16345",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1841",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1820",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "15353",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18568",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18569",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "15353",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1832",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1820",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1841",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1834",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1820",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1815",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1842",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18568",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1866",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1847",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1849",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "3513",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1045",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "3494",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1847",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1026",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1850",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "3494",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1847",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1026",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1849",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1850",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1794",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1832",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1829",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "15359",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "3441",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "3476",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1829",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1008",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1794",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "3441",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1794",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "3441",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20320",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20071",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20076",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20252",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20070",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19871",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20071",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20070",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "2014",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20320",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "18339",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18334",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20070",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20320",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20252",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11832",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11800",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "10350",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11795",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9572",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11832",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11794",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11051",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": []
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11800",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11832",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "10350",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11766",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11832",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11839",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11793",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11943",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": []
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "16062",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19687",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19684",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1945",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.3333333333333333,
+    "first_relevant_rank": 3,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19684",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19687",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 4,
+        "id": "1942",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1945",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "15692",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20561",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20063",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20032",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20091",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19863",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20049",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20091",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20083",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19891",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20068",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20072",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20063",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19863",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1773",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19891",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20032",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16049",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "16047",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "18476",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18474",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18475",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16049",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18474",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "18475",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18496",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "16047",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "18496",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19715",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20548",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "16062",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.25,
+    "first_relevant_rank": 4,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20561",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "16062",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "20548",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19683",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "none",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "10326",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11806",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "10327",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12174",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "10697",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "laya",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "12174",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10326",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "10697",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "9588",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11806",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "vector",
+    "condition": "gemini",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "12174",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10326",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "10697",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "9588",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11806",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16345",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "16855",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "17365",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "17873",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18381",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "184",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "595",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19396",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "16345",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "184",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "595",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "16345",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "16855",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16585",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "17095",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "17605",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18113",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18620",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16543",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "17053",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "17563",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "17605",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19636",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16585",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "17095",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "17605",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18113",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18620",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "225",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "636",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1045",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1457",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1866",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": []
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "225",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "636",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1045",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1457",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1866",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "23",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "14",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "22",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "223",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.5,
+    "first_relevant_rank": 2,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "14",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "23",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "634",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1455",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "223",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "23",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "22",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 4,
+        "id": "14",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.25,
+    "first_relevant_rank": 4,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "15060",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "15119",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "16303",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "16813",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "17323",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.25,
+    "first_relevant_rank": 4,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19354",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "16300",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "16303",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "16813",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "17831",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.5,
+    "first_relevant_rank": 2,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16303",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "16813",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "17323",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "17831",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18339",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10262",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12110",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12851",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10262",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12110",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12851",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10262",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12110",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12851",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10262",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12110",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12851",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10262",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12110",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12851",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11371",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "12480",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "10262",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11742",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20562",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20551",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20550",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20547",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.5,
+    "first_relevant_rank": 2,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20549",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20561",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20562",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20561",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20549",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19683",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19889",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19989",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20089",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19915",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20015",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.25,
+    "first_relevant_rank": 4,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20115",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19869",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19863",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19963",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "20063",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.5,
+    "first_relevant_rank": 2,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19863",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19963",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "20063",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19869",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19889",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "10124",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11604",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "12713",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "9755",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "10494",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "10864",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "9755",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11973",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "13082",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11233",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "12342",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "13082",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.3333333333333333,
+    "first_relevant_rank": 3,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20552",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 4,
+        "id": "19699",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19689",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.3333333333333333,
+    "first_relevant_rank": 3,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20553",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 4,
+        "id": "20552",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19683",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19683",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19689",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "none",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9956",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11436",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "12545",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "13283",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "13648",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "laya",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9956",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11436",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "12545",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "13283",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "13648",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "keyword",
+    "condition": "gemini",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "10327",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10698",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11068",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "12175",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "9956",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16345",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18381",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "1825",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19396",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1825",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "7585",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "3472",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "5117",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-01",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1825",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1004",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "7585",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "3472",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "5117",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1815",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1820",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "3462",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "994",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "9220",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "3467",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1820",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "999",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-02",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "999",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "3462",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "9220",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1815",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "994",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1866",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "1045",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "3513",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "5158",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18572",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": []
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-03",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "1849",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "9271",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "3513",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "5158",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1866",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "23",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "19",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "14",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1865",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "22",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.5,
+    "first_relevant_rank": 2,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "14",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "23",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "1787",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "1829",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1794",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-04",
+    "kind": "snapshot",
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "22",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "23",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "19",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 4,
+        "id": "14",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "1794",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "18339",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "16303",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "18338",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20076",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19354",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19354",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20071",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19870",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20070",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18339",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-05",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19354",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18339",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "16303",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18338",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19870",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "9572",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11800",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "11051",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9572",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12110",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-06",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11742",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "9524",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "12110",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "9572",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11051",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11800",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "12899",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "9572",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "12899",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11790",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11051",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "14367",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-07",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "11804",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "11742",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20550",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20561",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20551",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19683",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.25,
+    "first_relevant_rank": 4,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "19684",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20549",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19687",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "20547",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-08",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20548",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20561",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19683",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19699",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20063",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19863",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "20089",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20091",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "19891",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20091",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19891",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19991",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20069",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20080",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-09",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.3333333333333333,
+    "first_relevant_rank": 3,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20063",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "19863",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19963",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "18406",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18476",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "18281",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11858",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "18474",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "16049",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18281",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "18474",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "18475",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "10124",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-10",
+    "kind": "snapshot",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "18500",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "18281",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "11858",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "10124",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.5,
+    "first_relevant_rank": 2,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "19715",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "19683",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "20548",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 0.25,
+    "first_relevant_rank": 4,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20553",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "16062",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "20552",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-11",
+    "kind": "snapshot",
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "reciprocal_rank": 1.0,
+    "first_relevant_rank": 1,
+    "covered_units": [
+      "designated_evidence"
+    ],
+    "historical_complete_at_5": null,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "20549",
+        "matched_units": [
+          "designated_evidence"
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "20547",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "19683",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "none",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "10327",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "12175",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "10582",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "10326",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "10697",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "laya",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "12174",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10326",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "10697",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11067",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "10952",
+        "matched_units": []
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "condition": "gemini",
+    "question_id": "fmt-12",
+    "kind": "history",
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "reciprocal_rank": 0.0,
+    "first_relevant_rank": null,
+    "covered_units": [],
+    "historical_complete_at_5": false,
+    "retrieved": [
+      {
+        "rank": 1,
+        "id": "12174",
+        "matched_units": []
+      },
+      {
+        "rank": 2,
+        "id": "10326",
+        "matched_units": []
+      },
+      {
+        "rank": 3,
+        "id": "10697",
+        "matched_units": []
+      },
+      {
+        "rank": 4,
+        "id": "11067",
+        "matched_units": []
+      },
+      {
+        "rank": 5,
+        "id": "10327",
+        "matched_units": []
+      }
+    ]
+  }
+]

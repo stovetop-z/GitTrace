@@ -1,0 +1,72 @@
+vector-fmt-01-attempt-1
+exit=0 success=True seconds=8.5
+vector-fmt-02-attempt-1
+exit=0 success=True seconds=5.9
+vector-fmt-03-attempt-1
+exit=0 success=True seconds=3.9
+vector-fmt-04-attempt-1
+exit=0 success=True seconds=3.9
+vector-fmt-05-attempt-1
+exit=0 success=True seconds=3.8
+vector-fmt-06-attempt-1
+exit=0 success=True seconds=3.4
+vector-fmt-07-attempt-1
+exit=0 success=True seconds=1.4
+vector-fmt-08-attempt-1
+exit=0 success=True seconds=1.5
+vector-fmt-09-attempt-1
+exit=0 success=True seconds=1.5
+vector-fmt-10-attempt-1
+exit=0 success=True seconds=2.3
+vector-fmt-11-attempt-1
+exit=0 success=True seconds=1.5
+vector-fmt-12-attempt-1
+exit=0 success=True seconds=1.4
+keyword-fmt-01-attempt-1
+exit=0 success=True seconds=1.2
+keyword-fmt-02-attempt-1
+exit=0 success=True seconds=1.3
+keyword-fmt-03-attempt-1
+exit=0 success=True seconds=1.2
+keyword-fmt-04-attempt-1
+exit=0 success=True seconds=1.4
+keyword-fmt-05-attempt-1
+exit=0 success=True seconds=1.4
+keyword-fmt-06-attempt-1
+exit=0 success=True seconds=1.3
+keyword-fmt-07-attempt-1
+exit=0 success=True seconds=1.2
+keyword-fmt-08-attempt-1
+exit=0 success=True seconds=1.2
+keyword-fmt-09-attempt-1
+exit=0 success=True seconds=1.3
+keyword-fmt-10-attempt-1
+exit=0 success=True seconds=1.2
+keyword-fmt-11-attempt-1
+exit=0 success=True seconds=1.2
+keyword-fmt-12-attempt-1
+exit=0 success=True seconds=1.2
+hybrid-fmt-01-attempt-1
+exit=0 success=True seconds=1.6
+hybrid-fmt-02-attempt-1
+exit=0 success=True seconds=2.9
+hybrid-fmt-03-attempt-1
+exit=0 success=True seconds=1.4
+hybrid-fmt-04-attempt-1
+exit=0 success=True seconds=1.3
+hybrid-fmt-05-attempt-1
+exit=0 success=True seconds=1.3
+hybrid-fmt-06-attempt-1
+exit=0 success=True seconds=1.4
+hybrid-fmt-07-attempt-1
+exit=0 success=True seconds=1.5
+hybrid-fmt-08-attempt-1
+exit=0 success=True seconds=3.5
+hybrid-fmt-09-attempt-1
+exit=0 success=True seconds=1.5
+hybrid-fmt-10-attempt-1
+exit=0 success=True seconds=1.6
+hybrid-fmt-11-attempt-1
+exit=0 success=True seconds=1.4
+hybrid-fmt-12-attempt-1
+exit=0 success=True seconds=3.2

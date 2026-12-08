@@ -1,0 +1,12 @@
+{
+  "gittrace": {
+    "manifest": 1,
+    "chunks": 417,
+    "occurrences": 944
+  },
+  "llama": {
+    "manifest": 1,
+    "chunks": 8231,
+    "occurrences": 8231
+  }
+}

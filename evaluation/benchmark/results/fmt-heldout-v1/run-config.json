@@ -1,0 +1,25 @@
+{
+  "binary_version": "GitTrace 0.1.0+9d396948360c",
+  "binary_sha256": "017ba7651c186c80bfb744bb3683d364def0ffc90df86e023e7d7b1b4f52ac44",
+  "build_source_commit": "9d396948360ca09f0d90326ff770977beca94778",
+  "embedding_model_sha256": "cc1b9c936e806c5b3a4fa437903cd538ff9839e948870cb44be49825fe00fee1",
+  "laya_model": "convaiinnovations/laya",
+  "laya_checkpoint_revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_pacing_seconds_per_batch": 8,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.15.2",
+  "note": "Binary and package artifacts recorded in expanded-v2-provenance; actual backend per profile, not assumed. Provider SDK transcript unavailable.",
+  "min_relevance": "related",
+  "laya_candidates_per_query": 10,
+  "displayed_results_max": 5,
+  "retrieval_modes": [
+    "vector",
+    "keyword",
+    "hybrid"
+  ],
+  "query_format": "instructed",
+  "query_expansion": false,
+  "service_max_len_default": 256
+}

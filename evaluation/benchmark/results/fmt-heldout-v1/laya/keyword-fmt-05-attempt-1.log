@@ -1,0 +1,87 @@
+Loading...
+Retrieval mode: keyword
+Query expansion: off
+
+Query: How does debug-style string formatting quote and escape a string?
+Reranker assessing 10 candidates...
+Reranker accepted 10/10 candidates as relevant.
+
+1. include/fmt/format.h:1772-1785  score=12.9737  cosine=0.0000  lineage-adjusted=0.0000  relevance=direct (confidence=0.405)  commit=b2dfcb2b805f8670d5a1fa4ed0a70b3c92c6a94e
+auto write_escaped_string(OutputIt out, basic_string_view<Char> str)
+    -> OutputIt {
+  *out++ = static_cast<Char>('"');
+  auto begin = str.begin(), end = str.end();
+  do {
+    auto escape = find_escape(begin, end);
+    out = copy<Char>(begin, escape.begin, out);
+    begin = escape.end;
+    if (!begin) break;
+    out = write_escaped_cp<OutputIt, Char>(out, escape);
+  } while (begin != end);
+  *out++ = static_cast<Char>('"');
+  return out;
+}
+
+2. include/fmt/format.h:1707-1720  score=12.1477  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.502)  commit=37e64747189aa75082630ac01404666d7186ba80
+inline auto find_escape(const char* begin, const char* end)
+    -> find_escape_result<char> {
+  if (const_check(!use_utf8)) return find_escape<char>(begin, end);
+  auto result = find_escape_result<char>{end, nullptr, 0};
+  for_each_codepoint(string_view(begin, to_unsigned(end - begin)),
+                     [&](uint32_t cp, string_view sv) {
+                       if (needs_escape(cp)) {
+                         result = {sv.begin(), sv.end(), cp};
+                         return false;
+                       }
+                       return true;
+                     });
+  return result;
+}
+
+3. include/fmt/format.h:1770-1783  score=12.9737  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.423)  commit=37e64747189aa75082630ac01404666d7186ba80
+auto write_escaped_string(OutputIt out, basic_string_view<Char> str)
+    -> OutputIt {
+  *out++ = static_cast<Char>('"');
+  auto begin = str.begin(), end = str.end();
+  do {
+    auto escape = find_escape(begin, end);
+    out = copy<Char>(begin, escape.begin, out);
+    begin = escape.end;
+    if (!begin) break;
+    out = write_escaped_cp<OutputIt, Char>(out, escape);
+  } while (begin != end);
+  *out++ = static_cast<Char>('"');
+  return out;
+}
+
+4. include/fmt/format.h:1770-1783  score=12.9737  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.423)  commit=40626af88bd7df9a5fb80be7b25ac85b122d6c21
+auto write_escaped_string(OutputIt out, basic_string_view<Char> str)
+    -> OutputIt {
+  *out++ = static_cast<Char>('"');
+  auto begin = str.begin(), end = str.end();
+  do {
+    auto escape = find_escape(begin, end);
+    out = copy<Char>(begin, escape.begin, out);
+    begin = escape.end;
+    if (!begin) break;
+    out = write_escaped_cp<OutputIt, Char>(out, escape);
+  } while (begin != end);
+  *out++ = static_cast<Char>('"');
+  return out;
+}
+
+5. include/fmt/format.h:1770-1783  score=12.9737  cosine=0.0000  lineage-adjusted=0.0000  relevance=related (confidence=0.423)  commit=906eaf2ddb0f598d48055187558dc4780ca23c00
+auto write_escaped_string(OutputIt out, basic_string_view<Char> str)
+    -> OutputIt {
+  *out++ = static_cast<Char>('"');
+  auto begin = str.begin(), end = str.end();
+  do {
+    auto escape = find_escape(begin, end);
+    out = copy<Char>(begin, escape.begin, out);
+    begin = escape.end;
+    if (!begin) break;
+    out = write_escaped_cp<OutputIt, Char>(out, escape);
+  } while (begin != end);
+  *out++ = static_cast<Char>('"');
+  return out;
+}
